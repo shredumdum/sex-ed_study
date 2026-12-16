@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" role="img" aria-labelledby="var-title var-desc">
+  <title id="var-title">Natural Variation: Normal Has No Single Look</title>
+  <desc id="var-desc">Four gentle, minimalist watercolour-style silhouettes illustrating completely normal variations in vulva appearance: tucked inner folds, visible petal-like inner folds, natural asymmetry, and natural deeper skin pigmentation.</desc>
+
+  <defs>
+    <linearGradient id="tone1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7d8c4"/>
+      <stop offset="100%" stop-color="#e5b89e"/>
+    </linearGradient>
+    <linearGradient id="tone2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8b896"/>
+      <stop offset="100%" stop-color="#cf9470"/>
+    </linearGradient>
+    <linearGradient id="tone3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d49e7c"/>
+      <stop offset="100%" stop-color="#b57b5b"/>
+    </linearGradient>
+    <linearGradient id="tone4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b67d62"/>
+      <stop offset="100%" stop-color="#8c5844"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="820" height="330" fill="#fffcf6" rx="18"/>
+
+  <text x="410" y="34" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="600" fill="#18121f">What “Normal” Actually Looks Like (There Is No Single Template)</text>
+  <text x="410" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" fill="#5c4e68">Just like faces, eyebrows, or palms, real bodies vary widely in folds, symmetry, and warm skin tones</text>
+
+  <!-- ══ CARD 1: Tucked Inner Folds ══ -->
+  <g transform="translate(26, 74)">
+    <rect width="180" height="228" rx="16" fill="#fff6ec" stroke="#e4cfc0" stroke-width="1.5"/>
+    <g transform="translate(90, 88)">
+      <!-- Outer lips -->
+      <path d="M -30 -44 C -46 -12, -46 34, -22 64 C -10 78, -2 82, 0 82 C 2 82, 10 78, 22 64 C 46 34, 46 -12, 30 -44 C 18 -60, -18 -60, -30 -44 Z" fill="url(#tone1)" stroke="#6d4b43" stroke-width="1.6"/>
+      <!-- Inner crease gently closed/tucked -->
+      <path d="M 0 -38 C -10 -18, -10 26, 0 64 C 10 26, 10 -18, 0 -38 Z" fill="#e5a2a8" stroke="#7a4c4b" stroke-width="1.4"/>
+      <path d="M -9 -32 Q 0 -42 9 -32" fill="none" stroke="#6d4b43" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="0" cy="-24" r="4.2" fill="#e46b8c"/>
+    </g>
+    <text x="90" y="190" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14" font-weight="600" fill="#18121f">Tucked inner folds</text>
+    <text x="90" y="208" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Inner lips rest neatly inside</text>
+  </g>
+
+  <!-- ══ CARD 2: Visible Petal-Like Inner Folds (>50% of women!) ══ -->
+  <g transform="translate(222, 74)">
+    <rect width="180" height="228" rx="16" fill="#fff6ec" stroke="#e4cfc0" stroke-width="1.5"/>
+    <g transform="translate(90, 88)">
+      <!-- Outer lips -->
+      <path d="M -32 -44 C -48 -10, -46 34, -22 64 C -10 78, -2 82, 0 82 C 2 82, 10 78, 22 64 C 46 34, 48 -10, 32 -44 C 18 -60, -18 -60, -32 -44 Z" fill="url(#tone2)" stroke="#6d4b43" stroke-width="1.6"/>
+      <!-- Soft visible petal-like inner folds -->
+      <path d="M 0 -36 C -18 -26, -30 0, -24 32 C -18 54, -8 66, 0 68 C -6 46, -12 20, -10 -4 C -8 -20, -4 -30, 0 -36 Z" fill="#cc7d82" stroke="#6b3e42" stroke-width="1.4"/>
+      <path d="M 0 -36 C 18 -26, 30 0, 24 32 C 18 54, 8 66, 0 68 C 6 46, 12 20, 10 -4 C 8 -20, 4 -30, 0 -36 Z" fill="#cc7d82" stroke="#6b3e42" stroke-width="1.4"/>
+      <path d="M -10 -32 Q 0 -42 10 -32" fill="none" stroke="#6d4b43" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="0" cy="-24" r="4.5" fill="#d45676"/>
+    </g>
+    <text x="90" y="190" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14" font-weight="600" fill="#18121f">Visible inner folds</text>
+    <text x="90" y="208" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">More than half of all women</text>
+  </g>
+
+  <!-- ══ CARD 3: Natural Asymmetry ══ -->
+  <g transform="translate(418, 74)">
+    <rect width="180" height="228" rx="16" fill="#fff6ec" stroke="#e4cfc0" stroke-width="1.5"/>
+    <g transform="translate(90, 88)">
+      <!-- Outer lips -->
+      <path d="M -30 -44 C -45 -10, -44 34, -20 64 C -9 78, -2 82, 0 82 C 2 82, 11 78, 23 64 C 46 34, 47 -10, 31 -44 C 18 -60, -18 -60, -30 -44 Z" fill="url(#tone3)" stroke="#5c3b32" stroke-width="1.6"/>
+      <!-- One inner fold slightly fuller/longer than the other -->
+      <path d="M 0 -36 C -14 -24, -24 2, -20 34 C -16 54, -6 64, 0 66 C -6 46, -10 20, -8 -4 C -6 -20, -3 -28, 0 -36 Z" fill="#b86c70" stroke="#5c3537" stroke-width="1.4"/>
+      <path d="M 0 -36 C 10 -24, 14 2, 11 28 C 8 48, 4 60, 0 66 C 4 46, 6 20, 5 -4 C 4 -20, 2 -28, 0 -36 Z" fill="#b86c70" stroke="#5c3537" stroke-width="1.4"/>
+      <path d="M -9 -32 Q 0 -42 9 -32" fill="none" stroke="#5c3b32" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="0" cy="-24" r="4.2" fill="#c44d6c"/>
+    </g>
+    <text x="90" y="190" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14" font-weight="600" fill="#18121f">Natural asymmetry</text>
+    <text x="90" y="208" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">One side slightly larger—normal</text>
+  </g>
+
+  <!-- ══ CARD 4: Richer Natural Pigmentation ══ -->
+  <g transform="translate(614, 74)">
+    <rect width="180" height="228" rx="16" fill="#fff6ec" stroke="#e4cfc0" stroke-width="1.5"/>
+    <g transform="translate(90, 88)">
+      <!-- Outer lips (deeper warm melanin tone) -->
+      <path d="M -32 -44 C -48 -10, -46 34, -22 64 C -10 78, -2 82, 0 82 C 2 82, 10 78, 22 64 C 46 34, 48 -10, 32 -44 C 18 -60, -18 -60, -32 -44 Z" fill="url(#tone4)" stroke="#4c2f28" stroke-width="1.6"/>
+      <!-- Deeper plum-brown inner folds (normal healthy melanin!) -->
+      <path d="M 0 -36 C -15 -24, -22 0, -18 32 C -14 52, -6 64, 0 68 C 6 64, 14 52, 18 32 C 22 0, 15 -24, 0 -36 Z" fill="#7d4a50" stroke="#4a282e" stroke-width="1.4"/>
+      <path d="M -9 -32 Q 0 -42 9 -32" fill="none" stroke="#4c2f28" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="0" cy="-24" r="4.4" fill="#a84963"/>
+    </g>
+    <text x="90" y="190" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14" font-weight="600" fill="#18121f">Deeper skin tones</text>
+    <text x="90" y="208" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Normal melanin—never “dirty”</text>
+  </g>
+</svg>

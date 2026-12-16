@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" width="820" height="480" role="img" aria-labelledby="iceberg-title iceberg-desc">
+  <title id="iceberg-title">The Hidden Iceberg: Full Clitoral Structure</title>
+  <desc id="iceberg-desc">Medically accurate schematic showing the internal wishbone-shaped clitoral anatomy: the small visible glans at the top, the internal shaft, two curved crura (legs), and two vestibular bulbs cushioning either side of the vaginal opening.</desc>
+
+  <defs>
+    <radialGradient id="lavenderHalo" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#efe6ff" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#ffe4ee" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fffcf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="cruraGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff6b96"/>
+      <stop offset="55%" stop-color="#b47cff"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="bulbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff8fb1" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#c39bff" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <radialGradient id="glansBright" cx="45%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#ff9ab8"/>
+      <stop offset="65%" stop-color="#ff3d7f"/>
+      <stop offset="100%" stop-color="#c91854"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Paper background -->
+  <rect width="820" height="480" fill="#fffcf6" rx="18"/>
+  <ellipse cx="410" cy="252" rx="240" ry="185" fill="url(#lavenderHalo)"/>
+
+  <!-- Header -->
+  <text x="410" y="38" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="18" font-weight="600" fill="#18121f">The Hidden Iceberg — Why Broad, External Touch Works</text>
+  <text x="410" y="59" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" fill="#5c4e68">Only the tiny tip is visible outside; ~80% of the sensitive clitoral structure sits softly beneath the skin</text>
+
+  <!-- Faint ghosted surface vulva silhouette for spatial reference -->
+  <g fill="none" stroke="#c8afa8" stroke-width="1.4" stroke-dasharray="5 4" opacity="0.65">
+    <path d="M 355 110 C 318 166, 316 292, 358 378 C 378 416, 400 426, 410 426 C 420 426, 442 416, 462 378 C 504 292, 502 166, 465 110 C 446 92, 374 92, 355 110 Z"/>
+  </g>
+
+  <!-- Soft dotted reference markers for urethral & vaginal openings -->
+  <ellipse cx="410" cy="236" rx="4.5" ry="6" fill="#d9c6d6" stroke="#8a7a95" stroke-width="1.2"/>
+  <ellipse cx="410" cy="306" rx="17" ry="42" fill="#f3dce4" stroke="#a67c8a" stroke-width="1.4" stroke-dasharray="4 3"/>
+
+  <!-- ══ FULL CLITORAL STRUCTURE (MEDICALLY ACCURATE WISHBONE) ══ -->
+  <!-- Two Crura (outer wishbone legs curving gently downward & outward along pubic arch) -->
+  <path d="M 410 132 C 392 142, 356 172, 326 226 C 304 266, 294 308, 298 338 C 300 350, 310 352, 316 340 C 328 314, 344 270, 366 228 C 384 194, 398 168, 410 158 Z"
+        fill="url(#cruraGrad)" stroke="#4d2b66" stroke-width="1.8" stroke-linejoin="round" opacity="0.9"/>
+  <path d="M 410 132 C 428 142, 464 172, 494 226 C 516 266, 526 308, 522 338 C 520 350, 510 352, 504 340 C 492 314, 476 270, 454 228 C 436 194, 422 168, 410 158 Z"
+        fill="url(#cruraGrad)" stroke="#4d2b66" stroke-width="1.8" stroke-linejoin="round" opacity="0.9"/>
+
+  <!-- Two Vestibular Bulbs (soft teardrop cushions hugging either side of the vaginal opening) -->
+  <path d="M 398 186 C 378 206, 362 246, 358 292 C 355 334, 368 364, 382 362 C 396 360, 396 326, 394 290 C 392 252, 398 214, 408 190 Z"
+        fill="url(#bulbGrad)" stroke="#613580" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M 422 186 C 442 206, 458 246, 462 292 C 465 334, 452 364, 438 362 C 424 360, 424 326, 426 290 C 428 252, 422 214, 412 190 Z"
+        fill="url(#bulbGrad)" stroke="#613580" stroke-width="1.7" stroke-linejoin="round"/>
+
+  <!-- Internal Shaft / Body (connecting glans to wishbone legs) -->
+  <path d="M 399 138 C 399 120, 404 106, 410 106 C 416 106, 421 120, 421 138 C 421 154, 416 168, 410 168 C 404 168, 399 154, 399 138 Z"
+        fill="#ff5c8f" stroke="#5a1e3e" stroke-width="1.7"/>
+
+  <!-- Visible Glans (tiny pearl tip at surface) -->
+  <ellipse cx="410" cy="176" rx="11.5" ry="12.5" fill="url(#glansBright)" stroke="#5a1834" stroke-width="1.8"/>
+  <ellipse cx="406.5" cy="172" rx="3" ry="3.8" fill="#ffd9e6" opacity="0.72"/>
+
+  <!-- Subtle glowing surface ring around visible tip -->
+  <circle cx="410" cy="176" r="19" fill="none" stroke="#ff3d7f" stroke-width="1.5" stroke-dasharray="3.5 3.5"/>
+
+  <!-- ══ READABLE LABELS ══ -->
+  <g font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <!-- Left labels -->
+    <!-- Shaft / Body -->
+    <line x1="238" y1="126" x2="399" y2="126" stroke="#6135c9" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <circle cx="399" cy="126" r="3.5" fill="#9b6bff" stroke="#18121f" stroke-width="1.2"/>
+    <text x="228" y="122" text-anchor="end" font-size="13.5" font-weight="700" fill="#18121f">Internal body (shaft)</text>
+    <text x="228" y="139" text-anchor="end" font-size="11.5" fill="#5c4e68">Sits right under the hood &amp; upper mound</text>
+
+    <!-- Crura / Legs -->
+    <line x1="238" y1="258" x2="314" y2="258" stroke="#6135c9" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <circle cx="314" cy="258" r="3.5" fill="#9b6bff" stroke="#18121f" stroke-width="1.2"/>
+    <text x="228" y="254" text-anchor="end" font-size="13.5" font-weight="700" fill="#6135c9">Clitoral legs (crura)</text>
+    <text x="228" y="271" text-anchor="end" font-size="11.5" fill="#5c4e68">Two sensitive wings curving</text>
+    <text x="228" y="286" text-anchor="end" font-size="11.5" fill="#5c4e68">downward beneath the skin —</text>
+    <text x="228" y="301" text-anchor="end" font-size="11.5" fill="#5c4e68">stimulated by gentle pressure</text>
+
+    <!-- Right labels -->
+    <!-- Visible Tip -->
+    <line x1="428" y1="176" x2="582" y2="176" stroke="#c91854" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <circle cx="428" cy="176" r="3.8" fill="#ff3d7f" stroke="#18121f" stroke-width="1.2"/>
+    <text x="592" y="172" text-anchor="start" font-size="13.5" font-weight="700" fill="#c91854">Visible tip (glans)</text>
+    <text x="592" y="189" text-anchor="start" font-size="11.5" fill="#5c4e68">Just the "tip of the iceberg" —</text>
+    <text x="592" y="204" text-anchor="start" font-size="11.5" fill="#5c4e68">everything around it feels good too</text>
+
+    <!-- Vestibular Bulbs -->
+    <line x1="460" y1="296" x2="582" y2="296" stroke="#6135c9" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <circle cx="460" cy="296" r="3.5" fill="#ff7aaa" stroke="#18121f" stroke-width="1.2"/>
+    <text x="592" y="292" text-anchor="start" font-size="13.5" font-weight="700" fill="#18121f">Vestibular bulbs</text>
+    <text x="592" y="309" text-anchor="start" font-size="11.5" fill="#5c4e68">Soft cushions that fill gently with</text>
+    <text x="592" y="324" text-anchor="start" font-size="11.5" fill="#5c4e68">warm blood as you relax &amp; warm up</text>
+
+    <!-- Bottom takeaway pill -->
+    <rect x="64" y="424" width="692" height="36" rx="18" fill="#efe6ff" stroke="#18121f" stroke-width="1.5"/>
+    <text x="410" y="446" text-anchor="middle" font-size="12" font-weight="600" fill="#18121f">✦ This is why broad palm touch, clothes, or a pillow often feels amazing—no tiny target needed.</text>
+  </g>
+</svg>

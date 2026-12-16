@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" role="img" aria-labelledby="cycle-title cycle-desc">
+  <title id="cycle-title">The Menstrual Cycle — All Four Phases Explained</title>
+  <desc id="cycle-desc">A warm, easy-to-read menstrual cycle wheel showing the four phases: Period (Days 1-5), Follicular (Days 6-13), Ovulation (around Day 14), and Luteal (Days 15-28), with typical energy, mood, and normal discharge notes.</desc>
+
+  <rect width="820" height="440" fill="#fffcf6" rx="18"/>
+
+  <!-- Header -->
+  <text x="410" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="18.5" font-weight="600" fill="#18121f">Your Cycle Isn’t Just Your Period — It Has 4 Phases</text>
+  <text x="410" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.4" fill="#5c4e68">Normal cycles run anywhere from 21 to 35 days (28 is just an average, not a rule)</text>
+
+  <!-- ══ LEFT: CLEAN DONUT WHEEL (CENTERED AT 195, 228) ══ -->
+  <g transform="translate(195, 228)">
+    <!-- Subtle outer ring -->
+    <circle r="134" fill="#fff6ec" stroke="#e4cfc0" stroke-width="1.5"/>
+
+    <!-- Phase 1: Period (Days 1-5 -> ~64 deg, from -90 deg to -26 deg) -->
+    <path d="M 0 -118 A 118 118 0 0 1 106 -52 L 61 -30 A 68 68 0 0 0 0 -68 Z"
+          fill="#ff7aaa" stroke="#18121f" stroke-width="1.8"/>
+
+    <!-- Phase 2: Follicular (Days 6-13 -> ~103 deg, from -26 deg to +77 deg) -->
+    <path d="M 106 -52 A 118 118 0 0 1 26 115 L 15 66 A 68 68 0 0 0 61 -30 Z"
+          fill="#5be0b7" stroke="#18121f" stroke-width="1.8"/>
+
+    <!-- Phase 3: Ovulation (Days 14-16 -> ~38 deg, from +77 deg to +115 deg) -->
+    <path d="M 26 115 A 118 118 0 0 1 -50 107 L -29 62 A 68 68 0 0 0 15 66 Z"
+          fill="#ffc233" stroke="#18121f" stroke-width="1.8"/>
+
+    <!-- Phase 4: Luteal (Days 17-28 -> ~155 deg, from +115 deg to +270 deg) -->
+    <path d="M -50 107 A 118 118 0 0 1 0 -118 L 0 -68 A 68 68 0 0 0 -29 62 Z"
+          fill="#bfa0ff" stroke="#18121f" stroke-width="1.8"/>
+
+    <!-- Center warm cream badge -->
+    <circle r="66" fill="#fffcf6" stroke="#18121f" stroke-width="1.8"/>
+    <text x="0" y="-8" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="16" font-weight="600" fill="#18121f">21–35</text>
+    <text x="0" y="10" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700" fill="#5c4e68">days is</text>
+    <text x="0" y="25" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="700" fill="#c91854">normal</text>
+
+    <!-- Number badges right on each arc -->
+    <circle cx="48" cy="-82" r="13" fill="#fffcf6" stroke="#18121f" stroke-width="1.6"/>
+    <text x="48" y="-78" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#c91854">1</text>
+
+    <circle cx="86" cy="36" r="13" fill="#fffcf6" stroke="#18121f" stroke-width="1.6"/>
+    <text x="86" y="40" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#0e7c5d">2</text>
+
+    <circle cx="-12" cy="94" r="13" fill="#fffcf6" stroke="#18121f" stroke-width="1.6"/>
+    <text x="-12" y="98" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#9a6405">3</text>
+
+    <circle cx="-88" cy="-22" r="13" fill="#fffcf6" stroke="#18121f" stroke-width="1.6"/>
+    <text x="-88" y="-18" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#6135c9">4</text>
+
+    <!-- Day 1 pointer at top -->
+    <text x="0" y="-142" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#c91854">DAY 1 (Period starts) ↓</text>
+  </g>
+
+  <!-- ══ RIGHT: 4 CRISP PHASE CARDS ══ -->
+  <g transform="translate(362, 82)" font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <!-- Phase 1 -->
+    <rect x="0" y="0" width="428" height="72" rx="14" fill="#ffe4ee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="16" y="23" font-size="13" font-weight="800" fill="#c91854">1 · Period (Days 1–5)</text>
+    <text x="16" y="42" font-size="11.5" fill="#18121f">Uterine lining sheds; hormones are at their lowest.</text>
+    <text x="16" y="59" font-size="11.2" fill="#5c4e68">Mild cramps &amp; tiredness are normal. Fainting/blackout pain is NOT.</text>
+
+    <!-- Phase 2 -->
+    <rect x="0" y="84" width="428" height="72" rx="14" fill="#dcfaee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="16" y="107" font-size="13" font-weight="800" fill="#0e7c5d">2 · Follicular Phase (Days 6–13)</text>
+    <text x="16" y="126" font-size="11.5" fill="#18121f">Oestrogen climbs; energy, mood &amp; skin often feel better.</text>
+    <text x="16" y="143" font-size="11.2" fill="#5c4e68">Discharge: light, creamy or slightly sticky (completely normal).</text>
+
+    <!-- Phase 3 -->
+    <rect x="0" y="168" width="428" height="72" rx="14" fill="#fff1cc" stroke="#18121f" stroke-width="1.5"/>
+    <text x="16" y="191" font-size="13" font-weight="800" fill="#9a6405">3 · Ovulation (Mid-cycle, ~Day 14)</text>
+    <text x="16" y="210" font-size="11.5" fill="#18121f">An egg releases; natural lubrication &amp; desire often peak.</text>
+    <text x="16" y="227" font-size="11.2" fill="#5c4e68">Discharge: clear, slippery, stretchy like egg white (healthy sign!).</text>
+
+    <!-- Phase 4 -->
+    <rect x="0" y="252" width="428" height="72" rx="14" fill="#efe6ff" stroke="#18121f" stroke-width="1.5"/>
+    <text x="16" y="275" font-size="13" font-weight="800" fill="#6135c9">4 · Luteal Phase (Days 15–28)</text>
+    <text x="16" y="294" font-size="11.5" fill="#18121f">Progesterone rises then drops—PMS, bloating &amp; mood dips live here.</text>
+    <text x="16" y="311" font-size="11.2" fill="#5c4e68">Discharge: thicker white/cream, slightly drier near period start.</text>
+  </g>
+</svg>

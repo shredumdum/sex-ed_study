@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" role="img" aria-labelledby="pf-title pf-desc">
+  <title id="pf-title">Pelvic Floor Tension and Vaginismus Explained Gently</title>
+  <desc id="pf-desc">A friendly side-by-side comparison showing a relaxed, soft pelvic floor hammock versus involuntary muscle guarding (vaginismus), with a calming three-breath pelvic drop note.</desc>
+
+  <rect width="820" height="380" fill="#fffcf6" rx="18"/>
+
+  <!-- Header -->
+  <text x="410" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="18.5" font-weight="600" fill="#18121f">Why Pain Happens: Relaxed vs. Guarding Pelvic Muscles</text>
+  <text x="410" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.4" fill="#5c4e68">Vaginismus isn’t “being too tight”—it’s an automatic muscle flinch (just like blinking when something nears your eye)</text>
+
+  <!-- ══ LEFT PANEL: RELAXED HAMMOCK ══ -->
+  <g transform="translate(28, 78)">
+    <rect width="370" height="226" rx="18" fill="#dcfaee" stroke="#18121f" stroke-width="1.8"/>
+    <rect x="16" y="14" width="186" height="24" rx="12" fill="#fffcf6" stroke="#18121f" stroke-width="1.3"/>
+    <text x="28" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#0e7c5d" letter-spacing="0.8">RELAXED PELVIC FLOOR</text>
+
+    <!-- Soft curved hammock graphic -->
+    <g transform="translate(185, 114)">
+      <!-- Two soft hip anchor points -->
+      <circle cx="-116" cy="-24" r="9" fill="#fffcf6" stroke="#18121f" stroke-width="1.8"/>
+      <circle cx="116" cy="-24" r="9" fill="#fffcf6" stroke="#18121f" stroke-width="1.8"/>
+      <!-- Soft relaxed curved muscle hammock -->
+      <path d="M -112 -22 Q 0 54 112 -22" fill="none" stroke="#0e7c5d" stroke-width="12" stroke-linecap="round" opacity="0.25"/>
+      <path d="M -112 -22 Q 0 54 112 -22" fill="none" stroke="#0e7c5d" stroke-width="4" stroke-linecap="round"/>
+      <!-- Gentle downward soften arrow -->
+      <path d="M 0 -22 L 0 4 M -7 -3 L 0 5 L 7 -3" fill="none" stroke="#0e7c5d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="translate" values="0 -4;0 4;0 -4" dur="4.5s" repeatCount="indefinite"/>
+      </path>
+      <text x="0" y="-32" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-style="italic" font-size="12.5" fill="#0e7c5d">soft, open &amp; breathing</text>
+    </g>
+
+    <text x="185" y="188" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5" font-weight="700" fill="#18121f">Muscles sit low, soft, and stretchy</text>
+    <text x="185" y="207" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.3" fill="#463a52">Tampons, exams, and touch feel comfortable here.</text>
+  </g>
+
+  <!-- ══ RIGHT PANEL: INVOLUNTARY CLENCH / VAGINISMUS ══ -->
+  <g transform="translate(422, 78)">
+    <rect width="370" height="226" rx="18" fill="#ffe6da" stroke="#18121f" stroke-width="1.8"/>
+    <rect x="16" y="14" width="224" height="24" rx="12" fill="#fffcf6" stroke="#18121f" stroke-width="1.3"/>
+    <text x="28" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#b8421b" letter-spacing="0.8">GUARDING / VAGINISMUS</text>
+
+    <!-- Tense raised/pinched muscle line -->
+    <g transform="translate(185, 114)">
+      <circle cx="-116" cy="-24" r="9" fill="#fffcf6" stroke="#18121f" stroke-width="1.8"/>
+      <circle cx="116" cy="-24" r="9" fill="#fffcf6" stroke="#18121f" stroke-width="1.8"/>
+      <!-- Tight pulled-up zigzag tension -->
+      <path d="M -112 -22 L -60 -18 L -32 -32 L 0 -14 L 32 -32 L 60 -18 L 112 -22" fill="none" stroke="#c91854" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.22"/>
+      <path d="M -112 -22 L -60 -18 L -32 -32 L 0 -14 L 32 -32 L 60 -18 L 112 -22" fill="none" stroke="#c91854" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Upward pinch arrows -->
+      <path d="M 0 18 L 0 -2 M -7 5 L 0 -3 L 7 5" fill="none" stroke="#c91854" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="0" y="34" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-style="italic" font-size="12.5" fill="#c91854">automatic protective clench</text>
+    </g>
+
+    <text x="185" y="188" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.5" font-weight="700" fill="#18121f">Muscles snap shut out of fear or pain</text>
+    <text x="185" y="207" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.3" fill="#463a52">Never “push through.” Very treatable with gentle care.</text>
+  </g>
+
+  <!-- Bottom calm exercise pill -->
+  <rect x="44" y="324" width="732" height="36" rx="18" fill="#fff1cc" stroke="#18121f" stroke-width="1.5"/>
+  <text x="410" y="346" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#18121f">✦ Try a “pelvic drop”: drop your shoulders, unclench your jaw, breathe deep into your belly &amp; let your lower hips go heavy.</text>
+</svg>

@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 620" width="820" height="620" role="img" aria-labelledby="motion-title motion-desc">
+  <title id="motion-title">Where &amp; How: Four Gentle Motion and Pressure Patterns</title>
+  <desc id="motion-desc">An animated, non-graphic educational visual guide showing four gentle ways people explore sensation: slow indirect circles around the clitoral hood, gentle rhythmic gliding across the hood, broad cushioned pressure warming the internal structure beneath, and pausing to breathe if sensation feels too sharp.</desc>
+
+  <defs>
+    <!-- Soft touch aura gradients -->
+    <radialGradient id="roseTouch" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff3d7f" stop-opacity="0.92"/>
+      <stop offset="48%" stop-color="#ff7aaa" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ff7aaa" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coralTouch" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6b3d" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#ff9d7a" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#ff9d7a" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="lavenderBroad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9b6bff" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#ff7aaa" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#efe6ff" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="mintBreath" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#20c997" stop-opacity="0.4"/>
+      <stop offset="65%" stop-color="#5be0b7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#dcfaee" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Reusable soft ghosted upper-vulva schematic (centered at 0,0) -->
+    <g id="ghost-hood">
+      <!-- Outer soft mound silhouette -->
+      <path d="M -46 -32 C -62 -2, -60 44, -34 68 C -16 82, 16 82, 34 68 C 60 44, 62 -2, 46 -32 C 28 -54, -28 -54, -46 -32 Z"
+            fill="#f7e2d4" fill-opacity="0.55" stroke="#b9968c" stroke-width="1.3"/>
+      <!-- Soft inner fold curves -->
+      <path d="M 0 -30 C -18 -20, -24 6, -18 46" fill="none" stroke="#c09394" stroke-width="1.3" stroke-linecap="round"/>
+      <path d="M 0 -30 C 18 -20, 24 6, 18 46" fill="none" stroke="#c09394" stroke-width="1.3" stroke-linecap="round"/>
+      <!-- Clitoral hood arch -->
+      <path d="M -16 -6 C -14 -28, -7 -36, 0 -36 C 7 -36, 14 -28, 16 -6 C 10 -12, 5 -16, 0 -16 C -5 -16, -10 -12, -16 -6 Z"
+            fill="#f2c4c0" fill-opacity="0.72" stroke="#8a5f58" stroke-width="1.4"/>
+      <!-- Tiny clitoral tip tucked beneath hood -->
+      <ellipse cx="0" cy="-5" rx="6.5" ry="7.5" fill="#e5809a" fill-opacity="0.7" stroke="#8c4459" stroke-width="1.2"/>
+    </g>
+
+    <!-- Circular orbit path for Tile 1 -->
+    <path id="orbit-path" d="M 0 -32 A 30 28 0 1 1 -0.1 -32 Z"/>
+    <!-- Gentle side-to-side arc path for Tile 2 -->
+    <path id="glide-path" d="M -30 -14 Q 0 -24 30 -14 Q 0 -4 -30 -14 Z"/>
+  </defs>
+
+  <!-- Paper canvas -->
+  <rect width="820" height="620" fill="#fffcf6" rx="18"/>
+
+  <!-- Header -->
+  <text x="410" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="18.5" font-weight="600" fill="#18121f">Where &amp; How — Four Gentle Patterns (Animated Guide)</text>
+  <text x="410" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" fill="#5c4e68">Watch the pace: slow, light, cushioned, and unhurried. Notice how touch stays around or over the soft hood—not jabbing the tip.</text>
+
+  <!-- ══ TILE 1: INDIRECT CIRCLES AROUND THE HOOD ══ -->
+  <g transform="translate(26, 78)">
+    <rect width="374" height="248" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.8"/>
+    <!-- Top pill -->
+    <rect x="16" y="14" width="212" height="24" rx="12" fill="#ffe4ee" stroke="#18121f" stroke-width="1.2"/>
+    <text x="28" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#c91854" letter-spacing="0.8">01 · INDIRECT CIRCLES</text>
+
+    <!-- Visual center -->
+    <g transform="translate(187, 118)">
+      <use href="#ghost-hood"/>
+      <!-- Dashed circular path around hood -->
+      <ellipse cx="0" cy="-4" rx="30" ry="28" fill="none" stroke="#ff3d7f" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.65"/>
+
+      <!-- Animated orbiting fingertip aura -->
+      <g>
+        <animateMotion dur="5.2s" repeatCount="indefinite" path="M 0 -32 A 30 28 0 1 1 -0.1 -32 Z"/>
+        <circle cx="0" cy="0" r="18" fill="url(#roseTouch)">
+          <animate attributeName="r" values="15;21;15" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="0" cy="0" r="6" fill="#ff3d7f" stroke="#fffcf6" stroke-width="1.8"/>
+      </g>
+    </g>
+
+    <!-- Caption -->
+    <text x="187" y="216" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.2" font-weight="600" fill="#18121f">Slow, light circles around or through the hood</text>
+    <text x="187" y="233" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.4" fill="#5c4e68">Gentle on the skin—avoids sharp direct pressure on the tip</text>
+  </g>
+
+  <!-- ══ TILE 2: GENTLE SIDE-TO-SIDE GLIDE ══ -->
+  <g transform="translate(420, 78)">
+    <rect width="374" height="248" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.8"/>
+    <rect x="16" y="14" width="212" height="24" rx="12" fill="#ffe6da" stroke="#18121f" stroke-width="1.2"/>
+    <text x="28" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#b8421b" letter-spacing="0.8">02 · SOFT RHYTHMIC GLIDE</text>
+
+    <g transform="translate(187, 118)">
+      <use href="#ghost-hood"/>
+      <!-- Dashed gentle arc across cushioned hood -->
+      <path d="M -30 -14 Q 0 -24 30 -14" fill="none" stroke="#ff6b3d" stroke-width="1.8" stroke-dasharray="4 4" opacity="0.7"/>
+      <path d="M -30 -14 Q 0 -4 30 -14" fill="none" stroke="#ff6b3d" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.4"/>
+
+      <!-- Animated gliding fingertip aura -->
+      <g>
+        <animateMotion dur="4.6s" repeatCount="indefinite" path="M -30 -14 Q 0 -24 30 -14 Q 0 -4 -30 -14 Z"/>
+        <circle cx="0" cy="0" r="18" fill="url(#coralTouch)">
+          <animate attributeName="r" values="14;20;14" dur="2.3s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="0" cy="0" r="6" fill="#ff6b3d" stroke="#fffcf6" stroke-width="1.8"/>
+      </g>
+    </g>
+
+    <text x="187" y="216" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.2" font-weight="600" fill="#18121f">Steady side-to-side sweep over the soft hood</text>
+    <text x="187" y="233" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.4" fill="#5c4e68">Even, unhurried rhythm beats going fast or pressing hard</text>
+  </g>
+
+  <!-- ══ TILE 3: BROAD CUSHIONED PRESSURE (PALM / CLOTHES / PILLOW) ══ -->
+  <g transform="translate(26, 346)">
+    <rect width="374" height="248" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.8"/>
+    <rect x="16" y="14" width="234" height="24" rx="12" fill="#efe6ff" stroke="#18121f" stroke-width="1.2"/>
+    <text x="28" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#6135c9" letter-spacing="0.8">03 · BROAD CUSHIONED PRESSURE</text>
+
+    <g transform="translate(187, 118)">
+      <use href="#ghost-hood"/>
+      <!-- Faint hint of internal clitoral wishbone branches warming up underneath -->
+      <path d="M 0 -16 C -16 -6, -32 14, -36 44 M 0 -16 C 16 -6, 32 14, 36 44"
+            fill="none" stroke="#9b6bff" stroke-width="5" stroke-linecap="round" opacity="0.28">
+        <animate attributeName="opacity" values="0.16;0.45;0.16" dur="4.8s" repeatCount="indefinite"/>
+      </path>
+
+      <!-- Wide, gentle pulsing warmth aura (palm / cotton fabric / folded pillow) -->
+      <ellipse cx="0" cy="-2" rx="46" ry="40" fill="url(#lavenderBroad)">
+        <animate attributeName="rx" values="34;54;34" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="30;46;30" dur="4.8s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="0" cy="-2" rx="34" ry="29" fill="none" stroke="#9b6bff" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.65">
+        <animate attributeName="rx" values="26;46;26" dur="4.8s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="22;40;22" dur="4.8s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+
+    <text x="187" y="216" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.2" font-weight="600" fill="#18121f">Soft, wide pressure (palm, clothes, or pillow)</text>
+    <text x="187" y="233" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.4" fill="#5c4e68">Gently warms the deeper wishbone branches underneath</text>
+  </g>
+
+  <!-- ══ TILE 4: PAUSE & BREATHE (OVERSTIMULATION RESET) ══ -->
+  <g transform="translate(420, 346)">
+    <rect width="374" height="248" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.8"/>
+    <rect x="16" y="14" width="218" height="24" rx="12" fill="#dcfaee" stroke="#18121f" stroke-width="1.2"/>
+    <text x="28" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#0e7c5d" letter-spacing="0.8">04 · PAUSE &amp; BREATHE</text>
+
+    <g transform="translate(187, 118)">
+      <!-- Concentric calm breathing halos -->
+      <circle cx="0" cy="0" r="56" fill="url(#mintBreath)">
+        <animate attributeName="r" values="40;64;40" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="44" fill="none" stroke="#20c997" stroke-width="1.6" stroke-dasharray="5 4" opacity="0.65">
+        <animate attributeName="r" values="33;50;33" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="28" fill="#dcfaee" stroke="#0e7c5d" stroke-width="1.5">
+        <animate attributeName="r" values="24;34;24" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="0" y="4" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-style="italic" font-size="11.5" fill="#0e7c5d">breathe</text>
+    </g>
+
+    <text x="187" y="216" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12.2" font-weight="600" fill="#18121f">Lift off &amp; take three slow breaths</text>
+    <text x="187" y="233" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.4" fill="#5c4e68">If anything feels sharp or numb, pause 30 seconds to reset</text>
+  </g>
+</svg>

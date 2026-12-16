@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 600" width="860" height="600" role="img" aria-labelledby="wmap-title wmap-desc">
+  <title id="wmap-title">What’s Actually Down There: A Warm Watercolour Anatomy Guide</title>
+  <desc id="wmap-desc">A lifelike, non-explicit, hand-painted watercolour anatomical illustration depicting natural Indian honey-brown skin with realistically deeper warm-brown and dusty-rose inner folds, natural soft shading, subtle hair wisps, and plain-English labels for the mons pubis, outer lips, inner lips, clitoral hood, clitoral tip, urethral opening, vaginal opening, and perineum.</desc>
+
+  <defs>
+    <!-- Organic watercolour edge & paper grain filters -->
+    <filter id="wcEdge" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.032" numOctaves="3" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+
+    <filter id="wcWash" x="-12%" y="-12%" width="124%" height="124%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="4" seed="12" result="n"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="blur"/>
+      <feDisplacementMap in="blur" in2="n" scale="5"/>
+    </filter>
+
+    <filter id="paperNoise" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" result="grain"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.32  0 0 0 0 0.25  0 0 0 0.038 0"/>
+    </filter>
+
+    <!-- Lifelike Indian honey-caramel skin transitioning naturally to deeper melanin along creases -->
+    <radialGradient id="bgPaperHalo" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#f7dfd0" stop-opacity="0.72"/>
+      <stop offset="58%" stop-color="#fae9dc" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#fffcf6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft inner-thigh / pelvis natural warmth -->
+    <radialGradient id="pelvisSkin" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#d7a07d"/>
+      <stop offset="68%" stop-color="#c98e6a"/>
+      <stop offset="100%" stop-color="#b87a58"/>
+    </radialGradient>
+
+    <!-- Outer labia (Labia majora): warm wheat-caramel deepening naturally near edges/groin -->
+    <linearGradient id="outerLeft" x1="15%" y1="10%" x2="95%" y2="88%">
+      <stop offset="0%" stop-color="#d89f7b"/>
+      <stop offset="48%" stop-color="#c48562"/>
+      <stop offset="85%" stop-color="#a1654b"/>
+      <stop offset="100%" stop-color="#8b523d"/>
+    </linearGradient>
+
+    <linearGradient id="outerRight" x1="85%" y1="10%" x2="5%" y2="88%">
+      <stop offset="0%" stop-color="#d89f7b"/>
+      <stop offset="48%" stop-color="#c48562"/>
+      <stop offset="85%" stop-color="#a1654b"/>
+      <stop offset="100%" stop-color="#8b523d"/>
+    </linearGradient>
+
+    <!-- Natural melanin transition on inner labia (Labia minora): warm rose-brown to deeper plum-umber outer edge -->
+    <linearGradient id="innerLeft" x1="0%" y1="45%" x2="100%" y2="55%">
+      <stop offset="0%" stop-color="#7c4746"/>
+      <stop offset="38%" stop-color="#9e5d5e"/>
+      <stop offset="82%" stop-color="#c27a7e"/>
+      <stop offset="100%" stop-color="#d48e91"/>
+    </linearGradient>
+
+    <linearGradient id="innerRight" x1="100%" y1="45%" x2="0%" y2="55%">
+      <stop offset="0%" stop-color="#7c4746"/>
+      <stop offset="38%" stop-color="#9e5d5e"/>
+      <stop offset="82%" stop-color="#c27a7e"/>
+      <stop offset="100%" stop-color="#d48e91"/>
+    </linearGradient>
+
+    <!-- Moist inner vestibule gradient -->
+    <radialGradient id="vestibuleDeep" cx="50%" cy="54%" r="55%">
+      <stop offset="0%" stop-color="#b96d76"/>
+      <stop offset="65%" stop-color="#cf868d"/>
+      <stop offset="100%" stop-color="#a25c64"/>
+    </radialGradient>
+
+    <!-- Clitoral hood: warm natural two-toned brown-rose -->
+    <radialGradient id="hoodGrad" cx="50%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#b87664"/>
+      <stop offset="65%" stop-color="#945650"/>
+      <stop offset="100%" stop-color="#7c4344"/>
+    </radialGradient>
+
+    <!-- Clitoral glans: soft natural dusky rose pearl -->
+    <radialGradient id="glansReal" cx="42%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#eba2aa"/>
+      <stop offset="55%" stop-color="#c76979"/>
+      <stop offset="100%" stop-color="#964255"/>
+    </radialGradient>
+
+    <radialGradient id="introitusDepth" cx="50%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#6c2f3b"/>
+      <stop offset="65%" stop-color="#964957"/>
+      <stop offset="100%" stop-color="#ba6976"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Textured warm cream paper canvas -->
+  <rect width="860" height="600" fill="#fffcf6" rx="18"/>
+  <ellipse cx="430" cy="304" rx="235" ry="235" fill="url(#bgPaperHalo)" filter="url(#wcWash)"/>
+
+  <!-- Soft corner botanical flourishes -->
+  <g stroke="#9d7b6f" stroke-width="1.2" fill="none" opacity="0.45" stroke-linecap="round">
+    <path d="M 34 74 Q 56 50 88 46"/>
+    <path d="M 52 58 Q 43 44 55 36 Q 64 46 52 58 Z" fill="#dcfaee"/>
+    <path d="M 70 49 Q 76 34 88 38 Q 82 50 70 49 Z" fill="#ffe4ee"/>
+    <path d="M 838 518 Q 818 538 796 544"/>
+    <path d="M 824 530 Q 832 542 820 550 Q 812 540 824 530 Z" fill="#dcfaee"/>
+    <path d="M 808 538 Q 802 552 792 548 Q 798 538 808 538 Z" fill="#efe6ff"/>
+  </g>
+
+  <!-- ══ LIFELIKE WATERCOLOUR ANATOMICAL STUDY (CENTERED AT x=430) ══ -->
+  <g id="watercolor-anatomy" transform="translate(0, 12)">
+    <!-- Soft outer thigh & groin shadow wash (organic watercolour bleed) -->
+    <path d="M 314 148 C 280 220, 282 355, 326 442 C 354 490, 392 506, 430 506 C 468 506, 506 490, 534 442 C 578 355, 580 220, 546 148 C 522 92, 480 68, 430 68 C 380 68, 338 92, 314 148 Z"
+          fill="url(#pelvisSkin)" opacity="0.34" filter="url(#wcWash)"/>
+
+    <!-- Natural groin crease shading (realistic Indian melanin warmth where thighs meet) -->
+    <path d="M 326 160 C 296 226, 294 344, 338 424" fill="none" stroke="#8a523e" stroke-width="9" stroke-linecap="round" opacity="0.22" filter="url(#wcWash)"/>
+    <path d="M 534 160 C 564 226, 566 344, 522 424" fill="none" stroke="#8a523e" stroke-width="9" stroke-linecap="round" opacity="0.22" filter="url(#wcWash)"/>
+
+    <!-- Mons Pubis (soft cushioned upper triangle/mound) -->
+    <path d="M 342 152 C 344 98, 380 74, 430 74 C 480 74, 516 98, 518 152 C 492 174, 368 174, 342 152 Z"
+          fill="url(#pelvisSkin)" filter="url(#wcEdge)"/>
+    <path d="M 346 144 C 350 98, 384 78, 430 78 C 476 78, 510 98, 514 144"
+          fill="none" stroke="#6c4539" stroke-width="1.4" opacity="0.7" stroke-linecap="round"/>
+
+    <!-- Subtle natural soft hair wisps on mons & upper outer lips (normalising real adult skin) -->
+    <g stroke="#4a2e26" stroke-width="1.05" fill="none" opacity="0.36" stroke-linecap="round">
+      <path d="M 392 94 Q 396 102 390 108"/><path d="M 410 88 Q 414 96 408 103"/>
+      <path d="M 428 86 Q 432 95 426 102"/><path d="M 446 90 Q 450 98 444 105"/>
+      <path d="M 464 96 Q 468 104 462 111"/><path d="M 378 108 Q 382 116 376 122"/>
+      <path d="M 400 108 Q 405 117 399 124"/><path d="M 422 104 Q 427 113 421 120"/>
+      <path d="M 440 107 Q 445 116 439 123"/><path d="M 476 112 Q 480 120 474 127"/>
+      <path d="M 366 126 Q 370 134 364 140"/><path d="M 490 128 Q 494 136 488 142"/>
+      <path d="M 342 184 Q 338 193 344 199"/><path d="M 518 186 Q 522 195 516 201"/>
+      <path d="M 332 232 Q 328 240 334 247"/><path d="M 528 234 Q 532 242 526 249"/>
+    </g>
+
+    <!-- Soft warm skin bridge under lower meeting point (prevents any pale seam) -->
+    <ellipse cx="430" cy="462" rx="34" ry="20" fill="#ba8061" opacity="0.85" filter="url(#wcEdge)"/>
+
+    <!-- Outer Lips (Labia Majora) — lush, cushioned, naturally organic watercolour folds -->
+    <path d="M 346 146 C 308 202, 306 326, 352 418 C 372 456, 402 474, 430 476 C 412 448, 378 400, 372 316 C 366 238, 382 182, 402 152 C 384 144, 362 142, 346 146 Z"
+          fill="url(#outerLeft)" filter="url(#wcEdge)"/>
+    <path d="M 514 146 C 552 202, 554 326, 508 418 C 488 456, 458 474, 430 476 C 448 448, 482 400, 488 316 C 494 238, 478 182, 458 152 C 476 144, 498 142, 514 146 Z"
+          fill="url(#outerRight)" filter="url(#wcEdge)"/>
+
+    <!-- Hand-drawn sepia-ink contour strokes for outer lips -->
+    <path d="M 346 148 C 310 206, 310 326, 354 416 C 374 454, 402 472, 430 474"
+          fill="none" stroke="#5c382e" stroke-width="1.75" stroke-linecap="round"/>
+    <path d="M 514 148 C 550 206, 550 326, 506 416 C 486 454, 458 472, 430 474"
+          fill="none" stroke="#5c382e" stroke-width="1.75" stroke-linecap="round"/>
+    <!-- Soft specular watercolour warmth on outer lip cushions -->
+    <path d="M 344 216 C 334 268, 336 332, 358 386" fill="none" stroke="#f0c3a6" stroke-width="7" stroke-linecap="round" opacity="0.34" filter="url(#wcWash)"/>
+    <path d="M 516 216 C 526 268, 524 332, 502 386" fill="none" stroke="#f0c3a6" stroke-width="7" stroke-linecap="round" opacity="0.34" filter="url(#wcWash)"/>
+
+    <!-- Moist inner vestibule backdrop -->
+    <path d="M 394 162 C 366 218, 364 336, 394 414 C 406 444, 418 456, 430 458 C 442 456, 454 444, 466 414 C 496 336, 494 218, 466 162 C 450 146, 410 146, 394 162 Z"
+          fill="url(#vestibuleDeep)" filter="url(#wcEdge)"/>
+
+    <!-- Inner Lips (Labia Minora) — organic, softly ruffled, slight realistic asymmetry, naturally darker melanin edge! -->
+    <path d="M 430 146 C 404 152, 378 184, 370 236 C 362 290, 368 348, 390 400 C 402 426, 416 440, 430 444 C 418 422, 402 382, 398 326 C 394 272, 400 220, 416 188 C 421 179, 426 173, 430 171 Z"
+          fill="url(#innerLeft)" filter="url(#wcEdge)"/>
+    <path d="M 430 146 C 456 152, 480 186, 486 240 C 492 292, 484 352, 466 402 C 455 427, 443 440, 430 444 C 442 422, 458 382, 462 326 C 466 272, 460 220, 444 188 C 439 179, 434 173, 430 171 Z"
+          fill="url(#innerRight)" filter="url(#wcEdge)"/>
+
+    <!-- Delicate organic sepia contour & fold lines on inner lips -->
+    <path d="M 412 154 C 388 176, 374 214, 370 256 C 366 306, 376 364, 396 408 C 406 428, 418 440, 430 443"
+          fill="none" stroke="#5b3135" stroke-width="1.65" stroke-linecap="round"/>
+    <path d="M 448 154 C 470 178, 484 216, 486 260 C 488 308, 478 366, 460 408 C 451 428, 441 440, 430 443"
+          fill="none" stroke="#5b3135" stroke-width="1.65" stroke-linecap="round"/>
+    <!-- Tiny organic fold texture strokes (real inner lips aren't flat plastic) -->
+    <path d="M 384 250 C 378 274, 380 302, 388 326" fill="none" stroke="#6d3a40" stroke-width="1" opacity="0.45" stroke-linecap="round"/>
+    <path d="M 474 256 C 480 280, 478 308, 470 330" fill="none" stroke="#6d3a40" stroke-width="1" opacity="0.45" stroke-linecap="round"/>
+
+    <!-- Clitoral Hood (Prepuce) — soft, naturally shaded arch -->
+    <path d="M 404 194 C 406 158, 418 140, 430 140 C 442 140, 454 158, 456 194 C 446 182, 438 175, 430 175 C 422 175, 414 182, 404 194 Z"
+          fill="url(#hoodGrad)" filter="url(#wcEdge)"/>
+    <path d="M 406 192 C 409 158, 419 142, 430 142 C 441 142, 451 158, 454 192 C 445 181, 438 175, 430 175 C 422 175, 415 181, 406 192"
+          fill="none" stroke="#58302f" stroke-width="1.65" stroke-linejoin="round"/>
+
+    <!-- Clitoral Glans (soft pearl tip tucked naturally under the hood) -->
+    <ellipse cx="430" cy="193" rx="11.5" ry="13.5" fill="url(#glansReal)" stroke="#622b3c" stroke-width="1.5"/>
+    <ellipse cx="426.5" cy="188.5" rx="3.2" ry="4.4" fill="#f7cfd6" opacity="0.6"/>
+
+    <!-- Gentle dashed ring highlighting the clitoral hood zone -->
+    <ellipse cx="430" cy="186" rx="32" ry="28" fill="none" stroke="#ff3d7f" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.58"/>
+
+    <!-- Urethral Opening (small, distinct opening below clitoris) -->
+    <ellipse cx="430" cy="252" rx="4.5" ry="6.2" fill="#7c3e49" stroke="#542731" stroke-width="1.25"/>
+    <circle cx="430" cy="252" r="11" fill="none" stroke="#9b6bff" stroke-width="1.2" stroke-dasharray="2.5 3" opacity="0.55"/>
+
+    <!-- Vaginal Opening (Introitus) — realistic soft organic rim with warm depth -->
+    <path d="M 430 288 C 414 292, 405 318, 407 352 C 409 380, 419 398, 430 400 C 441 398, 451 380, 453 352 C 455 318, 446 292, 430 288 Z"
+          fill="url(#introitusDepth)" filter="url(#wcEdge)"/>
+    <path d="M 430 290 C 416 294, 408 320, 410 352 C 412 378, 420 396, 430 398 C 440 396, 448 378, 450 352 C 452 320, 444 294, 430 290 Z"
+          fill="none" stroke="#5d2834" stroke-width="1.5"/>
+
+    <!-- Perineum soft contour -->
+    <path d="M 398 478 Q 430 494 462 478" fill="none" stroke="#7c5247" stroke-width="1.5" stroke-linecap="round" opacity="0.72"/>
+    <path d="M 412 492 Q 430 500 448 492" fill="none" stroke="#7c5247" stroke-width="1.2" stroke-linecap="round" opacity="0.45"/>
+  </g>
+
+  <!-- Subtle overall watercolour paper grain overlay -->
+  <rect width="860" height="600" filter="url(#paperNoise)" rx="18" pointer-events="none"/>
+
+  <!-- ══ WARM ELDER-SISTER CALLOUT LABELS ══ -->
+  <g font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <!-- Title -->
+    <text x="430" y="38" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="18.5" font-weight="600" fill="#18121f">What’s Actually Down There (Real Skin, Zero Airbrushing)</text>
+    <text x="430" y="58" text-anchor="middle" font-size="12.2" fill="#5c4e68">Notice how natural brown skin gently deepens along the folds—that two-toned pigment is 100% normal melanin</text>
+
+    <!-- LEFT LABELS -->
+    <!-- 1. Mons pubis -->
+    <line x1="244" y1="112" x2="368" y2="112" stroke="#6c4539" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <circle cx="368" cy="112" r="3.6" fill="#ff6b3d" stroke="#18121f" stroke-width="1.2"/>
+    <text x="234" y="108" text-anchor="end" font-size="14" font-weight="700" fill="#18121f">Mons pubis</text>
+    <text x="234" y="126" text-anchor="end" font-size="11.8" fill="#5c4e68">Soft cushioned mound at the top</text>
+
+    <!-- 2. Clitoral hood -->
+    <line x1="244" y1="184" x2="407" y2="184" stroke="#c91854" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <circle cx="407" cy="184" r="3.8" fill="#ff3d7f" stroke="#18121f" stroke-width="1.2"/>
+    <text x="234" y="180" text-anchor="end" font-size="14" font-weight="700" fill="#c91854">Clitoral hood</text>
+    <text x="234" y="198" text-anchor="end" font-size="11.8" fill="#5c4e68">Soft skin covering the tip—start</text>
+    <text x="234" y="213" text-anchor="end" font-size="11.8" fill="#5c4e68">here with light, indirect circles</text>
+
+    <!-- 3. Outer lips -->
+    <line x1="244" y1="306" x2="328" y2="306" stroke="#6c4539" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <circle cx="328" cy="306" r="3.6" fill="#ff6b3d" stroke="#18121f" stroke-width="1.2"/>
+    <text x="234" y="302" text-anchor="end" font-size="14" font-weight="700" fill="#18121f">Outer lips (Labia majora)</text>
+    <text x="234" y="320" text-anchor="end" font-size="11.8" fill="#5c4e68">Soft protective folds; naturally</text>
+    <text x="234" y="335" text-anchor="end" font-size="11.8" fill="#5c4e68">darker along the groin creases</text>
+
+    <!-- 4. Inner lips -->
+    <line x1="244" y1="408" x2="380" y2="408" stroke="#6c4539" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <circle cx="380" cy="408" r="3.6" fill="#ff3d7f" stroke="#18121f" stroke-width="1.2"/>
+    <text x="234" y="404" text-anchor="end" font-size="14" font-weight="700" fill="#18121f">Inner lips (Labia minora)</text>
+    <text x="234" y="422" text-anchor="end" font-size="11.8" fill="#5c4e68">Naturally deeper brown/plum on</text>
+    <text x="234" y="437" text-anchor="end" font-size="11.8" fill="#5c4e68">most Indian skin—totally normal!</text>
+
+    <!-- RIGHT LABELS -->
+    <!-- 5. Clitoral tip -->
+    <line x1="442" y1="205" x2="616" y2="205" stroke="#c91854" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <circle cx="442" cy="205" r="3.8" fill="#ff3d7f" stroke="#18121f" stroke-width="1.2"/>
+    <text x="626" y="199" text-anchor="start" font-size="14" font-weight="700" fill="#c91854">Clitoral tip (glans)</text>
+    <text x="626" y="217" text-anchor="start" font-size="11.8" fill="#5c4e68">Super sensitive—usually too sharp</text>
+    <text x="626" y="232" text-anchor="start" font-size="11.8" fill="#5c4e68">if poked directly while dry</text>
+
+    <!-- 6. Urethral opening -->
+    <line x1="437" y1="264" x2="616" y2="278" stroke="#6135c9" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <circle cx="437" cy="264" r="3.6" fill="#9b6bff" stroke="#18121f" stroke-width="1.2"/>
+    <text x="626" y="276" text-anchor="start" font-size="14" font-weight="700" fill="#6135c9">Urethral opening</text>
+    <text x="626" y="294" text-anchor="start" font-size="11.8" fill="#5c4e68">Tiny hole where pee comes out—</text>
+    <text x="626" y="309" text-anchor="start" font-size="11.8" fill="#5c4e68">separate from your vagina</text>
+
+    <!-- 7. Vaginal opening -->
+    <line x1="454" y1="364" x2="616" y2="364" stroke="#0e7c5d" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <circle cx="454" cy="364" r="3.6" fill="#20c997" stroke="#18121f" stroke-width="1.2"/>
+    <text x="626" y="360" text-anchor="start" font-size="14" font-weight="700" fill="#18121f">Vaginal opening</text>
+    <text x="626" y="378" text-anchor="start" font-size="11.8" fill="#5c4e68">Period flow exits here—zero need</text>
+    <text x="626" y="393" text-anchor="start" font-size="11.8" fill="#5c4e68">to put fingers inside for pleasure</text>
+
+    <!-- 8. Perineum -->
+    <line x1="458" y1="494" x2="616" y2="494" stroke="#6c4539" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <circle cx="458" cy="494" r="3.6" fill="#ffc233" stroke="#18121f" stroke-width="1.2"/>
+    <text x="626" y="490" text-anchor="start" font-size="14" font-weight="700" fill="#18121f">Perineum</text>
+    <text x="626" y="508" text-anchor="start" font-size="11.8" fill="#5c4e68">Smooth skin below the vulva</text>
+
+    <!-- Footer caption -->
+    <text x="430" y="574" text-anchor="middle" font-size="11.8" font-style="italic" fill="#766682">Hand-styled watercolour anatomy · Real bodies have texture, melanin variation, slight asymmetry &amp; hair—all 100% normal</text>
+  </g>
+</svg>

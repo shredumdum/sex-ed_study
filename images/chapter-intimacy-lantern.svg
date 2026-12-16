@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="consent-title consent-desc">
+  <title id="consent-title">Warmth, Consent, and Boundaries</title>
+  <desc id="consent-desc">A warm sepia-ink and watercolour-style editorial banner showing a glowing golden paper lantern surrounded by jasmine vines and three calm pillars of healthy intimacy: Enthusiastic Yes, Safe to Pause, and Your Boundaries Always Count.</desc>
+
+  <defs>
+    <radialGradient id="lanternGlow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#fff1cc" stop-opacity="0.95"/>
+      <stop offset="48%" stop-color="#ffe6da" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fffcf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lanternBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe5a3"/>
+      <stop offset="55%" stop-color="#ffc278"/>
+      <stop offset="100%" stop-color="#f29d7e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="440" fill="#fffcf6" rx="18"/>
+  <ellipse cx="480" cy="215" rx="340" ry="185" fill="url(#lanternGlow)"/>
+
+  <!-- Decorative sepia botanical jasmine vines left & right -->
+  <g stroke="#6d4b43" stroke-width="1.6" fill="none" stroke-linecap="round" opacity="0.72">
+    <path d="M 110 340 C 170 280, 200 180, 290 120"/>
+    <path d="M 150 295 Q 126 270 144 252 Q 165 268 150 295 Z" fill="#dcfaee"/>
+    <path d="M 188 238 Q 214 226 218 248 Q 198 258 188 238 Z" fill="#dcfaee"/>
+    <path d="M 238 170 Q 216 146 238 134 Q 256 150 238 170 Z" fill="#ffe4ee"/>
+    <circle cx="290" cy="120" r="8" fill="#fffcf6" stroke="#c91854" stroke-width="1.5"/>
+
+    <path d="M 850 340 C 790 280, 760 180, 670 120"/>
+    <path d="M 810 295 Q 834 270 816 252 Q 795 268 810 295 Z" fill="#dcfaee"/>
+    <path d="M 772 238 Q 746 226 742 248 Q 762 258 772 238 Z" fill="#dcfaee"/>
+    <path d="M 722 170 Q 744 146 722 134 Q 704 150 722 170 Z" fill="#efe6ff"/>
+    <circle cx="670" cy="120" r="8" fill="#fffcf6" stroke="#6135c9" stroke-width="1.5"/>
+  </g>
+
+  <!-- Central warm glowing Indian brass/paper lantern -->
+  <g transform="translate(480, 178)">
+    <!-- Cord -->
+    <line x1="0" y1="-178" x2="0" y2="-92" stroke="#6d4b43" stroke-width="2"/>
+    <circle cx="0" cy="-92" r="6" fill="#ffc233" stroke="#18121f" stroke-width="1.6"/>
+    <!-- Top cap -->
+    <path d="M -32 -80 Q 0 -92 32 -80 L 26 -70 L -26 -70 Z" fill="#7c5649" stroke="#18121f" stroke-width="1.6"/>
+    <!-- Lantern body -->
+    <path d="M -28 -70 C -62 -46, -64 38, -28 68 L 28 68 C 64 38, 62 -46, 28 -70 Z"
+          fill="url(#lanternBody)" stroke="#18121f" stroke-width="2"/>
+    <!-- Vertical ribs -->
+    <path d="M -12 -70 C -26 -24, -26 24, -12 68" fill="none" stroke="#8a5646" stroke-width="1.3" opacity="0.7"/>
+    <path d="M 12 -70 C 26 -24, 26 24, 12 68" fill="none" stroke="#8a5646" stroke-width="1.3" opacity="0.7"/>
+    <!-- Inner warm heart/flame light -->
+    <ellipse cx="0" cy="0" rx="18" ry="26" fill="#fffcf6" opacity="0.65"/>
+    <!-- Bottom cap & tassel -->
+    <rect x="-24" y="68" width="48" height="10" rx="4" fill="#7c5649" stroke="#18121f" stroke-width="1.6"/>
+    <path d="M 0 78 L 0 110 M -5 86 L -9 108 M 5 86 L 9 108" stroke="#c91854" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Tiny hand-drawn stars around lantern -->
+    <g fill="#ffc233" stroke="#6d4b43" stroke-width="0.9">
+      <path d="M -98 -34 L -94 -26 L -86 -22 L -94 -18 L -98 -10 L -102 -18 L -110 -22 L -102 -26 Z"/>
+      <path d="M 102 -46 L 105 -39 L 112 -36 L 105 -33 L 102 -26 L 99 -33 L 92 -36 L 99 -39 Z"/>
+      <circle cx="-86" cy="48" r="3"/><circle cx="90" cy="36" r="3.5"/>
+    </g>
+  </g>
+
+  <!-- Three calm pillar chips along bottom -->
+  <g font-family="'Plus Jakarta Sans', system-ui, sans-serif" transform="translate(0, 344)">
+    <rect x="74" y="0" width="246" height="58" rx="16" fill="#ffe4ee" stroke="#18121f" stroke-width="1.6"/>
+    <text x="197" y="25" text-anchor="middle" font-size="13" font-weight="800" fill="#c91854">1 · Enthusiastic Yes</text>
+    <text x="197" y="44" text-anchor="middle" font-size="11.3" fill="#463a52">Silence or guilt is never consent</text>
+
+    <rect x="357" y="0" width="246" height="58" rx="16" fill="#dcfaee" stroke="#18121f" stroke-width="1.6"/>
+    <text x="480" y="25" text-anchor="middle" font-size="13" font-weight="800" fill="#0e7c5d">2 · Safe to Pause</text>
+    <text x="480" y="44" text-anchor="middle" font-size="11.3" fill="#463a52">You can stop at any second</text>
+
+    <rect x="640" y="0" width="246" height="58" rx="16" fill="#efe6ff" stroke="#18121f" stroke-width="1.6"/>
+    <text x="763" y="25" text-anchor="middle" font-size="13" font-weight="800" fill="#6135c9">3 · Mutual Care</text>
+    <text x="763" y="44" text-anchor="middle" font-size="11.3" fill="#463a52">Respect, protection &amp; honesty</text>
+  </g>
+</svg>

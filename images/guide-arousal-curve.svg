@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 380" width="820" height="380" role="img" aria-labelledby="curve-title curve-desc">
+  <title id="curve-title">What Actually Happens Step by Step: Body Roadmap</title>
+  <desc id="curve-desc">A friendly five-stage timeline curve showing how female arousal builds: 1. Warm-up and headspace, 2. Tingling and fullness building, 3. Staying steady on one rhythm, 4. Release or stopping warm, and 5. Cool-down and sensitivity.</desc>
+
+  <defs>
+    <linearGradient id="curveFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffe6da" stop-opacity="0.55"/>
+      <stop offset="40%" stop-color="#efe6ff" stop-opacity="0.65"/>
+      <stop offset="72%" stop-color="#ffe4ee" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#dcfaee" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="curveLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff6b3d"/>
+      <stop offset="45%" stop-color="#9b6bff"/>
+      <stop offset="75%" stop-color="#ff3d7f"/>
+      <stop offset="100%" stop-color="#20c997"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="820" height="380" fill="#fffcf6" rx="18"/>
+
+  <!-- Header -->
+  <text x="410" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="18.5" font-weight="600" fill="#18121f">What Actually Happens — From Minute 0 to Afterwards</text>
+  <text x="410" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" fill="#5c4e68">So nothing surprises you along the way (and you can pause or stop at any point on this curve)</text>
+
+  <!-- Chart ground -->
+  <line x1="48" y1="240" x2="772" y2="240" stroke="#e4cfc0" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Soft area fill under gentle arousal wave -->
+  <path d="M 60 240 C 125 236, 175 224, 240 202 C 325 174, 390 156, 470 144 C 535 134, 575 102, 610 102 C 648 102, 675 178, 760 218 L 760 240 Z"
+        fill="url(#curveFill)"/>
+
+  <!-- Main curve stroke -->
+  <path d="M 60 240 C 125 236, 175 224, 240 202 C 325 174, 390 156, 470 144 C 535 134, 575 102, 610 102 C 648 102, 675 178, 760 218"
+        fill="none" stroke="url(#curveLine)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 5 Stage Nodes & Clean Callouts -->
+  <!-- Stage 1 -->
+  <line x1="100" y1="234" x2="100" y2="258" stroke="#ff6b3d" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="100" cy="234" r="9" fill="#ff6b3d" stroke="#18121f" stroke-width="2"/>
+  <text x="100" y="238" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" fill="#fff">1</text>
+  <g transform="translate(28, 262)">
+    <rect width="144" height="92" rx="12" fill="#ffe6da" stroke="#18121f" stroke-width="1.3"/>
+    <text x="72" y="20" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#18121f">Warm-up</text>
+    <text x="72" y="36" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#463a52">5–15 min. Brain relaxes,</text>
+    <text x="72" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#463a52">warmth &amp; wetness start.</text>
+    <text x="72" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#b8421b">Don’t skip this!</text>
+  </g>
+
+  <!-- Stage 2 -->
+  <line x1="256" y1="196" x2="256" y2="258" stroke="#9b6bff" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="256" cy="196" r="9" fill="#9b6bff" stroke="#18121f" stroke-width="2"/>
+  <text x="256" y="200" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" fill="#fff">2</text>
+  <g transform="translate(184, 262)">
+    <rect width="144" height="92" rx="12" fill="#efe6ff" stroke="#18121f" stroke-width="1.3"/>
+    <text x="72" y="20" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#18121f">Building up</text>
+    <text x="72" y="36" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#463a52">Warm fullness &amp; tingling.</text>
+    <text x="72" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#463a52">Slight “need to pee” feel</text>
+    <text x="72" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#6135c9">is totally normal.</text>
+  </g>
+
+  <!-- Stage 3 -->
+  <line x1="412" y1="154" x2="412" y2="258" stroke="#c91854" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="412" cy="154" r="9" fill="#ff7aaa" stroke="#18121f" stroke-width="2"/>
+  <text x="412" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" fill="#18121f">3</text>
+  <g transform="translate(340, 262)">
+    <rect width="144" height="92" rx="12" fill="#ffe4ee" stroke="#18121f" stroke-width="1.3"/>
+    <text x="72" y="20" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#18121f">Stay steady</text>
+    <text x="72" y="36" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#463a52">Found a good rhythm?</text>
+    <text x="72" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#463a52">Keep breathing &amp; don’t</text>
+    <text x="72" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#c91854">suddenly speed up.</text>
+  </g>
+
+  <!-- Stage 4 (Peak / Release) -->
+  <line x1="606" y1="102" x2="606" y2="258" stroke="#ff3d7f" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="606" cy="102" r="10.5" fill="#ff3d7f" stroke="#18121f" stroke-width="2"/>
+  <text x="606" y="106" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#fff">4</text>
+  <!-- Soft subtle note above peak -->
+  <rect x="518" y="68" width="176" height="22" rx="11" fill="#fff1cc" stroke="#18121f" stroke-width="1.2"/>
+  <text x="606" y="83" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="700" fill="#18121f">Optional—stopping at 2–3 counts!</text>
+
+  <g transform="translate(496, 262)">
+    <rect width="144" height="92" rx="12" fill="#fff1cc" stroke="#18121f" stroke-width="1.3"/>
+    <text x="72" y="20" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#18121f">Release</text>
+    <text x="72" y="36" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#463a52">Warm wave, tiny pulses,</text>
+    <text x="72" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#463a52">or a deep calm sigh—</text>
+    <text x="72" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#9a6405">not movie fireworks.</text>
+  </g>
+
+  <!-- Stage 5 -->
+  <line x1="724" y1="200" x2="724" y2="258" stroke="#20c997" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="724" cy="200" r="9" fill="#20c997" stroke="#18121f" stroke-width="2"/>
+  <text x="724" y="204" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="800" fill="#fff">5</text>
+  <g transform="translate(652, 262)">
+    <rect width="140" height="92" rx="12" fill="#dcfaee" stroke="#18121f" stroke-width="1.3"/>
+    <text x="72" y="20" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#18121f">Cool-down</text>
+    <text x="70" y="36" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#463a52">Super sensitive right</text>
+    <text x="70" y="50" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" fill="#463a52">after. Lift off, wash up,</text>
+    <text x="70" y="66" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#0e7c5d">drink water &amp; rest.</text>
+  </g>
+</svg>
