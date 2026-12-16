@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520" role="img" aria-labelledby="male-title male-desc">
+  <title id="male-title">How His Body Works: Calm Watercolour Guide to Male External Anatomy</title>
+  <desc id="male-desc">A dignified, non-explicit, medically accurate watercolour educational diagram on warm Indian skin tones comparing natural uncircumcised (with foreskin) and circumcised external male anatomy, showing the shaft, glans/head, foreskin, sensitive underside, scrotum, and testicles, with normal size and skin-tone notes.</desc>
+
+  <defs>
+    <filter id="mEdge" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="29" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="mSoft" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+    <filter id="mGrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.44  0 0 0 0 0.30  0 0 0 0 0.24  0 0 0 0.034 0"/>
+    </filter>
+
+    <!-- Warm Indian melanin gradients (naturally deeper brown on scrotum/shaft—just like vulvas!) -->
+    <linearGradient id="mShaft1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c9906d"/><stop offset="65%" stop-color="#ae7454"/><stop offset="100%" stop-color="#8d573e"/>
+    </linearGradient>
+    <linearGradient id="mGlans1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b86b72"/><stop offset="65%" stop-color="#964d56"/><stop offset="100%" stop-color="#753640"/>
+    </linearGradient>
+    <linearGradient id="mScrotum1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9c6248"/><stop offset="100%" stop-color="#6e3f2d"/>
+    </linearGradient>
+
+    <linearGradient id="mShaft2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b67a59"/><stop offset="65%" stop-color="#965d42"/><stop offset="100%" stop-color="#774530"/>
+    </linearGradient>
+    <linearGradient id="mGlans2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a85c65"/><stop offset="65%" stop-color="#853f49"/><stop offset="100%" stop-color="#642a34"/>
+    </linearGradient>
+    <linearGradient id="mScrotum2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87503a"/><stop offset="100%" stop-color="#5a3123"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="860" height="520" fill="#fffcf6" rx="18"/>
+
+  <!-- Header -->
+  <text x="430" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="600" fill="#18121f">How His Body Works — Clean, Non-Textbook Basics</text>
+  <text x="430" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.3" fill="#5c4e68">Both uncircumcised and circumcised bodies are completely normal in India—and darker skin down there is normal for men too!</text>
+
+  <!-- ══ LEFT CARD: UNCIRCUMCISED (WITH FORESKIN) ══ -->
+  <g transform="translate(30, 78)">
+    <rect width="388" height="360" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="16" y="14" width="274" height="24" rx="12" fill="#dcefff" stroke="#18121f" stroke-width="1.2"/>
+    <text x="28" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#1668b8" letter-spacing="0.6">UNCIRCUMCISED (NATURAL FORESKIN)</text>
+
+    <!-- Watercolour anatomical diagram (resting/gentle schematic, centered x=138, y=195) -->
+    <g transform="translate(132, 198)">
+      <ellipse cx="0" cy="4" rx="68" ry="118" fill="#ebd2c1" opacity="0.45" filter="url(#mSoft)"/>
+      <!-- Scrotum (soft sac resting beneath, slightly asymmetric—100% normal!) -->
+      <path d="M -38 26 C -48 64, -36 106, -12 108 C -2 108, 2 98, 4 92 C 7 100, 14 114, 24 112 C 44 108, 48 66, 36 26 Z"
+            fill="url(#mScrotum1)" stroke="#4c2b20" stroke-width="1.5" filter="url(#mEdge)"/>
+      <!-- Soft natural crease lines on scrotum -->
+      <path d="M -22 68 Q -12 74 -4 70 M 8 76 Q 18 82 28 74" fill="none" stroke="#4c2b20" stroke-width="1" opacity="0.38" stroke-linecap="round"/>
+
+      <!-- Shaft -->
+      <path d="M -23 32 L -24 -60 C -24 -76, -16 -92, 0 -96 C 16 -92, 24 -76, 24 -60 L 23 32 C 12 42, -12 42, -23 32 Z"
+            fill="url(#mShaft1)" stroke="#583427" stroke-width="1.6" filter="url(#mEdge)"/>
+      <!-- Subtle soft glans tip peeking through foreskin opening -->
+      <ellipse cx="0" cy="-91" rx="9" ry="7" fill="url(#mGlans1)" stroke="#4d222b" stroke-width="1.2"/>
+      <!-- Soft foreskin cuff fold -->
+      <path d="M -23 -56 C -16 -76, -9 -86, 0 -86 C 9 -86, 16 -76, 23 -56" fill="none" stroke="#583427" stroke-width="1.5" stroke-dasharray="3.5 3" opacity="0.8"/>
+      <!-- Subtle pubic hair wisps at base -->
+      <g stroke="#42261e" stroke-width="1" fill="none" opacity="0.4" stroke-linecap="round">
+        <path d="M -36 18 Q -32 25 -38 30"/><path d="M 36 18 Q 40 25 34 30"/>
+        <path d="M -26 24 Q -22 30 -28 35"/><path d="M 26 24 Q 30 30 24 35"/>
+      </g>
+    </g>
+
+    <!-- Callout labels right side of Left Card -->
+    <g font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+      <line x1="156" y1="112" x2="214" y2="112" stroke="#1668b8" stroke-width="1.4" stroke-dasharray="3 3"/>
+      <circle cx="156" cy="112" r="3.4" fill="#4aa8ff" stroke="#18121f" stroke-width="1.1"/>
+      <text x="220" y="108" font-size="12.5" font-weight="700" fill="#18121f">Foreskin</text>
+      <text x="220" y="124" font-size="10.8" fill="#5c4e68">Soft hood of skin that</text>
+      <text x="220" y="138" font-size="10.8" fill="#5c4e68">rolls back gently when</text>
+      <text x="220" y="152" font-size="10.8" fill="#5c4e68">aroused—never yank!</text>
+
+      <line x1="156" y1="196" x2="214" y2="196" stroke="#583427" stroke-width="1.4" stroke-dasharray="3 3"/>
+      <circle cx="156" cy="196" r="3.4" fill="#ff6b3d" stroke="#18121f" stroke-width="1.1"/>
+      <text x="220" y="192" font-size="12.5" font-weight="700" fill="#18121f">Shaft</text>
+      <text x="220" y="208" font-size="10.8" fill="#5c4e68">Fills with blood during</text>
+      <text x="220" y="222" font-size="10.8" fill="#5c4e68">arousal (no bone inside!)</text>
+
+      <line x1="168" y1="278" x2="214" y2="278" stroke="#583427" stroke-width="1.4" stroke-dasharray="3 3"/>
+      <circle cx="168" cy="278" r="3.4" fill="#20c997" stroke="#18121f" stroke-width="1.1"/>
+      <text x="220" y="274" font-size="12.5" font-weight="700" fill="#18121f">Scrotum &amp; Testicles</text>
+      <text x="220" y="290" font-size="10.8" fill="#5c4e68">Super delicate—gentle</text>
+      <text x="220" y="304" font-size="10.8" fill="#5c4e68">touch only! One side</text>
+      <text x="220" y="318" font-size="10.8" fill="#5c4e68">hanging lower is normal.</text>
+    </g>
+  </g>
+
+  <!-- ══ RIGHT CARD: CIRCUMCISED (HEAD EXPOSED) ══ -->
+  <g transform="translate(442, 78)">
+    <rect width="388" height="360" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="16" y="14" width="214" height="24" rx="12" fill="#ffe4ee" stroke="#18121f" stroke-width="1.2"/>
+    <text x="28" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#c91854" letter-spacing="0.6">CIRCUMCISED (HEAD VISIBLE)</text>
+
+    <g transform="translate(132, 198)">
+      <ellipse cx="0" cy="4" rx="68" ry="118" fill="#e6cab8" opacity="0.45" filter="url(#mSoft)"/>
+      <!-- Scrotum -->
+      <path d="M -38 26 C -48 64, -36 106, -12 108 C -2 108, 2 98, 4 92 C 7 100, 14 114, 24 112 C 44 108, 48 66, 36 26 Z"
+            fill="url(#mScrotum2)" stroke="#3e2118" stroke-width="1.5" filter="url(#mEdge)"/>
+      <path d="M -22 68 Q -12 74 -4 70 M 8 76 Q 18 82 28 74" fill="none" stroke="#3e2118" stroke-width="1" opacity="0.38" stroke-linecap="round"/>
+
+      <!-- Shaft -->
+      <path d="M -22 32 L -22 -52 L 22 -52 L 22 32 C 11 42, -11 42, -22 32 Z"
+            fill="url(#mShaft2)" stroke="#4c2a20" stroke-width="1.6" filter="url(#mEdge)"/>
+      <!-- Exposed smooth rounded head (glans) -->
+      <path d="M -26 -50 C -28 -78, -16 -100, 0 -100 C 16 -100, 28 -78, 26 -50 C 16 -44, -16 -44, -26 -50 Z"
+            fill="url(#mGlans2)" stroke="#4c202a" stroke-width="1.6" filter="url(#mEdge)"/>
+      <!-- Gentle highlight on glans -->
+      <ellipse cx="-6" cy="-76" rx="4.5" ry="9" fill="#e2a6ae" opacity="0.32"/>
+      <!-- Soft sensitive ridge indicator right beneath head (frenulum/corona) -->
+      <path d="M -25 -49 Q 0 -41 25 -49" fill="none" stroke="#ff3d7f" stroke-width="1.8" stroke-dasharray="3.5 3" opacity="0.8"/>
+      <g stroke="#3a2019" stroke-width="1" fill="none" opacity="0.4" stroke-linecap="round">
+        <path d="M -36 18 Q -32 25 -38 30"/><path d="M 36 18 Q 40 25 34 30"/>
+      </g>
+    </g>
+
+    <g font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+      <line x1="158" y1="118" x2="214" y2="118" stroke="#c91854" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <circle cx="158" cy="118" r="3.6" fill="#ff3d7f" stroke="#18121f" stroke-width="1.1"/>
+      <text x="220" y="114" font-size="12.5" font-weight="700" fill="#c91854">Head (Glans)</text>
+      <text x="220" y="130" font-size="10.8" fill="#5c4e68">Most sensitive spot—use</text>
+      <text x="220" y="144" font-size="10.8" fill="#5c4e68">lube &amp; light touch, never</text>
+      <text x="220" y="158" font-size="10.8" fill="#5c4e68">rub hard while dry!</text>
+
+      <line x1="157" y1="152" x2="214" y2="192" stroke="#6135c9" stroke-width="1.4" stroke-dasharray="3 3"/>
+      <circle cx="157" cy="152" r="3.4" fill="#9b6bff" stroke="#18121f" stroke-width="1.1"/>
+      <text x="220" y="192" font-size="12.5" font-weight="700" fill="#6135c9">Ridge &amp; underside</text>
+      <text x="220" y="208" font-size="10.8" fill="#5c4e68">Right under the head is</text>
+      <text x="220" y="222" font-size="10.8" fill="#5c4e68">packed with nerve endings</text>
+
+      <text x="220" y="268" font-size="12.5" font-weight="700" fill="#18121f">Size &amp; Curve Reality</text>
+      <text x="220" y="284" font-size="10.8" fill="#5c4e68">Average erect length is</text>
+      <text x="220" y="298" font-size="10.8" fill="#5c4e68">~5–5.5 in. Slight curves &amp;</text>
+      <text x="220" y="312" font-size="10.8" fill="#5c4e68">darker skin are normal.</text>
+    </g>
+  </g>
+
+  <rect width="860" height="520" filter="url(#mGrain)" rx="18" pointer-events="none"/>
+
+  <!-- Bottom grounding pill -->
+  <rect x="38" y="458" width="784" height="38" rx="19" fill="#fff1cc" stroke="#18121f" stroke-width="1.5"/>
+  <text x="430" y="481" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#18121f">✦ Quick note: If an uncircumcised foreskin hurts or won’t pull back gently (phimosis), never force it—a urologist fixes it easily.</text>
+</svg>

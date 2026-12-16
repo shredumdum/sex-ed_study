@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-labelledby="types-title types-desc">
+  <title id="types-title">Sex Isn’t Just One Thing: 4 Real Types of Intimacy</title>
+  <desc id="types-desc">Four warm editorial cards explaining that real sex includes outercourse and heavy foreplay, manual sex with hands and fingers, optional oral sex, and beginner-friendly penetrative angles.</desc>
+
+  <rect width="860" height="440" fill="#fffcf6" rx="18"/>
+
+  <text x="430" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="600" fill="#18121f">“Sex” Is a Whole Menu—Not Just Penetration</text>
+  <text x="430" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.3" fill="#5c4e68">You can stop at Step 1 or 2, mix and match, or skip anything you’re not into—every single one counts as real intimacy</text>
+
+  <!-- Card 1: Outercourse -->
+  <g transform="translate(30, 78)">
+    <rect width="388" height="162" rx="18" fill="#ffe6da" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="18" y="16" width="212" height="24" rx="12" fill="#fffcf6" stroke="#18121f" stroke-width="1.2"/>
+    <text x="30" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#b8421b" letter-spacing="0.6">01 · OUTERCOURSE &amp; FOREPLAY</text>
+    <text x="20" y="64" font-family="'Fraunces', Georgia, serif" font-size="15.5" font-weight="600" fill="#18121f">Kissing, grinding &amp; skin-to-skin warmth</text>
+    <text x="20" y="86" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">Dry humping in soft clothes, kissing neck/ears/waist,</text>
+    <text x="20" y="104" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">and body-to-body closeness. Virtually zero pregnancy</text>
+    <text x="20" y="122" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">risk and honestly an amazing place to stay for weeks</text>
+    <text x="20" y="140" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#18121f">while you build trust and comfort.</text>
+  </g>
+
+  <!-- Card 2: Manual Sex -->
+  <g transform="translate(442, 78)">
+    <rect width="388" height="162" rx="18" fill="#ffe4ee" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="18" y="16" width="212" height="24" rx="12" fill="#fffcf6" stroke="#18121f" stroke-width="1.2"/>
+    <text x="30" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#c91854" letter-spacing="0.6">02 · MANUAL SEX (HANDS)</text>
+    <text x="20" y="64" font-family="'Fraunces', Georgia, serif" font-size="15.5" font-weight="600" fill="#18121f">Clean hands, smooth nails &amp; plenty of lube</text>
+    <text x="20" y="86" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">For you: show him your favourite clitoral pace from</text>
+    <text x="20" y="104" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">Self-Discovery. For him: gentle lubricated stroking</text>
+    <text x="20" y="122" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">up the shaft &amp; light touch near the underside of the</text>
+    <text x="20" y="140" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#18121f">head (never dry or gripping too tight!).</text>
+  </g>
+
+  <!-- Card 3: Oral Sex -->
+  <g transform="translate(30, 258)">
+    <rect width="388" height="162" rx="18" fill="#efe6ff" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="18" y="16" width="196" height="24" rx="12" fill="#fffcf6" stroke="#18121f" stroke-width="1.2"/>
+    <text x="30" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#6135c9" letter-spacing="0.6">03 · ORAL SEX (OPTIONAL)</text>
+    <text x="20" y="64" font-family="'Fraunces', Georgia, serif" font-size="15.5" font-weight="600" fill="#18121f">Only if BOTH people genuinely want to</text>
+    <text x="20" y="86" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">A quick warm shower beforehand helps everyone relax.</text>
+    <text x="20" y="104" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">Soft, flat tongue &amp; steady rhythm beat frantic moves.</text>
+    <text x="20" y="122" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">And you never have to swallow or do anything that</text>
+    <text x="20" y="140" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#18121f">makes you gag or uncomfortable—ever.</text>
+  </g>
+
+  <!-- Card 4: Penetrative Angles -->
+  <g transform="translate(442, 258)">
+    <rect width="388" height="162" rx="18" fill="#dcfaee" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="18" y="16" width="244" height="24" rx="12" fill="#fffcf6" stroke="#18121f" stroke-width="1.2"/>
+    <text x="30" y="32" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#0e7c5d" letter-spacing="0.6">04 · BEGINNER-FRIENDLY ANGLES</text>
+    <text x="20" y="64" font-family="'Fraunces', Georgia, serif" font-size="15.5" font-weight="600" fill="#18121f">Skip porn acrobatics—start with these 3</text>
+    <text x="20" y="86" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">• Woman on top: YOU control exact depth &amp; speed.</text>
+    <text x="20" y="104" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">• Missionary + pillow under hips: softer angle + eye contact.</text>
+    <text x="20" y="122" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#463a52">• Side-by-side (spooning): chill, zero pressure, super</text>
+    <text x="20" y="140" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#18121f">easy to add clitoral touch at the same time!</text>
+  </g>
+</svg>

@@ -68,10 +68,15 @@
     { title: "PCOS, Endometriosis & Fertility Pressure", desc: "1 in 5 Indian women, tests to ask for, red flags", url: "body-health.html#pcos", tag: "Health" },
     { title: "Your First Gynaecologist Visit (Exact Scripts)", desc: "Word-for-word replies if asked “Are you married?”", url: "body-health.html#gynaec", tag: "Health" },
     { title: "Pain, Vaginismus & Pelvic Floor Tension", desc: "Why pain isn’t normal & how to relax pelvic muscles", url: "body-health.html#vaginismus", tag: "Health" },
+    { title: "Your First Time — Real Expectations & 4 Mistakes to Skip", desc: "5-min prep checklist, stopping halfway is okay, lube & common first-time traps", url: "sex-guide.html#first-time", tag: "First Time" },
+    { title: "How His Body Works (Male Anatomy & Variation Gallery)", desc: "Uncircumcised vs circumcised, curves, darker skin, erections & going soft", url: "sex-guide.html#male-anatomy", tag: "Sex Guide" },
+    { title: "Foreplay, Lube & How Real Sex Flows", desc: "15-30 min warm-up, external pleasure first, slow entry, orgasm gap & aftercare", url: "sex-guide.html#foreplay", tag: "Sex Guide" },
+    { title: "Different Types of Sex & Beginner Positions (Visual Guide)", desc: "Missionary + pillow, woman on top, spooning, outercourse, oral & anal boundaries", url: "sex-guide.html#types", tag: "Sex Guide" },
+    { title: "Awkward Real-Life Sex Stuff (Queefing, Nerves, 2 Mins)", desc: "Funny completely normal stuff nobody warns you about + quick Q&A", url: "sex-guide.html#awkward", tag: "Sex Guide" },
     { title: "Hymen Myths Debunked", desc: "Stretchy rim of tissue, not a virginity seal", url: "intimacy-safety.html#hymen", tag: "Intimacy" },
     { title: "Consent & Talking to a Partner", desc: "Enthusiastic yes, saying stop, guiding gently", url: "intimacy-safety.html#consent", tag: "Intimacy" },
-    { title: "Contraception & i-Pill in India", desc: "Condoms, pills, IUDs, emergency pill facts", url: "intimacy-safety.html#contraception", tag: "Safety" },
-    { title: "STIs & Your Body After Sex", desc: "Testing calmly, post-sex soreness & UTI prevention", url: "intimacy-safety.html#stis", tag: "Safety" },
+    { title: "How to Use a Condom (4-Step Visual) & i-Pill in India", desc: "Tiny hat test, pinch tip, water-based lube, never flush & emergency pill facts", url: "intimacy-safety.html#contraception", tag: "Safe Sex" },
+    { title: "STIs / STDs & Confidential Testing in India", desc: "Curable vs viral STIs, HPV vaccine, PEP, Dr Lal/1mg panels & pee after sex", url: "intimacy-safety.html#stis", tag: "Safe Sex" },
     { title: "Porn Literacy vs Real Bodies", desc: "Why mainstream porn is terrible sex education", url: "intimacy-safety.html#porn", tag: "Safety" },
     { title: "Grooming, Digital Safety & Sextortion", desc: "Practical privacy checklists & cybercrime helpline 1930", url: "intimacy-safety.html#digital", tag: "Safety" },
     { title: "Arranged Marriage & Sexual Compatibility", desc: "Questions to ask before saying yes & wedding-night pressure", url: "family-marriage.html#arranged", tag: "Family" },
@@ -80,7 +85,7 @@
     { title: "Religious Guilt, Faith & Shame", desc: "Separating spirituality from body shame", url: "family-marriage.html#guilt", tag: "Family" },
     { title: "Financial Independence & Sexual Autonomy", desc: "Why having your own money protects your choices", url: "family-marriage.html#autonomy", tag: "Autonomy" },
     { title: "Queer, Questioning & Late Bloomers", desc: "Figuring out attraction in your 20s/30s, ace/aro validity", url: "queer-identity.html#late", tag: "Queer" },
-    { title: "Same-Sex Intimacy & Safety", desc: "Inclusive, shame-free health & protection", url: "queer-identity.html#samesex", tag: "Queer" },
+    { title: "Lesbian / Sapphic Sex & Safe Sex Between Women", desc: "Trimmed nails, hands, oral, tribbing, dental dams, shared toys & STI testing", url: "queer-identity.html#samesex", tag: "Queer" },
     { title: "The Research, NFHS-5 Data & Sources", desc: "Why India needs comprehensive sex education + citations", url: "research.html#data", tag: "Research" }
   ];
 

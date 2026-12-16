@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" aria-labelledby="pos-title pos-desc">
+  <title id="pos-title">Three Beginner-Friendly Positions: Warm Editorial Posture Guide</title>
+  <desc id="pos-desc">Graceful, non-explicit sepia-ink and pastel watercolour figure illustrations showing three comfortable everyday positions: Missionary with a soft pillow lifting her hips, Woman on Top with hands braced for depth and rocking control, and Side-by-Side spooning nested comfortably on pillows.</desc>
+
+  <defs>
+    <filter id="pEdge" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.032" numOctaves="3" seed="41" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="pSoft" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="pGrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.44  0 0 0 0 0.30  0 0 0 0 0.24  0 0 0 0.032 0"/>
+    </filter>
+
+    <!-- Warm editorial watercolour silhouette washes -->
+    <linearGradient id="herWash" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f2b8c4" stop-opacity="0.88"/>
+      <stop offset="60%" stop-color="#e396a8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#cf7b91" stop-opacity="0.82"/>
+    </linearGradient>
+
+    <linearGradient id="partnerWash" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c6d6f5" stop-opacity="0.82"/>
+      <stop offset="60%" stop-color="#a8bce8" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#8fa6d9" stop-opacity="0.76"/>
+    </linearGradient>
+
+    <linearGradient id="pillowGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe08a"/>
+      <stop offset="100%" stop-color="#f5b841"/>
+    </linearGradient>
+
+    <linearGradient id="bedSheet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7e3d2"/>
+      <stop offset="100%" stop-color="#ebd0bc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="860" height="440" fill="#fffcf6" rx="18"/>
+
+  <!-- Header -->
+  <text x="430" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="600" fill="#18121f">Three Beginner-Friendly Positions (Posture &amp; Pillow Tips)</text>
+  <text x="430" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.3" fill="#5c4e68">Skip porn acrobatics—these three relaxed everyday angles give you real comfort, eye contact, and control</text>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!-- CARD 01: MISSIONARY + PILLOW UNDER HIPS            -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <g transform="translate(26, 78)">
+    <rect width="256" height="334" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="14" y="14" width="198" height="24" rx="12" fill="#ffe4ee" stroke="#18121f" stroke-width="1.2"/>
+    <text x="26" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" font-weight="800" fill="#c91854" letter-spacing="0.6">01 · MISSIONARY + PILLOW</text>
+
+    <!-- Soft pastel watercolour backdrop bloom -->
+    <ellipse cx="128" cy="126" rx="94" ry="58" fill="#ffe4ee" opacity="0.55" filter="url(#pSoft)"/>
+
+    <!-- Illustration Stage (x=14..242, y=56..206) -->
+    <g transform="translate(14, 52)">
+      <!-- Cozy mattress & folded sheet edge -->
+      <path d="M 4 134 Q 114 130 224 134 L 224 150 Q 114 154 4 150 Z" fill="url(#bedSheet)" stroke="#6c4539" stroke-width="1.4"/>
+      <!-- Soft head pillow on left -->
+      <path d="M 10 132 C 10 116, 44 114, 54 128 C 56 132, 48 135, 10 132 Z" fill="#fffcf6" stroke="#6c4539" stroke-width="1.3"/>
+      <!-- Highlighted golden HIP PILLOW tilting her pelvis gently -->
+      <ellipse cx="112" cy="128" rx="28" ry="10" fill="url(#pillowGold)" stroke="#6c4539" stroke-width="1.4" filter="url(#pEdge)"/>
+
+      <!-- HER FIGURE (graceful reclining watercolour silhouette, hips gently lifted on golden pillow, knees bent softly) -->
+      <g filter="url(#pEdge)">
+        <!-- Soft hair bun + head on pillow -->
+        <circle cx="24" cy="111" r="7.5" fill="#6b443c" opacity="0.82"/>
+        <ellipse cx="36" cy="113" rx="11" ry="10" fill="url(#herWash)" stroke="#5c363a" stroke-width="1.4"/>
+        <!-- Graceful reclining torso, lifted hip over pillow, bent knee & calf -->
+        <path d="M 45 117 C 56 122, 74 126, 92 122 C 108 118, 120 110, 134 114 C 148 118, 158 102, 168 96 C 176 92, 182 100, 184 112 C 186 122, 184 131, 176 132 C 169 132, 170 114, 164 110 C 154 118, 142 132, 124 131 C 102 130, 74 134, 48 128 C 43 126, 42 120, 45 117 Z"
+              fill="url(#herWash)" stroke="#5c363a" stroke-width="1.5" stroke-linejoin="round"/>
+        <!-- Her soft arm reaching gently up toward his shoulder -->
+        <path d="M 60 120 Q 72 104 82 96" fill="none" stroke="#5c363a" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+
+      <!-- HIS FIGURE (propped comfortably on bent forearm, weight off her, eye-to-eye) -->
+      <g filter="url(#pEdge)">
+        <!-- Head angled softly down toward hers -->
+        <ellipse cx="66" cy="70" rx="11.5" ry="10.5" fill="url(#partnerWash)" stroke="#3b496b" stroke-width="1.4"/>
+        <!-- Back, shoulders, hips & extended legs resting back -->
+        <path d="M 74 75 C 94 70, 126 78, 154 92 C 176 102, 198 114, 214 122 C 218 125, 217 132, 210 132 C 192 132, 168 120, 146 110 C 122 100, 96 96, 78 96 C 72 96, 70 82, 74 75 Z"
+              fill="url(#partnerWash)" stroke="#3b496b" stroke-width="1.5" stroke-linejoin="round"/>
+        <!-- Supporting forearm planted on bed (clearly taking his own weight!) -->
+        <path d="M 86 84 L 74 112 L 58 130" fill="none" stroke="#3b496b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.55"/>
+        <path d="M 86 84 L 74 112 L 58 130" fill="none" stroke="#3b496b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Gentle annotation for hip pillow -->
+      <text x="112" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#9a6405">↑ Soft pillow tilts hips gently</text>
+    </g>
+
+    <text x="128" y="250" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="15" font-weight="600" fill="#18121f">Soft angle + eye contact</text>
+    <text x="128" y="270" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">A pillow under your hips softens entry</text>
+    <text x="128" y="286" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">while he props himself on his forearms</text>
+    <text x="128" y="302" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">so you never feel squished.</text>
+  </g>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!-- CARD 02: WOMAN ON TOP                              -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <g transform="translate(302, 78)">
+    <rect width="256" height="334" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="14" y="14" width="176" height="24" rx="12" fill="#efe6ff" stroke="#18121f" stroke-width="1.2"/>
+    <text x="26" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" font-weight="800" fill="#6135c9" letter-spacing="0.6">02 · WOMAN ON TOP</text>
+
+    <ellipse cx="128" cy="126" rx="90" ry="62" fill="#efe6ff" opacity="0.58" filter="url(#pSoft)"/>
+
+    <g transform="translate(14, 52)">
+      <!-- Mattress & head pillow -->
+      <path d="M 4 134 Q 114 130 224 134 L 224 150 Q 114 154 4 150 Z" fill="url(#bedSheet)" stroke="#6c4539" stroke-width="1.4"/>
+      <path d="M 10 132 C 10 114, 46 112, 56 128 C 58 132, 48 135, 10 132 Z" fill="#fffcf6" stroke="#6c4539" stroke-width="1.3"/>
+
+      <!-- HIS FIGURE (lying relaxed on back) -->
+      <g filter="url(#pEdge)">
+        <ellipse cx="38" cy="112" rx="11.5" ry="10.5" fill="url(#partnerWash)" stroke="#3b496b" stroke-width="1.4"/>
+        <path d="M 48 117 C 74 116, 108 118, 144 120 C 172 121, 198 122, 212 124 C 216 125, 216 132, 210 132 L 50 132 C 44 132, 44 119, 48 117 Z"
+              fill="url(#partnerWash)" stroke="#3b496b" stroke-width="1.5" stroke-linejoin="round"/>
+      </g>
+
+      <!-- HER FIGURE (gracefully seated upright, slight forward lean, hands braced on his chest, knees folded along his sides) -->
+      <g filter="url(#pEdge)">
+        <!-- Soft bun + head looking warmly down toward him -->
+        <circle cx="129" cy="36" r="7.5" fill="#6b443c" opacity="0.82"/>
+        <ellipse cx="117" cy="40" rx="10.5" ry="11" fill="url(#herWash)" stroke="#5c363a" stroke-width="1.4"/>
+        <!-- Graceful torso with natural shoulder/chest curve, seated hips & tucked thigh/calf -->
+        <path d="M 119 52 C 122 68, 120 88, 122 104 C 124 115, 134 123, 150 125 C 162 126, 170 126, 171 131 C 162 134, 142 134, 126 130 C 118 128, 108 122, 102 114 C 98 108, 100 98, 103 90 C 103 76, 103 60, 108 52 C 111 49, 117 49, 119 52 Z"
+              fill="url(#herWash)" stroke="#5c363a" stroke-width="1.5" stroke-linejoin="round"/>
+        <!-- Her graceful arm braced gently on his chest for balance -->
+        <path d="M 108 66 L 90 96 L 76 116" fill="none" stroke="#c97d90" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+        <path d="M 108 66 L 90 96 L 76 116" fill="none" stroke="#5c363a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Gentle rocking & control callout -->
+      <path d="M 148 86 Q 162 80 174 86" fill="none" stroke="#6135c9" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 152 82 L 147 86 L 153 89 M 170 82 L 175 86 L 169 89" fill="none" stroke="#6135c9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="174" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#6135c9">YOU set</text>
+      <text x="174" y="67" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#6135c9">depth &amp; pace</text>
+      <text x="114" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#6135c9">Tip: gentle front-to-back rocking feels best!</text>
+    </g>
+
+    <text x="128" y="250" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="15" font-weight="600" fill="#18121f">Full control—best for beginners</text>
+    <text x="128" y="270" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Lower yourself slowly at your own pace</text>
+    <text x="128" y="286" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">&amp; rock gently front-to-back (not just up</text>
+    <text x="128" y="302" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">and down!) for warm clitoral contact.</text>
+  </g>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!-- CARD 03: SIDE-BY-SIDE (SPOONING)                   -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <g transform="translate(578, 78)">
+    <rect width="256" height="334" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="14" y="14" width="212" height="24" rx="12" fill="#dcfaee" stroke="#18121f" stroke-width="1.2"/>
+    <text x="26" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" font-weight="800" fill="#0e7c5d" letter-spacing="0.6">03 · SIDE-BY-SIDE (SPOONING)</text>
+
+    <ellipse cx="128" cy="126" rx="94" ry="56" fill="#dcfaee" opacity="0.58" filter="url(#pSoft)"/>
+
+    <g transform="translate(14, 52)">
+      <!-- Mattress & plush nested pillows -->
+      <path d="M 4 134 Q 114 130 224 134 L 224 150 Q 114 154 4 150 Z" fill="url(#bedSheet)" stroke="#6c4539" stroke-width="1.4"/>
+      <path d="M 10 132 C 10 112, 62 110, 74 128 C 76 132, 62 135, 10 132 Z" fill="#fffcf6" stroke="#6c4539" stroke-width="1.3"/>
+
+      <!-- BACK PARTNER (curled softly on side behind her, knees gently bent) -->
+      <g filter="url(#pEdge)">
+        <ellipse cx="42" cy="86" rx="11.5" ry="10.5" fill="url(#partnerWash)" stroke="#3b496b" stroke-width="1.4"/>
+        <path d="M 50 92 C 74 84, 114 86, 146 98 C 166 105, 184 114, 198 118 C 204 120, 204 127, 196 127 C 176 127, 152 118, 128 112 C 102 106, 74 108, 52 108 C 46 108, 45 96, 50 92 Z"
+              fill="url(#partnerWash)" stroke="#3b496b" stroke-width="1.5" stroke-linejoin="round"/>
+      </g>
+
+      <!-- FRONT PARTNER / HER (nested snugly in front on side, soft hair bun, bent knees, arm relaxed forward) -->
+      <g filter="url(#pEdge)">
+        <circle cx="62" cy="100" r="7" fill="#6b443c" opacity="0.82"/>
+        <ellipse cx="74" cy="103" rx="10.5" ry="10" fill="url(#herWash)" stroke="#5c363a" stroke-width="1.4"/>
+        <path d="M 82 108 C 102 102, 134 104, 160 114 C 178 120, 194 124, 206 126 C 210 127, 208 132, 202 132 C 182 132, 156 128, 134 124 C 110 122, 92 124, 80 122 C 75 120, 77 111, 82 108 Z"
+              fill="url(#herWash)" stroke="#5c363a" stroke-width="1.5" stroke-linejoin="round"/>
+        <!-- Partner's gentle arm resting warmly over her waist/hip -->
+        <path d="M 74 96 Q 98 106 122 114" fill="none" stroke="#3b496b" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+
+      <!-- Soft glowing mint touch highlight near front -->
+      <circle cx="136" cy="118" r="11" fill="#20c997" opacity="0.24"/>
+      <circle cx="136" cy="118" r="4" fill="#0e7c5d"/>
+      <text x="148" y="64" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#0e7c5d">Free hand right</text>
+      <text x="148" y="77" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#0e7c5d">for clitoral touch</text>
+      <text x="114" y="168" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#0e7c5d">Cozy, zero-pressure &amp; shallow</text>
+    </g>
+
+    <text x="128" y="250" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="15" font-weight="600" fill="#18121f">Chill, gentle &amp; shallow</text>
+    <text x="128" y="270" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Zero workout energy needed—super</text>
+    <text x="128" y="286" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">cozy, shallow entry, and leaves hands</text>
+    <text x="128" y="302" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">completely free for clitoral touch.</text>
+  </g>
+
+  <rect width="860" height="440" filter="url(#pGrain)" rx="18" pointer-events="none"/>
+</svg>

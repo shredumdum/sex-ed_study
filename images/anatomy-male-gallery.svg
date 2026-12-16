@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 660" width="860" height="660" role="img" aria-labelledby="mgal-title mgal-desc">
+  <title id="mgal-title">Real Indian Male Bodies — A Watercolour Variation Gallery</title>
+  <desc id="mgal-desc">Six dignified, non-explicit hand-painted watercolour studies on warm Indian skin tones celebrating normal male anatomical variation: uncircumcised with natural foreskin, circumcised, gentle natural curve, two-toned darker melanin skin, size and shape spectrum (growers vs showers), and natural hair with slightly asymmetric testicles.</desc>
+
+  <defs>
+    <filter id="mgEdge" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.036" numOctaves="3" seed="33" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="mgSoft" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+    <filter id="mgGrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.44  0 0 0 0 0.30  0 0 0 0 0.24  0 0 0 0.034 0"/>
+    </filter>
+
+    <linearGradient id="ms1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3b695"/><stop offset="100%" stop-color="#bd8463"/>
+    </linearGradient>
+    <linearGradient id="ms2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ce9572"/><stop offset="100%" stop-color="#a2684b"/>
+    </linearGradient>
+    <linearGradient id="ms3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bd8260"/><stop offset="100%" stop-color="#8c543c"/>
+    </linearGradient>
+    <linearGradient id="ms4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9e6448"/><stop offset="100%" stop-color="#693b2a"/>
+    </linearGradient>
+    <linearGradient id="ms5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d8a27f"/><stop offset="100%" stop-color="#ae7252"/>
+    </linearGradient>
+    <linearGradient id="ms6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b47858"/><stop offset="100%" stop-color="#804b36"/>
+    </linearGradient>
+
+    <linearGradient id="mgHeadLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c47880"/><stop offset="100%" stop-color="#8c4550"/>
+    </linearGradient>
+    <linearGradient id="mgHeadDeep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9c505a"/><stop offset="100%" stop-color="#5e2631"/>
+    </linearGradient>
+    <linearGradient id="mgSacMid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9e654b"/><stop offset="100%" stop-color="#6b3d2c"/>
+    </linearGradient>
+    <linearGradient id="mgSacDeep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#784432"/><stop offset="100%" stop-color="#49241a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="860" height="660" fill="#fffcf6" rx="18"/>
+
+  <!-- Header -->
+  <text x="430" y="38" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19.5" font-weight="600" fill="#18121f">Real Male Bodies — A Calm Watercolour Gallery</text>
+  <text x="430" y="60" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.4" fill="#5c4e68">Just like vulvas, male bodies come in endless shapes, skin tones, curves, and sizes—porn shows only one exaggerated look</text>
+
+  <!-- ══ PORTRAIT 1: Uncircumcised (Natural Foreskin) ══ -->
+  <g transform="translate(28, 82)">
+    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <ellipse cx="127" cy="100" rx="54" ry="76" fill="#f0d9c9" opacity="0.52" filter="url(#mgSoft)"/>
+    <g transform="translate(127, 108)">
+      <path d="M -27 18 C -34 44, -26 74, -9 75 C -2 75, 1 68, 3 64 C 5 70, 10 78, 17 76 C 31 74, 34 45, 26 18 Z" fill="url(#mgSacMid)" stroke="#4c2b20" stroke-width="1.4" filter="url(#mgEdge)"/>
+      <path d="M -16 22 L -17 -44 C -17 -58, -11 -70, 0 -74 C 11 -70, 17 -58, 17 -44 L 16 22 C 8 29, -8 29, -16 22 Z" fill="url(#ms1)" stroke="#5c382c" stroke-width="1.5" filter="url(#mgEdge)"/>
+      <ellipse cx="0" cy="-70" rx="6.5" ry="5" fill="url(#mgHeadLight)" stroke="#4d222b" stroke-width="1.1"/>
+      <path d="M -16 -42 C -11 -56, -6 -64, 0 -64 C 6 -64, 11 -56, 16 -42" fill="none" stroke="#5c382c" stroke-width="1.4" stroke-dasharray="3 2.5" opacity="0.8"/>
+    </g>
+    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Uncircumcised</text>
+    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Soft foreskin covers the head at rest</text>
+    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">&amp; slides back smoothly when aroused</text>
+  </g>
+
+  <!-- ══ PORTRAIT 2: Circumcised (Head Visible) ══ -->
+  <g transform="translate(303, 82)">
+    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <ellipse cx="127" cy="100" rx="54" ry="76" fill="#edd3c2" opacity="0.52" filter="url(#mgSoft)"/>
+    <g transform="translate(127, 108)">
+      <path d="M -27 18 C -34 44, -26 74, -9 75 C -2 75, 1 68, 3 64 C 5 70, 10 78, 17 76 C 31 74, 34 45, 26 18 Z" fill="url(#mgSacMid)" stroke="#4a281e" stroke-width="1.4" filter="url(#mgEdge)"/>
+      <path d="M -16 22 L -16 -38 L 16 -38 L 16 22 C 8 29, -8 29, -16 22 Z" fill="url(#ms2)" stroke="#523025" stroke-width="1.5" filter="url(#mgEdge)"/>
+      <path d="M -19 -36 C -21 -56, -12 -74, 0 -74 C 12 -74, 21 -56, 19 -36 C 12 -32, -12 -32, -19 -36 Z" fill="url(#mgHeadLight)" stroke="#4c202a" stroke-width="1.5" filter="url(#mgEdge)"/>
+      <ellipse cx="-4" cy="-56" rx="3.2" ry="6.5" fill="#e6afb6" opacity="0.34"/>
+    </g>
+    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Circumcised</text>
+    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Rounded head stays visible at all times—</text>
+    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">common for cultural or medical reasons</text>
+  </g>
+
+  <!-- ══ PORTRAIT 3: Gentle Natural Curve ══ -->
+  <g transform="translate(578, 82)">
+    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <ellipse cx="127" cy="100" rx="56" ry="76" fill="#ebd0be" opacity="0.52" filter="url(#mgSoft)"/>
+    <g transform="translate(127, 108)">
+      <path d="M -27 18 C -34 44, -26 74, -9 75 C -2 75, 1 68, 3 64 C 5 70, 10 78, 17 76 C 31 74, 34 45, 26 18 Z" fill="url(#mgSacMid)" stroke="#48281e" stroke-width="1.4" filter="url(#mgEdge)"/>
+      <!-- Naturally curved gentle arc to the left -->
+      <path d="M -15 22 C -17 0, -20 -18, -26 -36 L 4 -44 C 10 -22, 14 0, 15 22 C 7 29, -7 29, -15 22 Z" fill="url(#ms3)" stroke="#4c2a20" stroke-width="1.5" filter="url(#mgEdge)"/>
+      <path d="M -28 -34 C -36 -54, -30 -72, -18 -76 C -5 -78, 8 -62, 7 -42 C 0 -36, -21 -30, -28 -34 Z" fill="url(#mgHeadLight)" stroke="#4a2029" stroke-width="1.5" filter="url(#mgEdge)"/>
+    </g>
+    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Gentle natural curve</text>
+    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Curving slightly up, left, or right is</text>
+    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">super common (&amp; often feels great!)</text>
+  </g>
+
+  <!-- ══ PORTRAIT 4: Two-Toned & Deeper Indian Melanin ══ -->
+  <g transform="translate(28, 358)">
+    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <ellipse cx="127" cy="100" rx="54" ry="76" fill="#e2c3b2" opacity="0.5" filter="url(#mgSoft)"/>
+    <g transform="translate(127, 108)">
+      <!-- Richer darker melanin scrotum + shaft + plum-brown head -->
+      <path d="M -27 18 C -34 44, -26 74, -9 75 C -2 75, 1 68, 3 64 C 5 70, 10 78, 17 76 C 31 74, 34 45, 26 18 Z" fill="url(#mgSacDeep)" stroke="#331812" stroke-width="1.4" filter="url(#mgEdge)"/>
+      <path d="M -16 22 L -16 -38 L 16 -38 L 16 22 C 8 29, -8 29, -16 22 Z" fill="url(#ms4)" stroke="#381b14" stroke-width="1.5" filter="url(#mgEdge)"/>
+      <path d="M -19 -36 C -21 -56, -12 -74, 0 -74 C 12 -74, 21 -56, 19 -36 C 12 -32, -12 -32, -19 -36 Z" fill="url(#mgHeadDeep)" stroke="#36141d" stroke-width="1.5" filter="url(#mgEdge)"/>
+      <ellipse cx="-4" cy="-56" rx="3" ry="6" fill="#c78a94" opacity="0.28"/>
+    </g>
+    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Two-toned &amp; darker skin</text>
+    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Just like women, brown men naturally</text>
+    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">have deeper pigment down there too</text>
+  </g>
+
+  <!-- ══ PORTRAIT 5: Size & Width Spectrum (Growers vs Showers) ══ -->
+  <g transform="translate(303, 358)">
+    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <ellipse cx="127" cy="100" rx="68" ry="72" fill="#f0d9c8" opacity="0.52" filter="url(#mgSoft)"/>
+    <!-- Two side-by-side silhouettes showing compact vs longer/fuller -->
+    <g transform="translate(88, 114) scale(0.84)">
+      <path d="M -24 16 C -30 40, -23 64, -8 66 C -1 66, 2 60, 3 57 C 5 62, 9 68, 15 67 C 27 65, 30 40, 23 16 Z" fill="url(#mgSacMid)" stroke="#4c2b20" stroke-width="1.4" filter="url(#mgEdge)"/>
+      <path d="M -15 20 L -15 -26 C -15 -38, -9 -48, 0 -52 C 9 -48, 15 -38, 15 -26 L 15 20 C 7 26, -7 26, -15 20 Z" fill="url(#ms5)" stroke="#543226" stroke-width="1.5" filter="url(#mgEdge)"/>
+      <ellipse cx="0" cy="-49" rx="5.5" ry="4.5" fill="url(#mgHeadLight)"/>
+    </g>
+    <g transform="translate(166, 108) scale(0.84)">
+      <path d="M -25 18 C -31 44, -24 70, -8 72 C -1 72, 2 66, 3 62 C 5 68, 10 74, 16 73 C 28 70, 31 44, 24 18 Z" fill="url(#mgSacMid)" stroke="#4c2b20" stroke-width="1.4" filter="url(#mgEdge)"/>
+      <path d="M -18 22 L -18 -46 L 18 -46 L 18 22 C 9 29, -9 29, -18 22 Z" fill="url(#ms2)" stroke="#523025" stroke-width="1.5" filter="url(#mgEdge)"/>
+      <path d="M -21 -44 C -23 -64, -13 -80, 0 -80 C 13 -80, 23 -64, 21 -44 C 13 -40, -13 -40, -21 -44 Z" fill="url(#mgHeadLight)" stroke="#4c202a" stroke-width="1.5" filter="url(#mgEdge)"/>
+    </g>
+    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Size &amp; “grower” spectrum</text>
+    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Soft size says nothing about erect size;</text>
+    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">bigger ≠ automatically better for you!</text>
+  </g>
+
+  <!-- ══ PORTRAIT 6: Natural Hair, Creases & Asymmetric Testicles ══ -->
+  <g transform="translate(578, 358)">
+    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <ellipse cx="127" cy="100" rx="56" ry="76" fill="#ebd2c2" opacity="0.52" filter="url(#mgSoft)"/>
+    <g transform="translate(127, 108)">
+      <!-- Noticeably asymmetric scrotum (totally normal so testicles don't bump!) -->
+      <path d="M -28 16 C -35 42, -26 68, -10 70 C -3 70, 1 62, 3 58 C 5 68, 11 86, 20 84 C 33 80, 35 46, 26 16 Z" fill="url(#mgSacMid)" stroke="#4a281e" stroke-width="1.4" filter="url(#mgEdge)"/>
+      <path d="M -18 46 Q -10 52 -4 48 M 8 56 Q 16 62 24 54" fill="none" stroke="#4a281e" stroke-width="1" opacity="0.4" stroke-linecap="round"/>
+      <path d="M -16 20 L -16 -38 C -16 -52, -10 -66, 0 -70 C 10 -66, 16 -52, 16 -38 L 16 20 C 8 27, -8 27, -16 20 Z" fill="url(#ms6)" stroke="#4c2a20" stroke-width="1.5" filter="url(#mgEdge)"/>
+      <ellipse cx="0" cy="-66" rx="6" ry="5" fill="url(#mgHeadDeep)"/>
+      <!-- Natural adult pubic hair wisps around base & scrotum -->
+      <g stroke="#3a2018" stroke-width="1.15" fill="none" opacity="0.5" stroke-linecap="round">
+        <path d="M -32 8 Q -28 15 -34 21"/><path d="M 32 8 Q 36 15 30 21"/>
+        <path d="M -22 14 Q -18 22 -24 27"/><path d="M 22 14 Q 26 22 20 27"/>
+        <path d="M -10 18 Q -6 25 -12 31"/><path d="M 10 18 Q 14 25 8 31"/>
+        <path d="M -26 38 Q -22 45 -28 50"/><path d="M 26 42 Q 30 49 24 54"/>
+      </g>
+    </g>
+    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Hair &amp; uneven testicles</text>
+    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">One testicle hangs lower on purpose so</text>
+    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">they don’t bump; hair &amp; folds are real!</text>
+  </g>
+
+  <rect width="860" height="660" filter="url(#mgGrain)" rx="18" pointer-events="none"/>
+
+  <text x="430" y="642" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-style="italic" font-size="13.5" fill="#766682">✦ Real human bodies—female and male alike—never look like airbrushed studio lighting. Kindness goes both ways.</text>
+</svg>

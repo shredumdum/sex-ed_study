@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 426" width="860" height="426" role="img" aria-labelledby="mis-title mis-desc">
+  <title id="mis-title">Four Common First-Time Mistakes and Easy Fixes</title>
+  <desc id="mis-desc">Four side-by-side comparisons contrasting common first-time sex mistakes with simple, comfortable fixes: rushing dry vs 15-30 minute foreplay and lube, pushing through pain vs relaxing pelvic muscles, expecting penetration alone to cause orgasm vs adding clitoral touch, and pulling out vs using protection before any contact.</desc>
+
+  <rect width="860" height="426" fill="#fffcf6" rx="18"/>
+
+  <text x="430" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="600" fill="#18121f">4 Common First-Time Mistakes (And the 10-Second Fixes)</text>
+  <text x="430" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.3" fill="#5c4e68">Almost every awkward or painful first time comes down to one of these four—totally avoidable!</text>
+
+  <!-- Column headers -->
+  <text x="218" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#c91854" letter-spacing="1.4">✕ SKIP THIS MISTAKE</text>
+  <text x="642" y="84" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="800" fill="#0e7c5d" letter-spacing="1.4">✓ DO THIS INSTEAD</text>
+
+  <!-- Row 1 -->
+  <g transform="translate(28, 96)" font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <rect x="0" y="0" width="380" height="66" rx="14" fill="#ffe4ee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="16" y="26" font-size="13" font-weight="800" fill="#c91854">1. Rushing into penetration in 3 mins</text>
+    <text x="16" y="47" font-size="11.6" fill="#463a52">Causes dry friction, tearing &amp; painful tightness.</text>
+
+    <text x="402" y="39" text-anchor="middle" font-size="18" font-weight="800" fill="#18121f">→</text>
+
+    <rect x="424" y="0" width="380" height="66" rx="14" fill="#dcfaee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="440" y="26" font-size="13" font-weight="800" fill="#0e7c5d">15–30 mins foreplay + water-based lube</text>
+    <text x="440" y="47" font-size="11.6" fill="#18121f">Wait till you feel warm, relaxed &amp; properly slippery.</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(28, 174)" font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <rect x="0" y="0" width="380" height="66" rx="14" fill="#ffe4ee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="16" y="26" font-size="13" font-weight="800" fill="#c91854">2. Holding your breath &amp; “pushing through”</text>
+    <text x="16" y="47" font-size="11.6" fill="#463a52">Clenching makes muscles snap tighter &amp; hurts more.</text>
+
+    <text x="402" y="39" text-anchor="middle" font-size="18" font-weight="800" fill="#18121f">→</text>
+
+    <rect x="424" y="0" width="380" height="66" rx="14" fill="#dcfaee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="440" y="26" font-size="13" font-weight="800" fill="#0e7c5d">Exhale slowly &amp; guide him inch by inch</text>
+    <text x="440" y="47" font-size="11.6" fill="#18121f">Pause whenever you want—stopping halfway is fine!</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(28, 252)" font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <rect x="0" y="0" width="380" height="66" rx="14" fill="#ffe4ee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="16" y="26" font-size="13" font-weight="800" fill="#c91854">3. Expecting penetration alone to finish you</text>
+    <text x="16" y="47" font-size="11.6" fill="#463a52">70–80% of women need external clitoral touch too.</text>
+
+    <text x="402" y="39" text-anchor="middle" font-size="18" font-weight="800" fill="#18121f">→</text>
+
+    <rect x="424" y="0" width="380" height="66" rx="14" fill="#dcfaee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="440" y="26" font-size="13" font-weight="800" fill="#0e7c5d">Finish in foreplay OR add a hand during sex</text>
+    <text x="440" y="47" font-size="11.6" fill="#18121f">Touch your clitoris yourself or guide his fingers there.</text>
+  </g>
+
+  <!-- Row 4 -->
+  <g transform="translate(28, 330)" font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <rect x="0" y="0" width="380" height="66" rx="14" fill="#ffe4ee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="16" y="26" font-size="13" font-weight="800" fill="#c91854">4. “Pulling out” or skipping condoms once</text>
+    <text x="16" y="47" font-size="11.6" fill="#463a52">Pre-cum can carry sperm + STIs spread without finishing.</text>
+
+    <text x="402" y="39" text-anchor="middle" font-size="18" font-weight="800" fill="#18121f">→</text>
+
+    <rect x="424" y="0" width="380" height="66" rx="14" fill="#dcfaee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="440" y="26" font-size="13" font-weight="800" fill="#0e7c5d">Protection on BEFORE any genital contact</text>
+    <text x="440" y="47" font-size="11.6" fill="#18121f">Fresh condom + pee right after = zero panic next month.</text>
+  </g>
+</svg>

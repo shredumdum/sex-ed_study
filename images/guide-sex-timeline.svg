@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" role="img" aria-labelledby="flow-title flow-desc">
+  <title id="flow-title">How Real Sex Actually Flows: A 5-Stage Timeline</title>
+  <desc id="flow-desc">A friendly five-step horizontal timeline showing how comfortable, mutually enjoyable sex flows: 1. Foreplay and warm-up (15-30 min), 2. Her pleasure first (hands or mouth), 3. Condom, lube, and slow entry, 4. Checking in and steady rhythm, and 5. Aftercare, peeing after sex, and hydration.</desc>
+
+  <rect width="860" height="360" fill="#fffcf6" rx="18"/>
+
+  <!-- Header -->
+  <text x="430" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="600" fill="#18121f">How Real Sex Actually Flows (Spoiler: Not Like a 2-Minute Movie Scene)</text>
+  <text x="430" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.3" fill="#5c4e68">Notice how much of good sex happens BEFORE—and alongside—any penetration</text>
+
+  <!-- Connecting soft dashed arrow track -->
+  <line x1="88" y1="114" x2="772" y2="114" stroke="#18121f" stroke-width="2" stroke-dasharray="6 5" opacity="0.45"/>
+
+  <!-- Step 1 -->
+  <g transform="translate(26, 86)">
+    <circle cx="76" cy="28" r="22" fill="#ffe6da" stroke="#18121f" stroke-width="2"/>
+    <text x="76" y="34" text-anchor="middle" font-family="'Bricolage Grotesque', sans-serif" font-size="15" font-weight="800" fill="#b8421b">01</text>
+    <rect x="0" y="62" width="152" height="176" rx="16" fill="#ffe6da" stroke="#18121f" stroke-width="1.5"/>
+    <text x="76" y="88" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Foreplay</text>
+    <text x="76" y="105" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" font-weight="800" fill="#b8421b">15–30 MINUTES</text>
+    <text x="76" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">Kissing, neck, waist,</text>
+    <text x="76" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">talking, laughing &amp;</text>
+    <text x="76" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">relaxing until you</text>
+    <text x="76" y="173" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">feel warm &amp; wet.</text>
+    <text x="76" y="204" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.4" font-weight="700" fill="#18121f">Never skip this!</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(190, 86)">
+    <circle cx="76" cy="28" r="22" fill="#ffe4ee" stroke="#18121f" stroke-width="2"/>
+    <text x="76" y="34" text-anchor="middle" font-family="'Bricolage Grotesque', sans-serif" font-size="15" font-weight="800" fill="#c91854">02</text>
+    <rect x="0" y="62" width="152" height="176" rx="16" fill="#ffe4ee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="76" y="88" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">External First</text>
+    <text x="76" y="105" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" font-weight="800" fill="#c91854">HANDS / MOUTH</text>
+    <text x="76" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">Gentle clitoral touch</text>
+    <text x="76" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">first—getting you</text>
+    <text x="76" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">aroused (or even</text>
+    <text x="76" y="173" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">finishing!) early.</text>
+    <text x="76" y="204" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.4" font-weight="700" fill="#18121f">Fixes orgasm gap!</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(354, 86)">
+    <circle cx="76" cy="28" r="22" fill="#efe6ff" stroke="#18121f" stroke-width="2"/>
+    <text x="76" y="34" text-anchor="middle" font-family="'Bricolage Grotesque', sans-serif" font-size="15" font-weight="800" fill="#6135c9">03</text>
+    <rect x="0" y="62" width="152" height="176" rx="16" fill="#efe6ff" stroke="#18121f" stroke-width="1.5"/>
+    <text x="76" y="88" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Lube &amp; Slow</text>
+    <text x="76" y="105" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" font-weight="800" fill="#6135c9">IF PENETRATING</text>
+    <text x="76" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">Condom on + plenty</text>
+    <text x="76" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">of water-based lube.</text>
+    <text x="76" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">Enter inch by inch</text>
+    <text x="76" y="173" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">as you breathe out.</text>
+    <text x="76" y="204" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.4" font-weight="700" fill="#18121f">You set the pace.</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(518, 86)">
+    <circle cx="76" cy="28" r="22" fill="#fff1cc" stroke="#18121f" stroke-width="2"/>
+    <text x="76" y="34" text-anchor="middle" font-family="'Bricolage Grotesque', sans-serif" font-size="15" font-weight="800" fill="#9a6405">04</text>
+    <rect x="0" y="62" width="152" height="176" rx="16" fill="#fff1cc" stroke="#18121f" stroke-width="1.5"/>
+    <text x="76" y="88" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Check In</text>
+    <text x="76" y="105" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" font-weight="800" fill="#9a6405">TALK &amp; ADJUST</text>
+    <text x="76" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">Keep a hand on your</text>
+    <text x="76" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">clitoris if you like.</text>
+    <text x="76" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">Laugh off awkward</text>
+    <text x="76" y="173" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">noises or cramps!</text>
+    <text x="76" y="204" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.4" font-weight="700" fill="#18121f">Stop anytime.</text>
+  </g>
+
+  <!-- Step 5 -->
+  <g transform="translate(682, 86)">
+    <circle cx="76" cy="28" r="22" fill="#dcfaee" stroke="#18121f" stroke-width="2"/>
+    <text x="76" y="34" text-anchor="middle" font-family="'Bricolage Grotesque', sans-serif" font-size="15" font-weight="800" fill="#0e7c5d">05</text>
+    <rect x="0" y="62" width="152" height="176" rx="16" fill="#dcfaee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="76" y="88" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Aftercare</text>
+    <text x="76" y="105" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" font-weight="800" fill="#0e7c5d">PEE &amp; CUDDLE</text>
+    <text x="76" y="128" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">Go pee (blocks UTIs!),</text>
+    <text x="76" y="143" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">rinse gently with</text>
+    <text x="76" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">warm water, drink</text>
+    <text x="76" y="173" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.8" fill="#463a52">water &amp; talk.</text>
+    <text x="76" y="204" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.4" font-weight="700" fill="#18121f">Check condom too.</text>
+  </g>
+</svg>

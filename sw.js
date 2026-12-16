@@ -1,4 +1,4 @@
-const CACHE_NAME = "ybh-offline-v5";
+const CACHE_NAME = "ybh-offline-v11";
 const CORE_ASSETS = [
   "./styles.css",
   "./app.js",
@@ -26,6 +26,13 @@ const CORE_ASSETS = [
   "./images/guide-arousal-curve.svg",
   "./images/diagram-cycle-wheel.svg",
   "./images/diagram-hymen-myths.svg",
+  "./images/anatomy-male-friendly.svg",
+  "./images/anatomy-male-gallery.svg",
+  "./images/guide-sex-timeline.svg",
+  "./images/guide-types-of-sex.svg",
+  "./images/guide-beginner-positions.svg",
+  "./images/guide-common-mistakes.svg",
+  "./images/guide-condom-steps.svg",
   "./images/diagram-pelvic-floor.svg"
 ];
 
@@ -48,8 +55,10 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
 
-  // Network-first for HTML page navigations (never serve redirected responses)
-  if (event.request.mode === "navigate") {
+  const isImage = event.request.url.includes("/images/");
+
+  // Network-first for HTML, CSS & JS so updates appear immediately on Vercel
+  if (event.request.mode === "navigate" || !isImage) {
     event.respondWith(
       fetch(event.request)
         .then((res) => {
@@ -64,7 +73,7 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Cache-first for static CSS/JS/images
+  // Cache-first for static images (fast on Indian 4G)
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached && !cached.redirected) return cached;
