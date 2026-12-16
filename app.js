@@ -9,7 +9,7 @@
       "#s12c": "self-discovery.html#toys",
       "#s10": "body-health.html#variation",
       "#s11": "body-health.html#variation",
-      "#s13": "body-health.html#variation",
+      "#s13": "body-health.html#puberty",
       "#s19": "body-health.html#gynaec",
       "#s20": "self-discovery.html#step-2",
       "#s21": "body-health.html#periods",
@@ -54,6 +54,7 @@
 
   /* ── FULL-SITE TOPIC SEARCH INDEX ── */
   const TOPICS = [
+    { title: "Wait… Did Everyone Google This at 2am? (Myths & Smiles)", desc: "Bleached underwear pH, pickle/achaar Bluetooth, Class 8 Chapter 9, asymmetrical breasts & toilet seat myth", url: "index.html#late-night-google", tag: "Quick Truths" },
     { title: "How to Masturbate (7-Step Elder-Sister Guide)", desc: "Lock door, mood, map, gentle motions, alternatives & cool-down", url: "self-discovery.html#intro", tag: "Self-Discovery" },
     { title: "Indian Vulva Watercolour Gallery (Dark Lips & Skin Tones)", desc: "Two-toned brown/plum inner lips, deeper melanin, longer petals, asymmetry & hair", url: "body-health.html#variation", tag: "Body" },
     { title: "Clitoral Size, Clitoromegaly & Gender Self-Doubt", desc: "Watercolour size spectrum, PCOS/androgens, comfort tips & honest author note", url: "body-health.html#clitoral-size", tag: "Body" },
@@ -61,7 +62,11 @@
     { title: "Start Like This — Looping Animated Touch Guide", desc: "16-second step-by-step animated walkthrough: warm up, circles, hold steady, breathe", url: "self-discovery.html#step-4", tag: "Animated" },
     { title: "Fingers Feel Weird? Pillow, Clothes & Shower", desc: "Totally normal alternatives for Indian homes", url: "self-discovery.html#step-5", tag: "Self-Discovery" },
     { title: "First Orgasm & What It Feels Like", desc: "Arousal curve, “need to pee” sensation, removing pressure", url: "self-discovery.html#step-6", tag: "Self-Discovery" },
-    { title: "Safe Toys & Household Items", desc: "Body-safe silicone, what to avoid, discreet storage", url: "self-discovery.html#toys", tag: "Self-Discovery" },
+    { title: "Sex Toys in India — How to Pick, Where to Buy & Store", desc: "Bullet, air-pulse, wand, MyMuse/Sangya/Leezu’s, medical silicone & discreet storage", url: "self-discovery.html#toys", tag: "Toys" },
+    { title: "Breasts — Asymmetry, Watercolour Gallery, Bras & Self-Check", desc: "One bigger, darker areolas, bra sizing, 2-min lump check & normal myths", url: "body-health.html#breasts", tag: "Body" },
+    { title: "Pubic Hair, Philips OneBlade, Shaving, Waxing & Bumps", desc: "Zero-rash trimming, Nd:YAG laser for brown skin, ingrowns & Bartholin’s cysts", url: "body-health.html#grooming", tag: "Body" },
+    { title: "HPV Vaccine (Cervavac vs Gardasil) & Iron / Vit D / B12", desc: "Preventing cervical cancer in India + hidden deficiencies behind low energy", url: "body-health.html#hpv", tag: "Health" },
+    { title: "Puberty & Growing Up in India Timeline (ICMR 2022)", desc: "Ages 9–17 milestones for girls & boys, 6–18 months earlier in India, uneven buds & normal timing", url: "body-health.html#puberty", tag: "Body" },
     { title: "Periods — Properly (4 Cycle Phases)", desc: "Cycle wheel, normal vs red-flag pain, cups & pads", url: "body-health.html#periods", tag: "Health" },
     { title: "Discharge, Odour, UTI & Hygiene Myths", desc: "White discharge, skip intimate washes, pee after sex", url: "body-health.html#hygiene", tag: "Health" },
     { title: "Skin Darkness, Pigmentation & Body Hair", desc: "Why darker intimate skin is normal healthy melanin", url: "body-health.html#variation", tag: "Body" },
@@ -76,6 +81,8 @@
     { title: "Hymen Myths Debunked", desc: "Stretchy rim of tissue, not a virginity seal", url: "intimacy-safety.html#hymen", tag: "Intimacy" },
     { title: "Consent & Talking to a Partner", desc: "Enthusiastic yes, saying stop, guiding gently", url: "intimacy-safety.html#consent", tag: "Intimacy" },
     { title: "How to Use a Condom (4-Step Visual) & i-Pill in India", desc: "Tiny hat test, pinch tip, water-based lube, never flush & emergency pill facts", url: "intimacy-safety.html#contraception", tag: "Safe Sex" },
+    { title: "2am Pregnancy Scare — Calm 4-Step Flowchart", desc: "Dry humping myth, i-Pill timing, ₹50 Prega News day 14 & India’s MTP Act rights", url: "intimacy-safety.html#pregnancy-scare", tag: "Panic Killer" },
+    { title: "Indian WhatsApp Myths & “Blue Balls” Guilt-Trip", desc: "Wider hips, hair fall, raw papaya myth & why “blue balls” is manipulation", url: "intimacy-safety.html#myths", tag: "Myths" },
     { title: "STIs / STDs & Confidential Testing in India", desc: "Curable vs viral STIs, HPV vaccine, PEP, Dr Lal/1mg panels & pee after sex", url: "intimacy-safety.html#stis", tag: "Safe Sex" },
     { title: "Porn Literacy vs Real Bodies", desc: "Why mainstream porn is terrible sex education", url: "intimacy-safety.html#porn", tag: "Safety" },
     { title: "Grooming, Digital Safety & Sextortion", desc: "Practical privacy checklists & cybercrime helpline 1930", url: "intimacy-safety.html#digital", tag: "Safety" },
@@ -86,7 +93,11 @@
     { title: "Financial Independence & Sexual Autonomy", desc: "Why having your own money protects your choices", url: "family-marriage.html#autonomy", tag: "Autonomy" },
     { title: "Queer, Questioning & Late Bloomers", desc: "Figuring out attraction in your 20s/30s, ace/aro validity", url: "queer-identity.html#late", tag: "Queer" },
     { title: "Lesbian / Sapphic Sex & Safe Sex Between Women", desc: "Trimmed nails, hands, oral, tribbing, dental dams, shared toys & STI testing", url: "queer-identity.html#samesex", tag: "Queer" },
-    { title: "The Research, NFHS-5 Data & Sources", desc: "Why India needs comprehensive sex education + citations", url: "research.html#data", tag: "Research" }
+    { title: "The Research, NFHS-5 Data & Curriculum Gaps", desc: "253M adolescents, UNESCO vs India coverage, boys vs girls sources & self-exploration shame gap", url: "research.html#data", tag: "Research" },
+    { title: "Dhat Syndrome & Psychological Costs of Silence", desc: "77.6% female body dissatisfaction, shame gap, male performance anxiety & Dhat myth busted", url: "research.html#costs", tag: "Research" },
+    { title: "Was India Always Prudish? (Kama Sutra to Colonialism)", desc: "Khajuraho, Sangam poetry, Charaka Samhita & 19th-century Victorian norms", url: "research.html#history", tag: "History" },
+    { title: "8-Point Policy Blueprint for Indian Schools (NEP 2020)", desc: "Class 1–2 safe touch, Class 5 puberty, co-ed classes, teacher protection & porn literacy", url: "research.html#policy", tag: "Policy" },
+    { title: "Credits, u/Formerly_Shredacc & Open Call for Stories", desc: "r/AskIndianWomen credits, u/Defiant_Weakness_241 & submitting stories or corrections", url: "research.html#acknowledgements", tag: "Credits" }
   ];
 
   /* ── SCROLL PROGRESS BAR ── */

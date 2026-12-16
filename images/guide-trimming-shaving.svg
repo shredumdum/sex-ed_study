@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 560" width="860" height="560" role="img" aria-labelledby="trimv-title trimv-desc">
+  <title id="trimv-title">How to Trim or Shave Safely: Grain Direction, Trimmer Placement &amp; Aftercare</title>
+  <desc id="trimv-desc">A warm, non-explicit Indian watercolour anatomical skincare diagram showing natural pubic hair growth direction with green arrows going downward on the mons pubis and gently inward along the bikini creases, red dashed arrows showing against-the-grain directions to avoid, a sleek trimmer with skin-guard comb positioned flat against the pulled-taut outer skin, and a three-step Prep, Technique, and Aftercare bar.</desc>
+
+  <defs>
+    <filter id="tvEdge" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.033" numOctaves="3" seed="61" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="tvSoft" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="tvGrain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.44  0 0 0 0 0.30  0 0 0 0 0.24  0 0 0 0.032 0"/>
+    </filter>
+
+    <linearGradient id="tvSkin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3b695"/><stop offset="65%" stop-color="#c9906d"/><stop offset="100%" stop-color="#a66c50"/>
+    </linearGradient>
+    <linearGradient id="tvInner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c4449"/><stop offset="100%" stop-color="#a8646b"/>
+    </linearGradient>
+
+    <!-- Arrowhead markers for crisp green (WITH) and red (AGAINST) grain arrows -->
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#0e7c5d"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 Z" fill="#c91854"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="560" fill="#fffcf6" rx="18"/>
+
+  <!-- Header -->
+  <text x="430" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="600" fill="#18121f">Trimming &amp; Shaving Map: Grain Direction, Placement &amp; Aftercare</text>
+  <text x="430" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.3" fill="#5c4e68">Follow the green arrows (with hair growth), keep skin pulled flat, and keep blades strictly on outer hair-bearing skin</text>
+
+  <!-- ══ CENTER WATERCOLOUR ANATOMY + HAIR + GRAIN ARROWS (CENTERED AT x=430, y=248) ══ -->
+  <g transform="translate(430, 248)">
+    <!-- Soft outer paper halo -->
+    <ellipse cx="0" cy="4" rx="135" ry="165" fill="#f0d8c8" opacity="0.45" filter="url(#tvSoft)"/>
+
+    <!-- Pelvis / Mons Pubis & Outer Lips watercolour base -->
+    <path d="M -98 -106 C -112 -46, -104 42, -62 114 C -36 154, -12 164, 0 164 C 12 164, 36 154, 62 114 C 104 42, 112 -46, 98 -106 C 72 -142, -72 -142, -98 -106 Z"
+          fill="url(#tvSkin)" stroke="#684336" stroke-width="1.6" filter="url(#tvEdge)"/>
+
+    <!-- Inner folds (gently shaded, strictly NO-BLADE zone) -->
+    <path d="M 0 -54 C -24 -36, -30 8, -22 68 C -16 102, -7 122, 0 124 C 7 122, 16 102, 22 68 C 30 8, 24 -36, 0 -54 Z"
+          fill="url(#tvInner)" stroke="#4f272c" stroke-width="1.4" opacity="0.88" filter="url(#tvEdge)"/>
+    <path d="M -14 -36 C -11 -52, -5 -58, 0 -58 C 5 -58, 11 -52, 14 -36 C 8 -43, 4 -46, 0 -46 C -4 -46, -8 -43, -14 -36 Z"
+          fill="#8c4e52" stroke="#4f272c" stroke-width="1.3"/>
+    <ellipse cx="0" cy="-35" rx="6" ry="7" fill="#c26878"/>
+
+    <!-- Natural soft pubic hair wisps across mons pubis & outer lips -->
+    <g stroke="#3d231b" stroke-width="1.25" fill="none" opacity="0.58" stroke-linecap="round">
+      <!-- Mons pubis (hair grows downward ↓) -->
+      <path d="M -56 -112 Q -54 -102 -58 -94"/><path d="M -36 -118 Q -34 -108 -38 -100"/>
+      <path d="M -16 -122 Q -14 -112 -17 -104"/><path d="M 4 -122 Q 6 -112 3 -104"/>
+      <path d="M 24 -120 Q 26 -110 22 -102"/><path d="M 44 -116 Q 46 -106 42 -98"/>
+      <path d="M 62 -108 Q 64 -98 60 -90"/>
+      <path d="M -68 -88 Q -64 -78 -68 -70"/><path d="M -44 -92 Q -42 -82 -45 -74"/>
+      <path d="M -22 -96 Q -20 -86 -23 -78"/><path d="M 0 -98 Q 2 -88 -1 -80"/>
+      <path d="M 22 -96 Q 24 -86 20 -78"/><path d="M 46 -92 Q 48 -82 44 -74"/>
+      <path d="M 68 -86 Q 66 -76 69 -68"/>
+      <!-- Left outer lip / bikini line (hair angles gently inward & down ↘) -->
+      <path d="M -78 -50 Q -72 -42 -68 -36"/><path d="M -82 -20 Q -76 -12 -72 -6"/>
+      <path d="M -78 14 Q -72 22 -66 28"/><path d="M -68 48 Q -62 56 -56 62"/>
+      <path d="M -54 80 Q -48 88 -42 94"/><path d="M -56 -40 Q -52 -32 -48 -26"/>
+      <path d="M -54 0 Q -50 8 -46 14"/><path d="M -48 38 Q -44 46 -40 52"/>
+      <!-- Right outer lip / bikini line (hair angles gently inward & down ↙) -->
+      <path d="M 78 -50 Q 72 -42 68 -36"/><path d="M 82 -20 Q 76 -12 72 -6"/>
+      <path d="M 78 14 Q 72 22 66 28"/><path d="M 68 48 Q 62 56 56 62"/>
+      <path d="M 54 80 Q 48 88 42 94"/><path d="M 56 -40 Q 52 -32 48 -26"/>
+      <path d="M 54 0 Q 50 8 46 14"/><path d="M 48 38 Q 44 46 40 52"/>
+    </g>
+
+    <!-- ── GREEN ARROWS: ✓ WITH THE GRAIN (SAFE DIRECTIONS) ── -->
+    <!-- Downward over upper mons pubis -->
+    <line x1="-28" y1="-126" x2="-28" y2="-84" stroke="#0e7c5d" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+    <line x1="0" y1="-130" x2="0" y2="-86" stroke="#0e7c5d" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+    <line x1="28" y1="-126" x2="28" y2="-84" stroke="#0e7c5d" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+
+    <!-- Gently inward/downward along left bikini crease & outer lip -->
+    <path d="M -86 -42 Q -72 -24 -58 -6" fill="none" stroke="#0e7c5d" stroke-width="3" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+    <path d="M -82 14 Q -68 32 -54 50" fill="none" stroke="#0e7c5d" stroke-width="3" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+    <path d="M -66 68 Q -54 84 -42 98" fill="none" stroke="#0e7c5d" stroke-width="3" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+
+    <!-- Gently inward/downward along right bikini crease & outer lip -->
+    <path d="M 86 -42 Q 72 -24 58 -6" fill="none" stroke="#0e7c5d" stroke-width="3" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+    <path d="M 82 14 Q 68 32 54 50" fill="none" stroke="#0e7c5d" stroke-width="3" stroke-linecap="round" marker-end="url(#arrowGreen)"/>
+
+    <!-- ── RED DASHED ARROWS: ✕ AGAINST THE GRAIN (AVOID!) ── -->
+    <line x1="-60" y1="-78" x2="-60" y2="-116" stroke="#c91854" stroke-width="2.4" stroke-dasharray="4 3" stroke-linecap="round" marker-end="url(#arrowRed)"/>
+    <path d="M 42 96 Q 56 80 68 62" fill="none" stroke="#c91854" stroke-width="2.4" stroke-dasharray="4 3" stroke-linecap="round" marker-end="url(#arrowRed)"/>
+
+    <!-- ── STYLIZED TRIMMER / ONEBLADE ICON PLACED FLAT ON OUTER RIGHT BIKINI EDGE ── -->
+    <g transform="translate(86, -84) rotate(26)">
+      <!-- Trimmer handle (sleek dark charcoal + lime/mint OneBlade accent!) -->
+      <rect x="6" y="-12" width="66" height="22" rx="10" fill="#2d2638" stroke="#18121f" stroke-width="1.6"/>
+      <rect x="18" y="-5" width="32" height="8" rx="4" fill="#20c997"/>
+      <!-- Neck -->
+      <rect x="-8" y="-7" width="16" height="12" rx="3" fill="#b8b2c2" stroke="#18121f" stroke-width="1.3"/>
+      <!-- Flat blade head + protective green SKIN GUARD comb resting flush against skin! -->
+      <rect x="-24" y="-15" width="17" height="28" rx="4" fill="#dcfaee" stroke="#0e7c5d" stroke-width="1.8"/>
+      <!-- Comb teeth lines -->
+      <line x1="-24" y1="-9" x2="-15" y2="-9" stroke="#0e7c5d" stroke-width="1.3"/>
+      <line x1="-24" y1="-3" x2="-15" y2="-3" stroke="#0e7c5d" stroke-width="1.3"/>
+      <line x1="-24" y1="3" x2="-15" y2="3" stroke="#0e7c5d" stroke-width="1.3"/>
+      <line x1="-24" y1="9" x2="-15" y2="9" stroke="#0e7c5d" stroke-width="1.3"/>
+    </g>
+
+    <!-- Gentle taut-skin pull indicator on left upper mons -->
+    <g transform="translate(-104, -104)">
+      <path d="M -22 0 L -4 0 M -16 -5 L -23 0 L -16 5" fill="none" stroke="#b8421b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 4 -16 L 4 0 M -1 -10 L 4 -17 L 9 -10" fill="none" stroke="#b8421b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- ══ CLEAN CALLOUT ANNOTATIONS LEFT & RIGHT ══ -->
+  <g font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <!-- LEFT SIDE CALLOUTS -->
+    <!-- 1. Pull skin flat -->
+    <rect x="28" y="92" width="246" height="62" rx="14" fill="#ffe6da" stroke="#18121f" stroke-width="1.5"/>
+    <text x="42" y="114" font-size="12.5" font-weight="800" fill="#b8421b">1. Pull skin flat with free hand</text>
+    <text x="42" y="132" font-size="11.2" fill="#463a52">Gently stretch each small patch smooth</text>
+    <text x="42" y="146" font-size="11.2" fill="#463a52">so soft folds never snag the blade.</text>
+    <line x1="274" y1="126" x2="314" y2="140" stroke="#b8421b" stroke-width="1.4" stroke-dasharray="3 3"/>
+
+    <!-- 2. Green arrows legend -->
+    <rect x="28" y="176" width="246" height="72" rx="14" fill="#dcfaee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="42" y="198" font-size="12.5" font-weight="800" fill="#0e7c5d">✓ GREEN = WITH the grain</text>
+    <text x="42" y="216" font-size="11.2" fill="#18121f">Glide straight down on the upper mound</text>
+    <text x="42" y="231" font-size="11.2" fill="#18121f">&amp; gently inward along bikini creases.</text>
+    <line x1="274" y1="216" x2="342" y2="226" stroke="#0e7c5d" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+    <!-- 3. Red arrows legend -->
+    <rect x="28" y="270" width="246" height="72" rx="14" fill="#ffe4ee" stroke="#18121f" stroke-width="1.5"/>
+    <text x="42" y="292" font-size="12.5" font-weight="800" fill="#c91854">✕ RED = AGAINST the grain</text>
+    <text x="42" y="310" font-size="11.2" fill="#463a52">Going upward against growth cuts hair</text>
+    <text x="42" y="325" font-size="11.2" fill="#463a52">under skin → hello, angry red bumps!</text>
+
+    <!-- RIGHT SIDE CALLOUTS -->
+    <!-- 4. Trimmer placement -->
+    <rect x="586" y="96" width="246" height="86" rx="14" fill="#dcefff" stroke="#18121f" stroke-width="1.5"/>
+    <text x="600" y="118" font-size="12.5" font-weight="800" fill="#1668b8">2. Keep trimmer FLAT + guard on</text>
+    <text x="600" y="136" font-size="11.2" fill="#463a52">Rest the blade head flat against skin</text>
+    <text x="600" y="151" font-size="11.2" fill="#463a52">(don’t dig the corners in!). Snap on the</text>
+    <text x="600" y="166" font-size="11.2" font-weight="700" fill="#18121f">intimate skin guard for zero nicks.</text>
+    <line x1="586" y1="158" x2="554" y2="176" stroke="#1668b8" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+    <!-- 5. Outer skin only -->
+    <rect x="586" y="210" width="246" height="74" rx="14" fill="#efe6ff" stroke="#18121f" stroke-width="1.5"/>
+    <text x="600" y="232" font-size="12.5" font-weight="800" fill="#6135c9">3. Outer skin ONLY (no inner lips!)</text>
+    <text x="600" y="250" font-size="11.2" fill="#463a52">Stay strictly on outer hair-bearing skin.</text>
+    <text x="600" y="265" font-size="11.2" fill="#463a52">Keep blades &amp; creams off inner folds.</text>
+    <line x1="586" y1="252" x2="458" y2="276" stroke="#6135c9" stroke-width="1.4" stroke-dasharray="3 3"/>
+
+    <!-- 6. Quick blade care -->
+    <rect x="586" y="306" width="246" height="58" rx="14" fill="#fff1cc" stroke="#18121f" stroke-width="1.5"/>
+    <text x="600" y="328" font-size="12" font-weight="800" fill="#9a6405">Rinse &amp; dry blades after</text>
+    <text x="600" y="346" font-size="11.2" fill="#463a52">Keep dry outside the shower—never rusty!</text>
+  </g>
+
+  <!-- ══ BOTTOM 3-STEP PREP & AFTERCARE STRIP ══ -->
+  <g transform="translate(28, 434)" font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <!-- Prep -->
+    <rect x="0" y="0" width="256" height="98" rx="16" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <text x="16" y="24" font-size="11.5" font-weight="800" fill="#1668b8" letter-spacing="0.8">BEFORE · WARM PREP</text>
+    <text x="16" y="45" font-size="11.4" fill="#18121f">Warm shower for 3–5 mins first to</text>
+    <text x="16" y="62" font-size="11.4" fill="#18121f">soften hair. Shaving? Use a fresh</text>
+    <text x="16" y="79" font-size="11.4" fill="#18121f">sharp blade + plain unscented gel.</text>
+
+    <!-- During -->
+    <rect x="274" y="0" width="256" height="98" rx="16" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <text x="290" y="24" font-size="11.5" font-weight="800" fill="#c91854" letter-spacing="0.8">DURING · FEATHER-LIGHT</text>
+    <text x="290" y="45" font-size="11.4" fill="#18121f">Short, light strokes—don’t press hard</text>
+    <text x="290" y="62" font-size="11.4" fill="#18121f">or go over the same patch 5 times.</text>
+    <text x="290" y="79" font-size="11.4" fill="#18121f">Rinse hair off the blade often.</text>
+
+    <!-- Aftercare -->
+    <rect x="548" y="0" width="256" height="98" rx="16" fill="#dcfaee" stroke="#18121f" stroke-width="1.6"/>
+    <text x="564" y="24" font-size="11.5" font-weight="800" fill="#0e7c5d" letter-spacing="0.8">AFTERCARE · CALM SKIN</text>
+    <text x="564" y="45" font-size="11.4" fill="#18121f">Cool water splash, pat dry (no rubbing),</text>
+    <text x="564" y="62" font-size="11.4" fill="#18121f">plain aloe/moisturiser on outer skin,</text>
+    <text x="564" y="79" font-size="11.2" font-weight="700" fill="#0e7c5d">&amp; loose cotton undies (skip tight jeans!).</text>
+  </g>
+
+  <rect width="860" height="560" filter="url(#tvGrain)" rx="18" pointer-events="none"/>
+</svg>

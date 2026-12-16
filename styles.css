@@ -919,6 +919,114 @@ body.diagrams-blurred .diagram-figure img {
   margin: 22px 0 28px;
 }
 
+.stat-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0 28px;
+}
+
+.compare-two,
+.policy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 22px 0 24px;
+}
+
+.compare-card {
+  background: var(--white);
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  padding: 20px 20px 22px;
+  box-shadow: 4px 4px 0 0 var(--accent-pale, var(--pink-pale));
+}
+
+.compare-card h4 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0 0 14px;
+}
+
+.mini-bars {
+  display: grid;
+  gap: 11px;
+}
+
+.mini-bar-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+.mini-bar-track {
+  height: 10px;
+  background: var(--cream-warm);
+  border: 1.3px solid var(--ink);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.mini-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--bar-color, var(--pink));
+}
+
+.ack-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 22px auto 18px;
+  max-width: 760px;
+  text-align: left;
+  position: relative;
+}
+
+.ack-card {
+  background: rgba(255, 252, 246, 0.08);
+  border: 1.5px solid rgba(255, 246, 236, 0.24);
+  border-radius: 16px;
+  padding: 18px 20px;
+}
+
+.ack-card h3 {
+  font-size: 17px;
+  margin: 0 0 8px;
+  color: #fffcf6;
+}
+
+.ack-card p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-style: normal;
+  font-size: 14.2px;
+  line-height: 1.65;
+  color: rgba(255, 246, 236, 0.9);
+  margin: 0 0 8px;
+  max-width: none;
+}
+
+.ack-card p:last-child {
+  margin-bottom: 0;
+}
+
+.closing-warm a:not(.closing-pill) {
+  color: #ffbdd3;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.closing-warm a:not(.closing-pill):hover {
+  color: #fffcf6;
+}
+
 .stat-card {
   background: var(--white);
   border: 2px solid var(--ink);
@@ -1734,6 +1842,22 @@ body.diagrams-blurred .zoom-hint {
   .container {
     padding-bottom: 92px;
   }
+
+  .stat-grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .compare-two,
+  .policy-grid,
+  .ack-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 721px) and (max-width: 980px) {
+  .stat-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* ── 2AM NIGHT / DIM MODE (WARM PLUM-CHARCOAL FOR DARK BEDROOMS) ── */
@@ -1775,6 +1899,7 @@ html[data-theme="night"] .doorway-card,
 html[data-theme="night"] .path-card,
 html[data-theme="night"] .script-card,
 html[data-theme="night"] .stat-card,
+html[data-theme="night"] .compare-card,
 html[data-theme="night"] .bar-chart,
 html[data-theme="night"] .cheat-sheet,
 html[data-theme="night"] details.faq-item,

@@ -1,4 +1,4 @@
-const CACHE_NAME = "ybh-offline-v11";
+const CACHE_NAME = "ybh-offline-v17";
 const CORE_ASSETS = [
   "./styles.css",
   "./app.js",
@@ -33,6 +33,13 @@ const CORE_ASSETS = [
   "./images/guide-beginner-positions.svg",
   "./images/guide-common-mistakes.svg",
   "./images/guide-condom-steps.svg",
+  "./images/anatomy-breast-gallery.svg",
+  "./images/guide-breast-check.svg",
+  "./images/guide-sex-toys.svg",
+  "./images/guide-pregnancy-scare.svg",
+  "./images/guide-trimming-shaving.svg",
+  "./images/guide-puberty-timeline.svg",
+  "./images/guide-india-data-gaps.svg",
   "./images/diagram-pelvic-floor.svg"
 ];
 

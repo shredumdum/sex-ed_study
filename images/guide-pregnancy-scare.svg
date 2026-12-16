@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390" role="img" aria-labelledby="preg-title preg-desc">
+  <title id="preg-title">The 2am Pregnancy Scare: Calm Step-by-Step Flowchart</title>
+  <desc id="preg-desc">A calming four-step flowchart for Indian women worried about a late period or broken condom: 1. Check real risk (clothes/dry humping does not cause pregnancy), 2. Within 72 hours take i-Pill or Unwanted-72, 3. Wait 14 days after sex or Day 1 of missed period to take a Prega News test with morning pee, and 4. If positive, breathe and book a trusted gynaecologist knowing adult unmarried and married women have legal access under India's MTP Act.</desc>
+
+  <rect width="860" height="390" fill="#fffcf6" rx="18"/>
+
+  <text x="430" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="600" fill="#18121f">The 2am Pregnancy Scare — Calm Step-by-Step Plan</text>
+  <text x="430" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.3" fill="#5c4e68">First: take three slow breaths. Stress itself delays periods! Follow these 4 clear steps instead of doom-Googling.</text>
+
+  <!-- Connector arrows -->
+  <line x1="120" y1="186" x2="740" y2="186" stroke="#18121f" stroke-width="2" stroke-dasharray="5 5" opacity="0.4"/>
+
+  <!-- Step 1 -->
+  <g transform="translate(26, 80)">
+    <rect width="190" height="242" rx="16" fill="#dcfaee" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="14" y="14" width="120" height="22" rx="11" fill="#fffcf6" stroke="#18121f" stroke-width="1.2"/>
+    <text x="26" y="29" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#0e7c5d">STEP 1 · REAL RISK?</text>
+
+    <text x="95" y="64" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Was sperm actually</text>
+    <text x="95" y="82" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">near your vagina?</text>
+    <text x="95" y="110" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">Kissing, dry humping in</text>
+    <text x="95" y="125" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">clothes, oral sex, or</text>
+    <text x="95" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">toilet seats CANNOT</text>
+    <text x="95" y="155" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">make you pregnant.</text>
+    <rect x="14" y="180" width="162" height="44" rx="10" fill="#fffcf6" stroke="#0e7c5d" stroke-width="1.2"/>
+    <text x="95" y="198" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#0e7c5d">Only unprotected PIV</text>
+    <text x="95" y="213" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#0e7c5d">or a broken condom!</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(232, 80)">
+    <rect width="190" height="242" rx="16" fill="#fff1cc" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="14" y="14" width="128" height="22" rx="11" fill="#fffcf6" stroke="#18121f" stroke-width="1.2"/>
+    <text x="26" y="29" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#9a6405">STEP 2 · UNDER 72h?</text>
+
+    <text x="95" y="64" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Emergency pill</text>
+    <text x="95" y="82" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">(i-Pill / Unwanted-72)</text>
+    <text x="95" y="110" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">Condom broke or slipped?</text>
+    <text x="95" y="125" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">Take ASAP within 72h</text>
+    <text x="95" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">(works best under 24h).</text>
+    <text x="95" y="155" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">No prescription needed.</text>
+    <rect x="14" y="180" width="162" height="44" rx="10" fill="#fffcf6" stroke="#9a6405" stroke-width="1.2"/>
+    <text x="95" y="198" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#9a6405">Heads up: it often shifts</text>
+    <text x="95" y="213" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#9a6405">your next period date!</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(438, 80)">
+    <rect width="190" height="242" rx="16" fill="#efe6ff" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="14" y="14" width="154" height="22" rx="11" fill="#fffcf6" stroke="#18121f" stroke-width="1.2"/>
+    <text x="26" y="29" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#6135c9">STEP 3 · WHEN TO TEST</text>
+
+    <text x="95" y="64" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">₹50 Prega News</text>
+    <text x="95" y="82" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">at the right time</text>
+    <text x="95" y="110" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">Testing 3 days after sex</text>
+    <text x="95" y="125" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">is too early! Wait until</text>
+    <text x="95" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">14 days after sex (or Day</text>
+    <text x="95" y="155" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">1 of missed period).</text>
+    <rect x="14" y="180" width="162" height="44" rx="10" fill="#fffcf6" stroke="#6135c9" stroke-width="1.2"/>
+    <text x="95" y="198" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#6135c9">Use first morning pee</text>
+    <text x="95" y="213" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#6135c9">&amp; repeat at 21 days.</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(644, 80)">
+    <rect width="190" height="242" rx="16" fill="#ffe4ee" stroke="#18121f" stroke-width="1.6"/>
+    <rect x="14" y="14" width="136" height="22" rx="11" fill="#fffcf6" stroke="#18121f" stroke-width="1.2"/>
+    <text x="26" y="29" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#c91854">STEP 4 · IF POSITIVE</text>
+
+    <text x="95" y="64" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">You have safe,</text>
+    <text x="95" y="82" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">legal options</text>
+    <text x="95" y="110" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">Book a non-judgmental</text>
+    <text x="95" y="125" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">gynaecologist for an</text>
+    <text x="95" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">ultrasound &amp; supervised</text>
+    <text x="95" y="155" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.9" fill="#463a52">care—never DIY pills.</text>
+    <rect x="14" y="180" width="162" height="44" rx="10" fill="#fffcf6" stroke="#c91854" stroke-width="1.2"/>
+    <text x="95" y="198" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#c91854">18+ unmarried women:</text>
+    <text x="95" y="213" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="700" fill="#c91854">100% legal under MTP Act</text>
+  </g>
+
+  <!-- Bottom calm reminder -->
+  <rect x="44" y="340" width="772" height="34" rx="17" fill="#ffe6da" stroke="#18121f" stroke-width="1.5"/>
+  <text x="430" y="361" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.8" font-weight="700" fill="#18121f">✦ Never eat raw papaya, random kadhas, or unprescribed chemist kits—real doctors keep you safe &amp; confidential.</text>
+</svg>

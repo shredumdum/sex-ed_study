@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 448" width="860" height="448" role="img" aria-labelledby="gap-title gap-desc">
+  <title id="gap-title">The Indian Sex-Ed Gap: What Schools Teach vs. Where Teens Actually Learn</title>
+  <desc id="gap-desc">Two clean editorial charts based on Indian research data: on the left, average Indian school curriculum coverage from 52% puberty biology down to 8% consent, 5% body diversity, 2% self-pleasure, and 1% porn literacy; on the right, where Indian boys and girls actually get information, led by peers (72% boys, 68% girls) and internet/social media (65% boys, 42% girls) versus parents (12% boys, 24% girls) and doctors (5% boys, 4% girls).</desc>
+
+  <rect width="860" height="448" fill="#fffcf6" rx="18"/>
+
+  <!-- Header -->
+  <text x="430" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="600" fill="#18121f">What Schools Cover vs. Who Actually Teaches Indian Teens</text>
+  <text x="430" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.2" fill="#5c4e68">Compiled from Indian adolescent health surveys, NFHS-5, UDAYA &amp; UNESCO CSE benchmarks</text>
+
+  <!-- ══ LEFT CHART: CURRICULUM COVERAGE GAP ══ -->
+  <g transform="translate(26, 78)" font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <rect width="394" height="342" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <text x="18" y="28" font-size="11.5" font-weight="800" fill="#c91854" letter-spacing="1">INDIAN SCHOOL COVERAGE (VS. UNESCO TARGET)</text>
+
+    <!-- Bars (max bar width = 220px for 100%) -->
+    <g transform="translate(18, 48)" font-size="11.4">
+      <!-- 1. Puberty Biology 52% -->
+      <text x="0" y="12" font-weight="700" fill="#18121f">Puberty Biology</text>
+      <rect x="134" y="2" width="204" height="13" rx="6.5" fill="#ffeedc" stroke="#18121f" stroke-width="1"/>
+      <rect x="134" y="2" width="106" height="13" rx="6.5" fill="#20c997"/>
+      <text x="346" y="13" font-size="10.8" font-weight="800" fill="#0e7c5d">52%</text>
+
+      <!-- 2. STI / HIV 40% -->
+      <text x="0" y="44" font-weight="700" fill="#18121f">STI / HIV Basics</text>
+      <rect x="134" y="34" width="204" height="13" rx="6.5" fill="#ffeedc" stroke="#18121f" stroke-width="1"/>
+      <rect x="134" y="34" width="82" height="13" rx="6.5" fill="#4aa8ff"/>
+      <text x="346" y="45" font-size="10.8" font-weight="800" fill="#1668b8">40%</text>
+
+      <!-- 3. Contraception 22% -->
+      <text x="0" y="76" font-weight="700" fill="#18121f">Contraception</text>
+      <rect x="134" y="66" width="204" height="13" rx="6.5" fill="#ffeedc" stroke="#18121f" stroke-width="1"/>
+      <rect x="134" y="66" width="45" height="13" rx="6.5" fill="#ffc233"/>
+      <text x="346" y="77" font-size="10.8" font-weight="800" fill="#9a6405">22%</text>
+
+      <!-- 4. Reproductive Rights 10% -->
+      <text x="0" y="108" font-weight="700" fill="#18121f">Reprod. Rights</text>
+      <rect x="134" y="98" width="204" height="13" rx="6.5" fill="#ffeedc" stroke="#18121f" stroke-width="1"/>
+      <rect x="134" y="98" width="21" height="13" rx="6.5" fill="#ff8e66"/>
+      <text x="346" y="109" font-size="10.8" font-weight="800" fill="#b8421b">10%</text>
+
+      <!-- 5. Consent 8% -->
+      <text x="0" y="140" font-weight="700" fill="#18121f">Consent &amp; Bounds</text>
+      <rect x="134" y="130" width="204" height="13" rx="6.5" fill="#ffeedc" stroke="#18121f" stroke-width="1"/>
+      <rect x="134" y="130" width="17" height="13" rx="6.5" fill="#ff6b3d"/>
+      <text x="346" y="141" font-size="10.8" font-weight="800" fill="#b8421b">8%</text>
+
+      <!-- 6. Body Diversity 5% -->
+      <text x="0" y="172" font-weight="700" fill="#18121f">Body Diversity</text>
+      <rect x="134" y="162" width="204" height="13" rx="6.5" fill="#ffeedc" stroke="#18121f" stroke-width="1"/>
+      <rect x="134" y="162" width="11" height="13" rx="6.5" fill="#9b6bff"/>
+      <text x="346" y="173" font-size="10.8" font-weight="800" fill="#6135c9">5%</text>
+
+      <!-- 7. LGBTQ+ Inclusion 2% -->
+      <text x="0" y="204" font-weight="700" fill="#18121f">LGBTQ+ Inclusion</text>
+      <rect x="134" y="194" width="204" height="13" rx="6.5" fill="#ffeedc" stroke="#18121f" stroke-width="1"/>
+      <rect x="134" y="194" width="6" height="13" rx="3" fill="#ff3d7f"/>
+      <text x="346" y="205" font-size="10.8" font-weight="800" fill="#c91854">2%</text>
+
+      <!-- 8. Self-Exploration 2% -->
+      <text x="0" y="236" font-weight="700" fill="#18121f">Self-Pleasure</text>
+      <rect x="134" y="226" width="204" height="13" rx="6.5" fill="#ffeedc" stroke="#18121f" stroke-width="1"/>
+      <rect x="134" y="226" width="6" height="13" rx="3" fill="#ff3d7f"/>
+      <text x="346" y="237" font-size="10.8" font-weight="800" fill="#c91854">2%</text>
+
+      <!-- 9. Porn Literacy 1% -->
+      <text x="0" y="268" font-weight="700" fill="#c91854">Porn Literacy</text>
+      <rect x="134" y="258" width="204" height="13" rx="6.5" fill="#ffeedc" stroke="#c91854" stroke-width="1.2"/>
+      <rect x="134" y="258" width="4" height="13" rx="2" fill="#c91854"/>
+      <text x="346" y="269" font-size="10.8" font-weight="800" fill="#c91854">1%</text>
+    </g>
+  </g>
+
+  <!-- ══ RIGHT CHART: WHERE TEENS ACTUALLY LEARN (BOYS vs GIRLS) ══ -->
+  <g transform="translate(440, 78)" font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <rect width="394" height="342" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
+    <text x="18" y="28" font-size="11.5" font-weight="800" fill="#1668b8" letter-spacing="1">INFORMATION SOURCES (♂ BOYS vs ♀ GIRLS)</text>
+
+    <!-- Legend -->
+    <g transform="translate(18, 40)" font-size="10.5" font-weight="700">
+      <rect x="0" y="0" width="10" height="10" rx="3" fill="#4aa8ff"/><text x="15" y="9" fill="#1668b8">Boys</text>
+      <rect x="64" y="0" width="10" height="10" rx="3" fill="#ff3d7f"/><text x="79" y="9" fill="#c91854">Girls</text>
+    </g>
+
+    <!-- Dual bars (max width = 200px for 100%) -->
+    <g transform="translate(18, 66)" font-size="11.2">
+      <!-- 1. Peers: 72% vs 68% -->
+      <text x="0" y="13" font-weight="700" fill="#18121f">Peers / Friends</text>
+      <rect x="118" y="1" width="144" height="9" rx="4.5" fill="#4aa8ff"/><text x="268" y="9" font-size="9.8" font-weight="700" fill="#1668b8">72%</text>
+      <rect x="118" y="13" width="136" height="9" rx="4.5" fill="#ff3d7f"/><text x="260" y="21" font-size="9.8" font-weight="700" fill="#c91854">68%</text>
+
+      <!-- 2. Internet: 65% vs 42% -->
+      <text x="0" y="51" font-weight="700" fill="#18121f">Internet / Social</text>
+      <rect x="118" y="39" width="130" height="9" rx="4.5" fill="#4aa8ff"/><text x="254" y="47" font-size="9.8" font-weight="700" fill="#1668b8">65%</text>
+      <rect x="118" y="51" width="84" height="9" rx="4.5" fill="#ff3d7f"/><text x="208" y="59" font-size="9.8" font-weight="700" fill="#c91854">42%</text>
+
+      <!-- 3. Films / OTT: 45% vs 35% -->
+      <text x="0" y="89" font-weight="700" fill="#18121f">Films / TV / OTT</text>
+      <rect x="118" y="77" width="90" height="9" rx="4.5" fill="#4aa8ff"/><text x="214" y="85" font-size="9.8" font-weight="700" fill="#1668b8">45%</text>
+      <rect x="118" y="89" width="70" height="9" rx="4.5" fill="#ff3d7f"/><text x="194" y="97" font-size="9.8" font-weight="700" fill="#c91854">35%</text>
+
+      <!-- 4. Teachers: 38% vs 32% -->
+      <text x="0" y="127" font-weight="700" fill="#18121f">Teachers (Bio)</text>
+      <rect x="118" y="115" width="76" height="9" rx="4.5" fill="#4aa8ff"/><text x="200" y="123" font-size="9.8" font-weight="700" fill="#1668b8">38%</text>
+      <rect x="118" y="127" width="64" height="9" rx="4.5" fill="#ff3d7f"/><text x="188" y="135" font-size="9.8" font-weight="700" fill="#c91854">32%</text>
+
+      <!-- 5. Parents: 12% vs 24% -->
+      <text x="0" y="165" font-weight="700" fill="#18121f">Parents</text>
+      <rect x="118" y="153" width="24" height="9" rx="4.5" fill="#4aa8ff"/><text x="148" y="161" font-size="9.8" font-weight="700" fill="#1668b8">12%</text>
+      <rect x="118" y="165" width="48" height="9" rx="4.5" fill="#ff3d7f"/><text x="172" y="173" font-size="9.8" font-weight="700" fill="#c91854">24%</text>
+
+      <!-- 6. Books: 8% vs 11% -->
+      <text x="0" y="203" font-weight="700" fill="#18121f">Books / Library</text>
+      <rect x="118" y="191" width="16" height="9" rx="4.5" fill="#4aa8ff"/><text x="140" y="199" font-size="9.8" font-weight="700" fill="#1668b8">8%</text>
+      <rect x="118" y="203" width="22" height="9" rx="4.5" fill="#ff3d7f"/><text x="146" y="211" font-size="9.8" font-weight="700" fill="#c91854">11%</text>
+
+      <!-- 7. Doctors: 5% vs 4% -->
+      <text x="0" y="241" font-weight="700" fill="#18121f">Doctors</text>
+      <rect x="118" y="229" width="10" height="9" rx="4.5" fill="#4aa8ff"/><text x="134" y="237" font-size="9.8" font-weight="700" fill="#1668b8">5%</text>
+      <rect x="118" y="241" width="8" height="9" rx="4.5" fill="#ff3d7f"/><text x="132" y="249" font-size="9.8" font-weight="700" fill="#c91854">4%</text>
+    </g>
+  </g>
+</svg>
