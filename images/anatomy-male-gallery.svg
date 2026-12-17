@@ -1,164 +1,491 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 660" width="860" height="660" role="img" aria-labelledby="mgal-title mgal-desc">
-  <title id="mgal-title">Real Indian Male Bodies — A Watercolour Variation Gallery</title>
-  <desc id="mgal-desc">Six dignified, non-explicit hand-painted watercolour studies on warm Indian skin tones celebrating normal male anatomical variation: uncircumcised with natural foreskin, circumcised, gentle natural curve, two-toned darker melanin skin, size and shape spectrum (growers vs showers), and natural hair with slightly asymmetric testicles.</desc>
-
+  <title id="mgal-title">Real Male Bodies — A Soft Lifelike Gallery</title>
+  <desc id="mgal-desc">Six soft lineless airbrush anatomical studies in natural front orientation celebrating real male body variation on Indian skin tones: uncircumcised, circumcised, gentle natural curve, two-toned darker genital melanin, resting vs aroused size spectrum, and natural pubic hair with uneven testicles.</desc>
   <defs>
-    <filter id="mgEdge" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.036" numOctaves="3" seed="33" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="mgBlur10" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="mgBlur4" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="mgBlur2" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="2.0"/></filter>
+    <filter id="mgBlur1" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="0.9"/></filter>
+    <filter id="mgGrain" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="61" result="n"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.36  0 0 0 0 0.22  0 0 0 0 0.16  0 0 0 0.028 0"/>
     </filter>
-    <filter id="mgSoft" x="-12%" y="-12%" width="124%" height="124%">
-      <feGaussianBlur stdDeviation="2.6"/>
-    </filter>
-    <filter id="mgGrain" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.44  0 0 0 0 0.30  0 0 0 0 0.24  0 0 0 0.034 0"/>
-    </filter>
-
-    <linearGradient id="ms1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#e3b695"/><stop offset="100%" stop-color="#bd8463"/>
+    <radialGradient id="mgFade0" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="white"/><stop offset="68%" stop-color="white"/><stop offset="100%" stop-color="black"/>
+    </radialGradient>
+    <mask id="mgMask0" maskUnits="userSpaceOnUse" x="26" y="84" width="256" height="184">
+      <rect x="26" y="84" width="256" height="184" fill="black"/>
+      <ellipse cx="154.0" cy="176.0" rx="90" ry="74" fill="url(#mgFade0)"/>
+    </mask>
+    <linearGradient id="mgShaft0" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#8a4e39"/>
+      <stop offset="35%" stop-color="#b67554"/>
+      <stop offset="65%" stop-color="#eabfa0"/>
+      <stop offset="100%" stop-color="#8a4e39"/>
     </linearGradient>
-    <linearGradient id="ms2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ce9572"/><stop offset="100%" stop-color="#a2684b"/>
+    <radialGradient id="mgFade1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="white"/><stop offset="68%" stop-color="white"/><stop offset="100%" stop-color="black"/>
+    </radialGradient>
+    <mask id="mgMask1" maskUnits="userSpaceOnUse" x="302" y="84" width="256" height="184">
+      <rect x="302" y="84" width="256" height="184" fill="black"/>
+      <ellipse cx="430.0" cy="176.0" rx="90" ry="74" fill="url(#mgFade1)"/>
+    </mask>
+    <linearGradient id="mgShaft1" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#814734"/>
+      <stop offset="35%" stop-color="#ad6c4d"/>
+      <stop offset="65%" stop-color="#e2b291"/>
+      <stop offset="100%" stop-color="#814734"/>
     </linearGradient>
-    <linearGradient id="ms3" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#bd8260"/><stop offset="100%" stop-color="#8c543c"/>
+    <radialGradient id="mgFade2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="white"/><stop offset="68%" stop-color="white"/><stop offset="100%" stop-color="black"/>
+    </radialGradient>
+    <mask id="mgMask2" maskUnits="userSpaceOnUse" x="578" y="84" width="256" height="184">
+      <rect x="578" y="84" width="256" height="184" fill="black"/>
+      <ellipse cx="706.0" cy="176.0" rx="90" ry="74" fill="url(#mgFade2)"/>
+    </mask>
+    <linearGradient id="mgShaft2" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#773f2d"/>
+      <stop offset="35%" stop-color="#a36345"/>
+      <stop offset="65%" stop-color="#daa685"/>
+      <stop offset="100%" stop-color="#773f2d"/>
     </linearGradient>
-    <linearGradient id="ms4" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#9e6448"/><stop offset="100%" stop-color="#693b2a"/>
+    <radialGradient id="mgFade3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="white"/><stop offset="68%" stop-color="white"/><stop offset="100%" stop-color="black"/>
+    </radialGradient>
+    <mask id="mgMask3" maskUnits="userSpaceOnUse" x="26" y="354" width="256" height="184">
+      <rect x="26" y="354" width="256" height="184" fill="black"/>
+      <ellipse cx="154.0" cy="446.0" rx="90" ry="74" fill="url(#mgFade3)"/>
+    </mask>
+    <linearGradient id="mgShaft3" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#572c21"/>
+      <stop offset="35%" stop-color="#784231"/>
+      <stop offset="65%" stop-color="#784231"/>
+      <stop offset="100%" stop-color="#572c21"/>
     </linearGradient>
-    <linearGradient id="ms5" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#d8a27f"/><stop offset="100%" stop-color="#ae7252"/>
+    <radialGradient id="mgFade4" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="white"/><stop offset="68%" stop-color="white"/><stop offset="100%" stop-color="black"/>
+    </radialGradient>
+    <mask id="mgMask4" maskUnits="userSpaceOnUse" x="302" y="354" width="256" height="184">
+      <rect x="302" y="354" width="256" height="184" fill="black"/>
+      <ellipse cx="430.0" cy="446.0" rx="90" ry="74" fill="url(#mgFade4)"/>
+    </mask>
+    <linearGradient id="mgShaft4" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#824835"/>
+      <stop offset="35%" stop-color="#ae6e4f"/>
+      <stop offset="65%" stop-color="#e5b695"/>
+      <stop offset="100%" stop-color="#824835"/>
     </linearGradient>
-    <linearGradient id="ms6" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#b47858"/><stop offset="100%" stop-color="#804b36"/>
-    </linearGradient>
-
-    <linearGradient id="mgHeadLight" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#c47880"/><stop offset="100%" stop-color="#8c4550"/>
-    </linearGradient>
-    <linearGradient id="mgHeadDeep" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#9c505a"/><stop offset="100%" stop-color="#5e2631"/>
-    </linearGradient>
-    <linearGradient id="mgSacMid" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#9e654b"/><stop offset="100%" stop-color="#6b3d2c"/>
-    </linearGradient>
-    <linearGradient id="mgSacDeep" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#784432"/><stop offset="100%" stop-color="#49241a"/>
+    <radialGradient id="mgFade5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="white"/><stop offset="68%" stop-color="white"/><stop offset="100%" stop-color="black"/>
+    </radialGradient>
+    <mask id="mgMask5" maskUnits="userSpaceOnUse" x="578" y="354" width="256" height="184">
+      <rect x="578" y="354" width="256" height="184" fill="black"/>
+      <ellipse cx="706.0" cy="446.0" rx="90" ry="74" fill="url(#mgFade5)"/>
+    </mask>
+    <linearGradient id="mgShaft5" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#5e3022"/>
+      <stop offset="35%" stop-color="#834a36"/>
+      <stop offset="65%" stop-color="#bd8367"/>
+      <stop offset="100%" stop-color="#5e3022"/>
     </linearGradient>
   </defs>
 
   <rect width="860" height="660" fill="#fffcf6" rx="18"/>
 
-  <!-- Header -->
-  <text x="430" y="38" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19.5" font-weight="600" fill="#18121f">Real Male Bodies — A Calm Watercolour Gallery</text>
-  <text x="430" y="60" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.4" fill="#5c4e68">Just like vulvas, male bodies come in endless shapes, skin tones, curves, and sizes—porn shows only one exaggerated look</text>
+  <text x="430" y="38" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19.5" font-weight="600" fill="#18121f">Real Male Bodies — A Soft Lifelike Gallery</text>
+  <text x="430" y="59" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.2" fill="#5c4e68">Just like vulvas, male bodies come in endless shapes, skin tones, curves, and sizes—porn shows only one exaggerated look</text>
 
-  <!-- ══ PORTRAIT 1: Uncircumcised (Natural Foreskin) ══ -->
-  <g transform="translate(28, 82)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="100" rx="54" ry="76" fill="#f0d9c9" opacity="0.52" filter="url(#mgSoft)"/>
-    <g transform="translate(127, 108)">
-      <path d="M -27 18 C -34 44, -26 74, -9 75 C -2 75, 1 68, 3 64 C 5 70, 10 78, 17 76 C 31 74, 34 45, 26 18 Z" fill="url(#mgSacMid)" stroke="#4c2b20" stroke-width="1.4" filter="url(#mgEdge)"/>
-      <path d="M -16 22 L -17 -44 C -17 -58, -11 -70, 0 -74 C 11 -70, 17 -58, 17 -44 L 16 22 C 8 29, -8 29, -16 22 Z" fill="url(#ms1)" stroke="#5c382c" stroke-width="1.5" filter="url(#mgEdge)"/>
-      <ellipse cx="0" cy="-70" rx="6.5" ry="5" fill="url(#mgHeadLight)" stroke="#4d222b" stroke-width="1.1"/>
-      <path d="M -16 -42 C -11 -56, -6 -64, 0 -64 C 6 -64, 11 -56, 16 -42" fill="none" stroke="#5c382c" stroke-width="1.4" stroke-dasharray="3 2.5" opacity="0.8"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Uncircumcised</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Soft foreskin covers the head at rest</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">&amp; slides back smoothly when aroused</text>
-  </g>
-
-  <!-- ══ PORTRAIT 2: Circumcised (Head Visible) ══ -->
-  <g transform="translate(303, 82)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="100" rx="54" ry="76" fill="#edd3c2" opacity="0.52" filter="url(#mgSoft)"/>
-    <g transform="translate(127, 108)">
-      <path d="M -27 18 C -34 44, -26 74, -9 75 C -2 75, 1 68, 3 64 C 5 70, 10 78, 17 76 C 31 74, 34 45, 26 18 Z" fill="url(#mgSacMid)" stroke="#4a281e" stroke-width="1.4" filter="url(#mgEdge)"/>
-      <path d="M -16 22 L -16 -38 L 16 -38 L 16 22 C 8 29, -8 29, -16 22 Z" fill="url(#ms2)" stroke="#523025" stroke-width="1.5" filter="url(#mgEdge)"/>
-      <path d="M -19 -36 C -21 -56, -12 -74, 0 -74 C 12 -74, 21 -56, 19 -36 C 12 -32, -12 -32, -19 -36 Z" fill="url(#mgHeadLight)" stroke="#4c202a" stroke-width="1.5" filter="url(#mgEdge)"/>
-      <ellipse cx="-4" cy="-56" rx="3.2" ry="6.5" fill="#e6afb6" opacity="0.34"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Circumcised</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Rounded head stays visible at all times—</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">common for cultural or medical reasons</text>
-  </g>
-
-  <!-- ══ PORTRAIT 3: Gentle Natural Curve ══ -->
-  <g transform="translate(578, 82)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="100" rx="56" ry="76" fill="#ebd0be" opacity="0.52" filter="url(#mgSoft)"/>
-    <g transform="translate(127, 108)">
-      <path d="M -27 18 C -34 44, -26 74, -9 75 C -2 75, 1 68, 3 64 C 5 70, 10 78, 17 76 C 31 74, 34 45, 26 18 Z" fill="url(#mgSacMid)" stroke="#48281e" stroke-width="1.4" filter="url(#mgEdge)"/>
-      <!-- Naturally curved gentle arc to the left -->
-      <path d="M -15 22 C -17 0, -20 -18, -26 -36 L 4 -44 C 10 -22, 14 0, 15 22 C 7 29, -7 29, -15 22 Z" fill="url(#ms3)" stroke="#4c2a20" stroke-width="1.5" filter="url(#mgEdge)"/>
-      <path d="M -28 -34 C -36 -54, -30 -72, -18 -76 C -5 -78, 8 -62, 7 -42 C 0 -36, -21 -30, -28 -34 Z" fill="url(#mgHeadLight)" stroke="#4a2029" stroke-width="1.5" filter="url(#mgEdge)"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Gentle natural curve</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Curving slightly up, left, or right is</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">super common (&amp; often feels great!)</text>
-  </g>
-
-  <!-- ══ PORTRAIT 4: Two-Toned & Deeper Indian Melanin ══ -->
-  <g transform="translate(28, 358)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="100" rx="54" ry="76" fill="#e2c3b2" opacity="0.5" filter="url(#mgSoft)"/>
-    <g transform="translate(127, 108)">
-      <!-- Richer darker melanin scrotum + shaft + plum-brown head -->
-      <path d="M -27 18 C -34 44, -26 74, -9 75 C -2 75, 1 68, 3 64 C 5 70, 10 78, 17 76 C 31 74, 34 45, 26 18 Z" fill="url(#mgSacDeep)" stroke="#331812" stroke-width="1.4" filter="url(#mgEdge)"/>
-      <path d="M -16 22 L -16 -38 L 16 -38 L 16 22 C 8 29, -8 29, -16 22 Z" fill="url(#ms4)" stroke="#381b14" stroke-width="1.5" filter="url(#mgEdge)"/>
-      <path d="M -19 -36 C -21 -56, -12 -74, 0 -74 C 12 -74, 21 -56, 19 -36 C 12 -32, -12 -32, -19 -36 Z" fill="url(#mgHeadDeep)" stroke="#36141d" stroke-width="1.5" filter="url(#mgEdge)"/>
-      <ellipse cx="-4" cy="-56" rx="3" ry="6" fill="#c78a94" opacity="0.28"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Two-toned &amp; darker skin</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Just like women, brown men naturally</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">have deeper pigment down there too</text>
-  </g>
-
-  <!-- ══ PORTRAIT 5: Size & Width Spectrum (Growers vs Showers) ══ -->
-  <g transform="translate(303, 358)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="100" rx="68" ry="72" fill="#f0d9c8" opacity="0.52" filter="url(#mgSoft)"/>
-    <!-- Two side-by-side silhouettes showing compact vs longer/fuller -->
-    <g transform="translate(88, 114) scale(0.84)">
-      <path d="M -24 16 C -30 40, -23 64, -8 66 C -1 66, 2 60, 3 57 C 5 62, 9 68, 15 67 C 27 65, 30 40, 23 16 Z" fill="url(#mgSacMid)" stroke="#4c2b20" stroke-width="1.4" filter="url(#mgEdge)"/>
-      <path d="M -15 20 L -15 -26 C -15 -38, -9 -48, 0 -52 C 9 -48, 15 -38, 15 -26 L 15 20 C 7 26, -7 26, -15 20 Z" fill="url(#ms5)" stroke="#543226" stroke-width="1.5" filter="url(#mgEdge)"/>
-      <ellipse cx="0" cy="-49" rx="5.5" ry="4.5" fill="url(#mgHeadLight)"/>
-    </g>
-    <g transform="translate(166, 108) scale(0.84)">
-      <path d="M -25 18 C -31 44, -24 70, -8 72 C -1 72, 2 66, 3 62 C 5 68, 10 74, 16 73 C 28 70, 31 44, 24 18 Z" fill="url(#mgSacMid)" stroke="#4c2b20" stroke-width="1.4" filter="url(#mgEdge)"/>
-      <path d="M -18 22 L -18 -46 L 18 -46 L 18 22 C 9 29, -9 29, -18 22 Z" fill="url(#ms2)" stroke="#523025" stroke-width="1.5" filter="url(#mgEdge)"/>
-      <path d="M -21 -44 C -23 -64, -13 -80, 0 -80 C 13 -80, 23 -64, 21 -44 C 13 -40, -13 -40, -21 -44 Z" fill="url(#mgHeadLight)" stroke="#4c202a" stroke-width="1.5" filter="url(#mgEdge)"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Size &amp; “grower” spectrum</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Soft size says nothing about erect size;</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">bigger ≠ automatically better for you!</text>
-  </g>
-
-  <!-- ══ PORTRAIT 6: Natural Hair, Creases & Asymmetric Testicles ══ -->
-  <g transform="translate(578, 358)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="100" rx="56" ry="76" fill="#ebd2c2" opacity="0.52" filter="url(#mgSoft)"/>
-    <g transform="translate(127, 108)">
-      <!-- Noticeably asymmetric scrotum (totally normal so testicles don't bump!) -->
-      <path d="M -28 16 C -35 42, -26 68, -10 70 C -3 70, 1 62, 3 58 C 5 68, 11 86, 20 84 C 33 80, 35 46, 26 16 Z" fill="url(#mgSacMid)" stroke="#4a281e" stroke-width="1.4" filter="url(#mgEdge)"/>
-      <path d="M -18 46 Q -10 52 -4 48 M 8 56 Q 16 62 24 54" fill="none" stroke="#4a281e" stroke-width="1" opacity="0.4" stroke-linecap="round"/>
-      <path d="M -16 20 L -16 -38 C -16 -52, -10 -66, 0 -70 C 10 -66, 16 -52, 16 -38 L 16 20 C 8 27, -8 27, -16 20 Z" fill="url(#ms6)" stroke="#4c2a20" stroke-width="1.5" filter="url(#mgEdge)"/>
-      <ellipse cx="0" cy="-66" rx="6" ry="5" fill="url(#mgHeadDeep)"/>
-      <!-- Natural adult pubic hair wisps around base & scrotum -->
-      <g stroke="#3a2018" stroke-width="1.15" fill="none" opacity="0.5" stroke-linecap="round">
-        <path d="M -32 8 Q -28 15 -34 21"/><path d="M 32 8 Q 36 15 30 21"/>
-        <path d="M -22 14 Q -18 22 -24 27"/><path d="M 22 14 Q 26 22 20 27"/>
-        <path d="M -10 18 Q -6 25 -12 31"/><path d="M 10 18 Q 14 25 8 31"/>
-        <path d="M -26 38 Q -22 45 -28 50"/><path d="M 26 42 Q 30 49 24 54"/>
+    <g>
+      <rect x="26" y="84" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#mgMask0)">
+        <rect x="26" y="84" width="256" height="184" fill="#d49873"/>
+        <ellipse cx="98.0" cy="184.0" rx="28" ry="50" fill="#eabfa0" opacity="0.34" filter="url(#mgBlur10)"/>
+        <ellipse cx="210.0" cy="184.0" rx="28" ry="50" fill="#eabfa0" opacity="0.34" filter="url(#mgBlur10)"/>
+        
+        <g fill="none" stroke-linecap="round"><path d="M 166.3 116.7 C 164.4 118.5, 168.0 122.5, 165.0 126.2" stroke="#492c23" stroke-width="0.45" opacity="0.32"/>
+        <path d="M 180.6 129.8 C 185.4 132.4, 185.2 137.3, 184.4 139.0" stroke="#2a1813" stroke-width="0.48" opacity="0.56"/>
+        <path d="M 112.5 113.7 C 111.6 117.0, 112.7 122.0, 111.7 123.5" stroke="#2a1813" stroke-width="0.46" opacity="0.54"/>
+        <path d="M 141.4 122.6 C 143.3 126.7, 140.5 128.7, 142.2 131.3" stroke="#1e100d" stroke-width="0.59" opacity="0.45"/>
+        <path d="M 169.1 125.7 C 168.3 128.0, 164.9 130.7, 168.6 132.8" stroke="#1e100d" stroke-width="0.59" opacity="0.56"/>
+        <path d="M 172.3 137.1 C 172.5 139.4, 175.0 142.3, 170.8 143.4" stroke="#1e100d" stroke-width="0.62" opacity="0.49"/>
+        <path d="M 143.5 118.4 C 143.4 120.3, 143.4 125.3, 140.1 127.9" stroke="#2a1813" stroke-width="0.62" opacity="0.46"/>
+        <path d="M 164.6 113.9 C 164.8 118.3, 165.8 120.7, 166.5 122.7" stroke="#3a221b" stroke-width="0.48" opacity="0.38"/>
+        <path d="M 185.0 136.4 C 181.6 138.1, 183.2 142.2, 183.6 143.2" stroke="#1e100d" stroke-width="0.71" opacity="0.36"/>
+        <path d="M 160.1 127.2 C 157.2 129.3, 161.3 131.2, 160.3 133.9" stroke="#1e100d" stroke-width="0.46" opacity="0.40"/>
+        <path d="M 175.6 117.6 C 173.5 119.1, 173.0 121.5, 175.8 122.9" stroke="#1e100d" stroke-width="0.69" opacity="0.44"/>
+        <path d="M 165.4 134.3 C 167.5 137.3, 171.1 138.6, 170.1 141.7" stroke="#3a221b" stroke-width="0.66" opacity="0.41"/>
+        <path d="M 181.3 125.3 C 185.7 127.3, 183.9 131.2, 184.8 131.7" stroke="#2a1813" stroke-width="0.71" opacity="0.45"/>
+        <path d="M 146.2 121.2 C 143.9 125.1, 151.0 127.4, 150.1 128.3" stroke="#1e100d" stroke-width="0.60" opacity="0.27"/>
+        <path d="M 137.7 119.1 C 133.8 122.7, 135.2 123.4, 137.8 125.2" stroke="#492c23" stroke-width="0.59" opacity="0.35"/>
+        <path d="M 139.5 120.9 C 142.6 123.5, 139.7 126.8, 139.8 126.9" stroke="#2a1813" stroke-width="0.44" opacity="0.51"/>
+        <path d="M 156.3 135.5 C 159.0 138.6, 155.6 142.2, 157.0 144.6" stroke="#492c23" stroke-width="0.41" opacity="0.57"/>
+        <path d="M 155.1 136.5 C 155.3 139.6, 157.0 140.0, 158.5 142.4" stroke="#3a221b" stroke-width="0.42" opacity="0.44"/>
+        <path d="M 167.2 129.6 C 164.1 132.4, 170.3 135.2, 168.2 138.6" stroke="#1e100d" stroke-width="0.46" opacity="0.30"/>
+        <path d="M 138.6 113.0 C 139.1 115.7, 135.6 119.1, 136.3 120.8" stroke="#1e100d" stroke-width="0.49" opacity="0.45"/>
+        <path d="M 158.9 115.7 C 161.5 118.2, 162.2 119.7, 161.6 121.7" stroke="#1e100d" stroke-width="0.68" opacity="0.41"/>
+        <path d="M 184.4 131.4 C 183.5 133.4, 180.0 136.9, 180.9 136.9" stroke="#1e100d" stroke-width="0.73" opacity="0.44"/>
+        <path d="M 159.4 116.8 C 154.1 120.8, 158.6 122.5, 154.1 125.8" stroke="#492c23" stroke-width="0.59" opacity="0.30"/>
+        <path d="M 173.9 128.9 C 171.2 130.4, 174.5 134.6, 176.9 136.1" stroke="#492c23" stroke-width="0.52" opacity="0.28"/>
+        <path d="M 131.6 122.1 C 130.7 125.6, 136.9 128.6, 133.6 129.2" stroke="#492c23" stroke-width="0.60" opacity="0.46"/>
+        <path d="M 168.4 128.3 C 169.9 131.3, 163.2 132.0, 166.2 134.1" stroke="#3a221b" stroke-width="0.47" opacity="0.54"/>
+        <path d="M 144.9 118.3 C 144.2 122.3, 144.0 125.8, 145.8 126.7" stroke="#3a221b" stroke-width="0.43" opacity="0.24"/>
+        <path d="M 185.4 124.0 C 185.9 128.3, 190.4 131.0, 186.9 134.2" stroke="#2a1813" stroke-width="0.43" opacity="0.58"/>
+        <path d="M 136.0 123.7 C 139.3 126.7, 138.9 130.6, 141.0 131.8" stroke="#2a1813" stroke-width="0.57" opacity="0.33"/>
+        <path d="M 125.1 127.4 C 121.6 129.5, 121.6 131.4, 121.7 132.3" stroke="#1e100d" stroke-width="0.64" opacity="0.57"/>
+        <path d="M 146.3 138.5 C 145.3 141.8, 146.4 143.1, 150.6 146.2" stroke="#2a1813" stroke-width="0.62" opacity="0.45"/>
+        <path d="M 163.0 119.5 C 159.4 122.4, 159.9 127.0, 157.4 128.1" stroke="#492c23" stroke-width="0.41" opacity="0.45"/>
+        <path d="M 184.7 129.0 C 185.7 129.8, 183.4 131.7, 182.7 134.6" stroke="#3a221b" stroke-width="0.65" opacity="0.50"/>
+        <path d="M 155.5 123.7 C 154.1 124.3, 158.5 128.1, 154.8 128.9" stroke="#1e100d" stroke-width="0.43" opacity="0.26"/>
+        <path d="M 143.2 117.0 C 144.7 120.5, 139.7 123.5, 141.0 127.1" stroke="#1e100d" stroke-width="0.58" opacity="0.58"/>
+        <path d="M 147.4 123.6 C 150.0 125.0, 152.4 126.6, 151.2 129.3" stroke="#3a221b" stroke-width="0.62" opacity="0.47"/>
+        <path d="M 152.0 119.2 C 155.6 123.4, 149.0 125.2, 151.8 128.8" stroke="#492c23" stroke-width="0.47" opacity="0.45"/>
+        <path d="M 148.2 132.9 C 147.8 135.6, 146.4 138.8, 145.6 139.0" stroke="#1e100d" stroke-width="0.52" opacity="0.48"/>
+        <path d="M 130.8 125.6 C 131.9 126.9, 127.1 130.8, 130.3 132.2" stroke="#3a221b" stroke-width="0.49" opacity="0.35"/>
+        <path d="M 149.3 130.8 C 147.7 132.5, 149.1 136.2, 147.7 136.9" stroke="#1e100d" stroke-width="0.57" opacity="0.37"/></g>
+        <!-- Scrotum resting softly behind base -->
+        <path d="M 129.0 168.0 C 123.0 190.0, 129.0 214.0, 143.0 218.0 C 151.0 220.0, 156.0 212.0, 159.0 208.0 C 163.0 214.0, 175.0 214.0, 181.0 200.0 C 186.0 186.0, 182.0 170.0, 176.0 166.0 Z" fill="#8a4e39" filter="url(#mgBlur2)"/>
+        <!-- Shaft hanging downward -->
+        <path d="M 140.0 144.0 C 139.0 174.0, 140.0 200.0, 141.0 210.0 C 148.0 214.0, 160.0 214.0, 167.0 210.0 C 168.0 200.0, 169.0 174.0, 168.0 144.0 Z" fill="url(#mgShaft0)" filter="url(#mgBlur1)"/>
+        <!-- Soft tapered foreskin hood at lower tip -->
+        <path d="M 140.0 208.0 C 141.0 224.0, 146.0 234.0, 154.0 234.0 C 162.0 234.0, 167.0 224.0, 168.0 208.0 Z" fill="#b67554" filter="url(#mgBlur1)"/>
+        <ellipse cx="154.0" cy="231.0" rx="4.6" ry="3.2" fill="#70363e" opacity="0.72" filter="url(#mgBlur1)"/>
+              <ellipse cx="154.0" cy="143.0" rx="18" ry="8" fill="#d49873" opacity="0.88" filter="url(#mgBlur4)"/>
       </g>
+      
+      <text x="154.0" y="280" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Uncircumcised</text>
+      <text x="154.0" y="299" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Soft foreskin covers the head at rest</text>
+      <text x="154.0" y="315" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">&amp; slides back smoothly when aroused</text>
     </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Hair &amp; uneven testicles</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">One testicle hangs lower on purpose so</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">they don’t bump; hair &amp; folds are real!</text>
-  </g>
+    <g>
+      <rect x="302" y="84" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#mgMask1)">
+        <rect x="302" y="84" width="256" height="184" fill="#c98a65"/>
+        <ellipse cx="374.0" cy="184.0" rx="28" ry="50" fill="#e2b291" opacity="0.34" filter="url(#mgBlur10)"/>
+        <ellipse cx="486.0" cy="184.0" rx="28" ry="50" fill="#e2b291" opacity="0.34" filter="url(#mgBlur10)"/>
+        
+        <g fill="none" stroke-linecap="round"><path d="M 423.0 131.6 C 422.5 134.0, 417.0 138.4, 419.4 139.6" stroke="#2a1813" stroke-width="0.56" opacity="0.44"/>
+        <path d="M 446.9 114.6 C 448.4 116.2, 447.1 119.4, 445.2 122.5" stroke="#492c23" stroke-width="0.71" opacity="0.40"/>
+        <path d="M 449.0 129.3 C 448.4 132.2, 451.6 136.6, 453.1 138.2" stroke="#492c23" stroke-width="0.41" opacity="0.51"/>
+        <path d="M 407.1 131.3 C 410.0 131.6, 407.8 134.7, 406.6 136.3" stroke="#3a221b" stroke-width="0.48" opacity="0.39"/>
+        <path d="M 439.0 120.4 C 437.7 120.9, 437.1 123.8, 441.8 125.1" stroke="#3a221b" stroke-width="0.57" opacity="0.38"/>
+        <path d="M 452.0 117.7 C 452.5 121.5, 453.9 124.3, 456.0 125.8" stroke="#2a1813" stroke-width="0.66" opacity="0.30"/>
+        <path d="M 461.9 120.1 C 460.0 123.6, 467.0 125.5, 464.0 127.4" stroke="#3a221b" stroke-width="0.62" opacity="0.25"/>
+        <path d="M 458.9 116.1 C 463.5 120.6, 462.8 123.8, 462.6 125.2" stroke="#1e100d" stroke-width="0.58" opacity="0.50"/>
+        <path d="M 423.9 116.6 C 420.5 119.2, 420.3 122.6, 423.2 122.9" stroke="#2a1813" stroke-width="0.66" opacity="0.25"/>
+        <path d="M 422.0 131.8 C 421.2 134.0, 425.8 137.0, 424.2 140.7" stroke="#2a1813" stroke-width="0.41" opacity="0.31"/>
+        <path d="M 432.6 139.8 C 434.5 141.9, 428.1 147.2, 428.2 148.5" stroke="#2a1813" stroke-width="0.71" opacity="0.45"/>
+        <path d="M 443.4 120.4 C 442.4 123.2, 442.9 125.2, 442.4 126.1" stroke="#2a1813" stroke-width="0.55" opacity="0.56"/>
+        <path d="M 443.3 138.3 C 440.4 141.9, 440.4 144.2, 440.7 147.6" stroke="#492c23" stroke-width="0.62" opacity="0.30"/>
+        <path d="M 405.1 135.6 C 403.3 137.4, 405.6 140.6, 408.1 143.5" stroke="#2a1813" stroke-width="0.60" opacity="0.57"/>
+        <path d="M 451.5 127.5 C 451.9 129.8, 453.4 133.3, 455.5 135.1" stroke="#3a221b" stroke-width="0.68" opacity="0.32"/>
+        <path d="M 419.9 115.9 C 415.5 118.5, 421.7 121.4, 417.3 123.0" stroke="#2a1813" stroke-width="0.68" opacity="0.56"/>
+        <path d="M 424.0 128.8 C 423.9 132.1, 427.0 136.3, 425.3 138.4" stroke="#492c23" stroke-width="0.49" opacity="0.50"/>
+        <path d="M 442.0 114.4 C 444.8 117.3, 447.0 120.0, 445.4 121.7" stroke="#492c23" stroke-width="0.43" opacity="0.39"/>
+        <path d="M 444.0 116.4 C 444.6 121.0, 442.3 125.5, 446.1 126.7" stroke="#3a221b" stroke-width="0.63" opacity="0.37"/>
+        <path d="M 401.3 119.8 C 397.5 120.4, 397.3 122.7, 400.5 125.2" stroke="#3a221b" stroke-width="0.62" opacity="0.44"/>
+        <path d="M 428.9 134.4 C 426.5 137.3, 430.2 138.2, 426.0 140.2" stroke="#1e100d" stroke-width="0.46" opacity="0.42"/>
+        <path d="M 402.0 123.8 C 404.1 127.8, 401.0 130.0, 397.3 132.1" stroke="#1e100d" stroke-width="0.66" opacity="0.25"/>
+        <path d="M 418.4 125.4 C 415.3 129.4, 419.8 132.2, 420.3 132.8" stroke="#492c23" stroke-width="0.58" opacity="0.42"/>
+        <path d="M 437.2 131.1 C 431.6 135.2, 433.2 136.4, 431.7 140.0" stroke="#492c23" stroke-width="0.58" opacity="0.34"/>
+        <path d="M 426.7 124.7 C 425.0 127.4, 423.6 130.7, 421.3 133.0" stroke="#1e100d" stroke-width="0.66" opacity="0.41"/>
+        <path d="M 415.1 138.2 C 411.9 142.1, 414.8 144.5, 412.7 145.4" stroke="#2a1813" stroke-width="0.45" opacity="0.33"/>
+        <path d="M 463.2 121.6 C 460.7 126.0, 464.6 127.1, 464.7 130.3" stroke="#1e100d" stroke-width="0.74" opacity="0.43"/>
+        <path d="M 424.8 126.9 C 424.9 129.7, 424.7 131.0, 428.6 132.9" stroke="#2a1813" stroke-width="0.65" opacity="0.26"/>
+        <path d="M 434.3 139.9 C 433.4 140.3, 435.9 143.9, 432.8 144.7" stroke="#3a221b" stroke-width="0.42" opacity="0.43"/>
+        <path d="M 422.5 113.5 C 423.8 114.7, 424.1 117.1, 425.6 118.5" stroke="#1e100d" stroke-width="0.44" opacity="0.24"/>
+        <path d="M 404.7 135.1 C 406.1 137.8, 407.7 141.6, 403.4 143.6" stroke="#492c23" stroke-width="0.61" opacity="0.31"/>
+        <path d="M 418.7 125.6 C 420.0 127.5, 421.0 130.4, 417.4 131.2" stroke="#2a1813" stroke-width="0.52" opacity="0.42"/>
+        <path d="M 450.7 122.9 C 450.5 124.7, 450.2 127.1, 452.7 129.5" stroke="#1e100d" stroke-width="0.41" opacity="0.54"/>
+        <path d="M 428.5 112.0 C 428.8 116.4, 429.3 119.5, 425.2 121.8" stroke="#492c23" stroke-width="0.49" opacity="0.43"/>
+        <path d="M 415.5 115.3 C 413.5 118.1, 417.8 121.4, 418.0 122.1" stroke="#1e100d" stroke-width="0.53" opacity="0.25"/>
+        <path d="M 431.6 116.6 C 429.1 117.7, 429.2 119.7, 432.6 121.5" stroke="#492c23" stroke-width="0.48" opacity="0.38"/>
+        <path d="M 433.1 131.6 C 430.0 134.3, 433.8 135.2, 434.6 137.5" stroke="#2a1813" stroke-width="0.51" opacity="0.33"/>
+        <path d="M 411.6 126.8 C 409.1 131.6, 409.8 135.1, 411.1 137.1" stroke="#2a1813" stroke-width="0.50" opacity="0.39"/></g>
+        <path d="M 405.0 168.0 C 399.0 190.0, 405.0 214.0, 419.0 218.0 C 427.0 220.0, 432.0 212.0, 435.0 208.0 C 439.0 214.0, 451.0 214.0, 457.0 200.0 C 462.0 186.0, 458.0 170.0, 452.0 166.0 Z" fill="#814734" filter="url(#mgBlur2)"/>
+        <path d="M 417.0 144.0 C 416.0 174.0, 417.0 196.0, 418.0 206.0 C 425.0 210.0, 435.0 210.0, 442.0 206.0 C 443.0 196.0, 444.0 174.0, 443.0 144.0 Z" fill="url(#mgShaft1)" filter="url(#mgBlur1)"/>
+        <path d="M 415.0 205.0 Q 430.0 198.0 445.0 205.0" fill="none" stroke="#471a20" stroke-width="3.2" opacity="0.38" filter="url(#mgBlur2)"/>
+        <path d="M 415.0 206.0 C 414.0 222.0, 420.0 234.0, 430.0 234.0 C 440.0 234.0, 446.0 222.0, 445.0 206.0 Z" fill="#9e555d" filter="url(#mgBlur1)"/>
+        <ellipse cx="426.5" cy="222.0" rx="4.2" ry="7.2" fill="#ebb8bc" opacity="0.38" filter="url(#mgBlur2)"/>
+              <ellipse cx="430.0" cy="143.0" rx="18" ry="8" fill="#c98a65" opacity="0.88" filter="url(#mgBlur4)"/>
+      </g>
+      
+      <text x="430.0" y="280" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Circumcised</text>
+      <text x="430.0" y="299" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Rounded head stays visible at all times—</text>
+      <text x="430.0" y="315" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">common for cultural or medical reasons</text>
+    </g>
+    <g>
+      <rect x="578" y="84" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#mgMask2)">
+        <rect x="578" y="84" width="256" height="184" fill="#be7f5b"/>
+        <ellipse cx="650.0" cy="184.0" rx="28" ry="50" fill="#daa685" opacity="0.34" filter="url(#mgBlur10)"/>
+        <ellipse cx="762.0" cy="184.0" rx="28" ry="50" fill="#daa685" opacity="0.34" filter="url(#mgBlur10)"/>
+        
+        <g fill="none" stroke-linecap="round"><path d="M 716.1 121.3 C 719.7 124.8, 715.3 128.8, 715.9 130.0" stroke="#1e100d" stroke-width="0.65" opacity="0.38"/>
+        <path d="M 685.5 130.5 C 687.0 132.7, 683.0 137.5, 681.6 139.1" stroke="#3a221b" stroke-width="0.43" opacity="0.56"/>
+        <path d="M 720.6 124.7 C 716.5 126.3, 721.4 129.2, 718.6 129.4" stroke="#3a221b" stroke-width="0.69" opacity="0.49"/>
+        <path d="M 743.5 120.2 C 744.9 120.9, 736.8 124.1, 739.5 126.3" stroke="#1e100d" stroke-width="0.51" opacity="0.52"/>
+        <path d="M 702.6 117.0 C 701.5 120.3, 705.5 120.2, 704.7 122.4" stroke="#2a1813" stroke-width="0.55" opacity="0.25"/>
+        <path d="M 712.2 134.0 C 712.5 135.7, 707.7 139.0, 710.0 139.0" stroke="#3a221b" stroke-width="0.59" opacity="0.49"/>
+        <path d="M 744.1 120.7 C 744.8 122.1, 743.7 123.8, 741.4 126.4" stroke="#492c23" stroke-width="0.47" opacity="0.45"/>
+        <path d="M 698.3 114.3 C 697.3 118.2, 696.2 121.1, 696.3 121.6" stroke="#492c23" stroke-width="0.53" opacity="0.35"/>
+        <path d="M 718.4 122.5 C 714.4 125.4, 720.4 129.5, 718.0 129.9" stroke="#492c23" stroke-width="0.65" opacity="0.49"/>
+        <path d="M 742.4 124.4 C 744.4 128.0, 737.5 130.7, 738.6 132.7" stroke="#3a221b" stroke-width="0.54" opacity="0.56"/>
+        <path d="M 662.5 114.0 C 660.8 116.1, 662.4 116.7, 665.7 119.5" stroke="#1e100d" stroke-width="0.57" opacity="0.46"/>
+        <path d="M 742.5 116.9 C 740.7 120.0, 743.2 121.5, 740.0 123.4" stroke="#1e100d" stroke-width="0.67" opacity="0.28"/>
+        <path d="M 681.7 139.9 C 681.2 142.3, 681.6 143.7, 681.6 145.3" stroke="#3a221b" stroke-width="0.69" opacity="0.47"/>
+        <path d="M 687.8 134.4 C 691.8 137.8, 692.3 141.0, 690.5 142.9" stroke="#1e100d" stroke-width="0.73" opacity="0.36"/>
+        <path d="M 702.5 124.2 C 704.2 128.2, 705.4 129.9, 701.0 133.2" stroke="#3a221b" stroke-width="0.50" opacity="0.27"/>
+        <path d="M 702.8 135.8 C 703.3 139.1, 700.7 141.5, 703.6 141.8" stroke="#492c23" stroke-width="0.54" opacity="0.53"/>
+        <path d="M 694.8 138.1 C 697.2 138.9, 695.3 141.5, 693.7 143.8" stroke="#2a1813" stroke-width="0.74" opacity="0.49"/>
+        <path d="M 688.5 130.5 C 690.2 133.6, 684.0 138.1, 687.7 140.2" stroke="#3a221b" stroke-width="0.68" opacity="0.33"/>
+        <path d="M 686.3 133.5 C 687.4 134.7, 682.2 136.3, 685.4 138.8" stroke="#1e100d" stroke-width="0.50" opacity="0.49"/>
+        <path d="M 679.6 139.7 C 677.2 142.8, 677.3 148.1, 675.7 148.9" stroke="#2a1813" stroke-width="0.46" opacity="0.35"/>
+        <path d="M 683.1 116.1 C 684.2 117.5, 680.1 121.4, 682.2 124.0" stroke="#492c23" stroke-width="0.57" opacity="0.35"/>
+        <path d="M 704.8 137.5 C 703.5 139.4, 707.3 144.9, 708.0 145.5" stroke="#3a221b" stroke-width="0.51" opacity="0.31"/>
+        <path d="M 702.8 121.5 C 704.2 122.8, 701.3 126.7, 698.8 127.4" stroke="#1e100d" stroke-width="0.58" opacity="0.57"/>
+        <path d="M 710.4 139.3 C 711.0 142.3, 712.8 144.7, 710.7 145.7" stroke="#3a221b" stroke-width="0.48" opacity="0.55"/>
+        <path d="M 723.7 132.9 C 726.2 135.3, 726.2 138.1, 725.1 138.1" stroke="#3a221b" stroke-width="0.73" opacity="0.53"/>
+        <path d="M 724.4 121.6 C 725.2 122.0, 721.1 126.7, 723.5 126.8" stroke="#492c23" stroke-width="0.67" opacity="0.49"/>
+        <path d="M 683.2 118.8 C 688.4 122.8, 688.2 123.9, 687.6 126.9" stroke="#3a221b" stroke-width="0.54" opacity="0.32"/>
+        <path d="M 716.1 132.6 C 712.8 134.1, 711.8 136.9, 711.7 139.3" stroke="#3a221b" stroke-width="0.46" opacity="0.30"/>
+        <path d="M 694.0 123.2 C 698.1 127.7, 692.4 129.6, 694.9 131.7" stroke="#1e100d" stroke-width="0.60" opacity="0.43"/>
+        <path d="M 716.8 122.4 C 717.4 123.6, 720.4 126.8, 720.1 127.6" stroke="#2a1813" stroke-width="0.57" opacity="0.53"/>
+        <path d="M 707.0 115.8 C 703.7 117.0, 701.7 120.4, 704.5 121.7" stroke="#1e100d" stroke-width="0.42" opacity="0.45"/>
+        <path d="M 693.4 137.0 C 694.2 139.4, 693.0 141.0, 695.1 142.0" stroke="#3a221b" stroke-width="0.60" opacity="0.42"/>
+        <path d="M 714.9 121.1 C 716.8 123.8, 717.2 127.8, 715.7 130.3" stroke="#492c23" stroke-width="0.40" opacity="0.34"/>
+        <path d="M 688.6 117.1 C 684.6 120.6, 686.6 122.4, 687.8 123.4" stroke="#3a221b" stroke-width="0.68" opacity="0.47"/>
+        <path d="M 707.1 135.3 C 704.6 138.4, 703.1 140.2, 703.4 143.4" stroke="#1e100d" stroke-width="0.47" opacity="0.36"/>
+        <path d="M 713.2 138.9 C 713.2 143.3, 715.8 146.7, 712.5 148.3" stroke="#2a1813" stroke-width="0.44" opacity="0.48"/>
+        <path d="M 713.8 120.5 C 714.1 123.1, 711.5 128.9, 713.0 130.6" stroke="#2a1813" stroke-width="0.45" opacity="0.39"/>
+        <path d="M 708.0 118.5 C 711.2 121.2, 710.6 124.2, 706.4 128.0" stroke="#3a221b" stroke-width="0.41" opacity="0.44"/></g>
+        <path d="M 682.0 168.0 C 677.0 190.0, 684.0 212.0, 698.0 216.0 C 714.0 216.0, 730.0 206.0, 732.0 188.0 C 734.0 176.0, 728.0 168.0, 722.0 166.0 Z" fill="#773f2d" filter="url(#mgBlur2)"/>
+        <!-- Gentle natural leftward curve hanging down from pubic base -->
+        <path d="M 694.0 144.0 C 692.0 168.0, 686.0 190.0, 680.0 208.0 L 705.0 214.0 C 711.0 192.0, 718.0 168.0, 719.0 144.0 Z" fill="url(#mgShaft2)" filter="url(#mgBlur1)"/>
+        <path d="M 679.0 207.0 C 676.0 222.0, 682.0 233.0, 691.0 235.0 C 700.0 236.0, 708.0 226.0, 706.0 213.0 Z" fill="#944d55" filter="url(#mgBlur1)"/>
+        <ellipse cx="689.0" cy="222.0" rx="4" ry="6.2" fill="#ebb8bc" opacity="0.34" filter="url(#mgBlur2)"/>
+              <ellipse cx="706.0" cy="143.0" rx="18" ry="8" fill="#be7f5b" opacity="0.88" filter="url(#mgBlur4)"/>
+      </g>
+      
+      <text x="706.0" y="280" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Gentle natural curve</text>
+      <text x="706.0" y="299" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Curving slightly up, left, or right is</text>
+      <text x="706.0" y="315" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">super common (&amp; often feels great!)</text>
+    </g>
+    <g>
+      <rect x="26" y="354" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#mgMask3)">
+        <rect x="26" y="354" width="256" height="184" fill="#ddb08d"/>
+        <ellipse cx="98.0" cy="454.0" rx="28" ry="50" fill="#f0cca9" opacity="0.34" filter="url(#mgBlur10)"/>
+        <ellipse cx="210.0" cy="454.0" rx="28" ry="50" fill="#f0cca9" opacity="0.34" filter="url(#mgBlur10)"/>
+        
+        <g fill="none" stroke-linecap="round"><path d="M 145.8 390.6 C 147.9 394.3, 147.6 397.1, 148.3 398.6" stroke="#2a1813" stroke-width="0.54" opacity="0.24"/>
+        <path d="M 146.9 405.0 C 143.2 408.8, 145.5 413.0, 145.7 414.2" stroke="#492c23" stroke-width="0.54" opacity="0.56"/>
+        <path d="M 162.1 390.0 C 157.3 393.9, 163.9 397.1, 159.5 397.7" stroke="#3a221b" stroke-width="0.70" opacity="0.35"/>
+        <path d="M 152.8 403.2 C 149.9 406.0, 155.5 409.7, 151.5 412.9" stroke="#3a221b" stroke-width="0.61" opacity="0.24"/>
+        <path d="M 183.1 384.8 C 182.9 388.2, 181.9 392.8, 181.6 395.1" stroke="#492c23" stroke-width="0.73" opacity="0.34"/>
+        <path d="M 178.1 394.4 C 179.5 397.8, 182.7 400.0, 182.1 401.6" stroke="#1e100d" stroke-width="0.58" opacity="0.39"/>
+        <path d="M 142.0 390.9 C 143.6 391.5, 146.0 395.4, 143.2 396.1" stroke="#2a1813" stroke-width="0.50" opacity="0.44"/>
+        <path d="M 168.6 393.0 C 169.1 395.2, 164.5 398.6, 165.9 399.8" stroke="#1e100d" stroke-width="0.48" opacity="0.25"/>
+        <path d="M 136.3 391.3 C 137.6 394.3, 138.3 395.4, 135.1 397.0" stroke="#1e100d" stroke-width="0.53" opacity="0.29"/>
+        <path d="M 138.6 390.3 C 134.6 391.9, 139.0 394.0, 135.6 394.8" stroke="#1e100d" stroke-width="0.46" opacity="0.27"/>
+        <path d="M 173.3 405.9 C 176.6 407.8, 175.7 410.0, 175.4 410.9" stroke="#1e100d" stroke-width="0.64" opacity="0.40"/>
+        <path d="M 154.3 388.7 C 153.4 393.3, 158.2 395.0, 158.0 398.3" stroke="#1e100d" stroke-width="0.41" opacity="0.45"/>
+        <path d="M 164.5 386.6 C 162.5 388.3, 163.4 388.6, 162.1 391.1" stroke="#492c23" stroke-width="0.61" opacity="0.48"/>
+        <path d="M 173.5 403.4 C 175.0 405.4, 175.4 408.1, 172.5 409.9" stroke="#1e100d" stroke-width="0.66" opacity="0.32"/>
+        <path d="M 125.5 401.4 C 126.9 404.6, 118.1 408.9, 120.1 410.3" stroke="#1e100d" stroke-width="0.54" opacity="0.49"/>
+        <path d="M 165.5 386.1 C 169.2 388.0, 170.2 388.8, 169.3 391.5" stroke="#492c23" stroke-width="0.73" opacity="0.32"/>
+        <path d="M 135.6 408.5 C 132.7 411.0, 137.6 414.3, 137.7 416.9" stroke="#1e100d" stroke-width="0.60" opacity="0.51"/>
+        <path d="M 165.0 406.9 C 167.3 410.2, 163.9 411.5, 161.1 413.9" stroke="#1e100d" stroke-width="0.66" opacity="0.48"/>
+        <path d="M 163.4 387.4 C 167.2 389.5, 167.4 393.3, 168.1 394.4" stroke="#2a1813" stroke-width="0.69" opacity="0.44"/>
+        <path d="M 172.0 390.3 C 172.6 391.7, 174.4 395.3, 174.5 397.6" stroke="#2a1813" stroke-width="0.70" opacity="0.26"/>
+        <path d="M 123.1 389.0 C 120.9 392.8, 122.6 395.2, 123.9 399.0" stroke="#2a1813" stroke-width="0.49" opacity="0.25"/>
+        <path d="M 139.2 405.1 C 135.7 405.6, 133.5 410.5, 135.7 410.6" stroke="#3a221b" stroke-width="0.63" opacity="0.44"/>
+        <path d="M 170.9 385.5 C 175.3 386.4, 174.7 390.2, 173.1 391.8" stroke="#1e100d" stroke-width="0.54" opacity="0.31"/>
+        <path d="M 163.9 403.0 C 164.4 405.8, 157.3 406.9, 159.9 410.1" stroke="#1e100d" stroke-width="0.47" opacity="0.45"/>
+        <path d="M 125.2 393.5 C 122.2 394.9, 127.5 398.1, 124.5 399.2" stroke="#1e100d" stroke-width="0.43" opacity="0.38"/>
+        <path d="M 119.7 389.0 C 121.1 392.1, 119.0 393.0, 121.0 395.6" stroke="#1e100d" stroke-width="0.67" opacity="0.27"/>
+        <path d="M 136.0 390.2 C 133.4 392.0, 139.0 393.0, 135.7 395.5" stroke="#3a221b" stroke-width="0.71" opacity="0.36"/>
+        <path d="M 129.0 396.8 C 130.4 399.0, 127.2 403.2, 129.4 406.2" stroke="#3a221b" stroke-width="0.64" opacity="0.29"/>
+        <path d="M 156.1 397.1 C 160.2 400.9, 161.9 401.6, 160.9 404.2" stroke="#492c23" stroke-width="0.48" opacity="0.26"/>
+        <path d="M 153.0 395.8 C 156.8 397.5, 152.8 400.4, 153.5 402.6" stroke="#3a221b" stroke-width="0.59" opacity="0.50"/>
+        <path d="M 152.5 393.7 C 153.2 397.6, 151.0 399.9, 154.8 401.8" stroke="#3a221b" stroke-width="0.41" opacity="0.29"/>
+        <path d="M 117.4 383.3 C 117.8 386.5, 117.0 388.6, 117.8 389.3" stroke="#2a1813" stroke-width="0.50" opacity="0.46"/>
+        <path d="M 155.7 403.1 C 153.2 405.7, 152.5 409.6, 155.1 410.5" stroke="#1e100d" stroke-width="0.43" opacity="0.29"/>
+        <path d="M 155.7 386.8 C 154.9 389.2, 159.8 394.9, 157.7 395.9" stroke="#1e100d" stroke-width="0.53" opacity="0.47"/>
+        <path d="M 155.5 400.7 C 153.7 403.1, 158.7 408.1, 157.1 410.8" stroke="#2a1813" stroke-width="0.65" opacity="0.47"/>
+        <path d="M 182.4 406.2 C 185.5 410.2, 181.8 413.4, 181.6 415.5" stroke="#1e100d" stroke-width="0.69" opacity="0.25"/>
+        <path d="M 149.9 402.1 C 152.0 403.1, 152.5 406.5, 148.8 408.9" stroke="#2a1813" stroke-width="0.67" opacity="0.53"/>
+        <path d="M 165.8 382.3 C 167.3 382.8, 163.0 384.9, 165.9 387.6" stroke="#1e100d" stroke-width="0.49" opacity="0.45"/></g>
+        <!-- Richer melanin scrotum & shaft contrasting softly with lighter wheatish thighs -->
+        <path d="M 129.0 438.0 C 123.0 460.0, 130.0 484.0, 144.0 488.0 C 160.0 490.0, 178.0 480.0, 181.0 462.0 C 184.0 450.0, 178.0 440.0, 172.0 436.0 Z" fill="#54281d" filter="url(#mgBlur2)"/>
+        <path d="M 140.0 414.0 C 139.0 444.0, 140.0 466.0, 141.0 477.0 C 148.0 482.0, 160.0 482.0, 167.0 477.0 C 168.0 466.0, 169.0 444.0, 168.0 414.0 Z" fill="url(#mgShaft3)" filter="url(#mgBlur1)"/>
+        <path d="M 140.0 476.0 C 140.0 492.0, 146.0 504.0, 154.0 504.0 C 162.0 504.0, 168.0 492.0, 168.0 476.0 Z" fill="#68333a" filter="url(#mgBlur1)"/>
+        <ellipse cx="150.5" cy="492.0" rx="4" ry="6.2" fill="#c98e92" opacity="0.34" filter="url(#mgBlur2)"/>
+              <ellipse cx="154.0" cy="413.0" rx="18" ry="8" fill="#c28e6d" opacity="0.88" filter="url(#mgBlur4)"/>
+      </g>
+      
+      <text x="154.0" y="550" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Two-toned &amp; darker skin</text>
+      <text x="154.0" y="569" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Just like women, brown men naturally</text>
+      <text x="154.0" y="585" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">have deeper pigment down there too</text>
+    </g>
+    <g>
+      <rect x="302" y="354" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#mgMask4)">
+        <rect x="302" y="354" width="256" height="184" fill="#cc8e69"/>
+        <ellipse cx="374.0" cy="454.0" rx="28" ry="50" fill="#e5b695" opacity="0.34" filter="url(#mgBlur10)"/>
+        <ellipse cx="486.0" cy="454.0" rx="28" ry="50" fill="#e5b695" opacity="0.34" filter="url(#mgBlur10)"/>
+        
+        <!-- Left: Resting (compact, hanging naturally down from pubic base + scrotum) -->
+        <g fill="none" stroke-linecap="round"><path d="M 401.4 396.1 C 399.2 398.7, 405.3 403.8, 405.7 404.9" stroke="#3a221b" stroke-width="0.62" opacity="0.47"/>
+        <path d="M 385.9 396.5 C 384.7 398.9, 388.0 404.5, 385.2 405.5" stroke="#2a1813" stroke-width="0.45" opacity="0.50"/>
+        <path d="M 400.4 402.1 C 402.8 404.8, 403.9 405.9, 400.6 408.1" stroke="#2a1813" stroke-width="0.60" opacity="0.49"/>
+        <path d="M 386.5 403.5 C 389.5 406.6, 386.7 410.1, 385.3 413.1" stroke="#2a1813" stroke-width="0.49" opacity="0.57"/>
+        <path d="M 390.6 404.3 C 388.1 406.2, 387.9 407.7, 388.0 410.5" stroke="#2a1813" stroke-width="0.58" opacity="0.54"/>
+        <path d="M 395.9 403.5 C 396.4 406.0, 390.8 407.6, 393.6 408.9" stroke="#1e100d" stroke-width="0.60" opacity="0.44"/>
+        <path d="M 385.3 406.0 C 383.5 407.2, 384.9 410.4, 384.0 412.2" stroke="#3a221b" stroke-width="0.69" opacity="0.47"/>
+        <path d="M 402.1 396.7 C 403.7 398.4, 399.5 403.3, 401.6 404.5" stroke="#1e100d" stroke-width="0.44" opacity="0.31"/>
+        <path d="M 393.8 394.8 C 391.0 396.7, 394.1 400.6, 396.1 403.2" stroke="#1e100d" stroke-width="0.55" opacity="0.54"/>
+        <path d="M 389.6 390.5 C 390.1 392.4, 388.7 394.4, 391.0 396.8" stroke="#3a221b" stroke-width="0.57" opacity="0.56"/>
+        <path d="M 378.1 405.6 C 377.4 409.7, 378.7 410.8, 377.8 413.6" stroke="#492c23" stroke-width="0.53" opacity="0.44"/>
+        <path d="M 392.0 405.1 C 389.5 408.4, 397.8 410.7, 395.6 411.9" stroke="#1e100d" stroke-width="0.54" opacity="0.34"/>
+        <path d="M 393.1 394.0 C 388.3 396.0, 389.0 397.2, 390.6 399.1" stroke="#2a1813" stroke-width="0.57" opacity="0.32"/>
+        <path d="M 401.0 390.4 C 401.6 391.6, 399.4 395.7, 404.2 396.3" stroke="#492c23" stroke-width="0.58" opacity="0.56"/>
+        <path d="M 395.8 390.2 C 392.5 392.2, 398.6 394.1, 396.4 396.9" stroke="#2a1813" stroke-width="0.44" opacity="0.38"/>
+        <path d="M 405.4 390.4 C 405.0 391.5, 403.9 396.0, 408.6 396.2" stroke="#1e100d" stroke-width="0.45" opacity="0.39"/>
+        <path d="M 381.5 396.6 C 384.0 399.8, 377.0 403.1, 379.1 405.2" stroke="#3a221b" stroke-width="0.73" opacity="0.41"/>
+        <path d="M 388.5 399.6 C 386.7 402.8, 383.1 404.5, 384.9 406.8" stroke="#1e100d" stroke-width="0.48" opacity="0.46"/>
+        <path d="M 393.6 402.5 C 395.3 404.2, 391.5 408.2, 393.4 408.6" stroke="#492c23" stroke-width="0.49" opacity="0.56"/>
+        <path d="M 388.5 401.1 C 391.7 401.8, 391.6 405.4, 388.3 406.2" stroke="#3a221b" stroke-width="0.49" opacity="0.57"/>
+        <path d="M 400.1 404.6 C 402.4 406.6, 402.8 411.1, 399.0 414.0" stroke="#492c23" stroke-width="0.67" opacity="0.47"/>
+        <path d="M 391.1 404.3 C 390.0 407.1, 392.9 409.6, 394.1 412.1" stroke="#1e100d" stroke-width="0.73" opacity="0.48"/></g>
+        <ellipse cx="392.0" cy="444.0" rx="17" ry="18" fill="#824835" opacity="0.88" filter="url(#mgBlur2)"/>
+        <path d="M 383.0 412.0 C 382.0 430.0, 383.0 444.0, 392.0 452.0 C 401.0 444.0, 402.0 430.0, 401.0 412.0 Z" fill="url(#mgShaft4)" filter="url(#mgBlur1)"/>
+        <!-- Subtle divider arrow -->
+        <path d="M 419.0 434.0 L 439.0 434.0" stroke="#5c4e68" stroke-width="1.3" stroke-dasharray="2.5 2"/>
+        <!-- Right: Aroused (fuller & longer from pubic base + scrotum) -->
+        <g fill="none" stroke-linecap="round"><path d="M 449.1 393.4 C 452.0 396.7, 449.7 398.0, 451.2 400.8" stroke="#492c23" stroke-width="0.55" opacity="0.44"/>
+        <path d="M 481.2 394.0 C 480.0 397.0, 479.1 401.0, 482.2 402.3" stroke="#2a1813" stroke-width="0.45" opacity="0.43"/>
+        <path d="M 468.6 390.6 C 470.8 392.5, 464.7 396.7, 464.8 398.0" stroke="#3a221b" stroke-width="0.53" opacity="0.37"/>
+        <path d="M 474.1 399.6 C 472.0 399.9, 478.7 403.8, 475.7 404.7" stroke="#2a1813" stroke-width="0.68" opacity="0.44"/>
+        <path d="M 474.2 400.2 C 475.8 402.7, 481.0 407.3, 478.7 407.7" stroke="#3a221b" stroke-width="0.56" opacity="0.48"/>
+        <path d="M 475.7 390.7 C 479.4 393.0, 473.8 398.8, 477.4 400.1" stroke="#492c23" stroke-width="0.65" opacity="0.54"/>
+        <path d="M 457.3 396.3 C 458.5 398.9, 455.7 403.1, 456.7 406.5" stroke="#1e100d" stroke-width="0.73" opacity="0.54"/>
+        <path d="M 476.2 391.4 C 475.5 393.7, 475.4 397.5, 475.2 397.9" stroke="#3a221b" stroke-width="0.50" opacity="0.47"/>
+        <path d="M 465.0 405.1 C 463.6 407.3, 464.2 412.3, 468.3 414.3" stroke="#492c23" stroke-width="0.57" opacity="0.51"/>
+        <path d="M 488.8 391.6 C 486.5 393.6, 486.0 394.4, 490.1 397.3" stroke="#3a221b" stroke-width="0.45" opacity="0.42"/>
+        <path d="M 475.9 397.7 C 479.3 400.6, 476.7 404.2, 479.9 405.8" stroke="#492c23" stroke-width="0.73" opacity="0.29"/>
+        <path d="M 468.9 396.4 C 471.2 398.8, 467.7 401.0, 470.2 404.3" stroke="#2a1813" stroke-width="0.43" opacity="0.39"/>
+        <path d="M 472.0 390.6 C 470.8 392.1, 477.9 393.7, 475.0 395.7" stroke="#492c23" stroke-width="0.49" opacity="0.52"/>
+        <path d="M 458.6 391.5 C 458.9 393.5, 458.6 394.5, 457.5 397.3" stroke="#1e100d" stroke-width="0.42" opacity="0.29"/>
+        <path d="M 455.9 403.3 C 456.5 405.1, 454.7 408.2, 458.1 409.1" stroke="#1e100d" stroke-width="0.51" opacity="0.48"/>
+        <path d="M 458.7 399.0 C 455.9 402.6, 461.5 407.7, 459.9 409.1" stroke="#3a221b" stroke-width="0.48" opacity="0.37"/>
+        <path d="M 464.3 395.7 C 463.6 398.1, 464.6 400.2, 461.2 402.8" stroke="#2a1813" stroke-width="0.59" opacity="0.55"/>
+        <path d="M 460.1 393.6 C 459.1 395.5, 460.3 399.7, 458.5 402.4" stroke="#2a1813" stroke-width="0.54" opacity="0.52"/>
+        <path d="M 457.5 395.5 C 454.5 397.9, 458.0 403.5, 456.4 405.4" stroke="#492c23" stroke-width="0.61" opacity="0.27"/>
+        <path d="M 465.1 394.8 C 467.0 396.0, 463.9 400.2, 461.3 400.6" stroke="#1e100d" stroke-width="0.45" opacity="0.31"/>
+        <path d="M 474.8 391.1 C 475.6 394.8, 473.0 399.9, 474.7 401.3" stroke="#492c23" stroke-width="0.48" opacity="0.30"/>
+        <path d="M 472.9 400.0 C 476.4 404.0, 473.1 406.9, 477.3 408.5" stroke="#2a1813" stroke-width="0.47" opacity="0.30"/></g>
+        <ellipse cx="468.0" cy="444.0" rx="17" ry="18" fill="#824835" opacity="0.88" filter="url(#mgBlur2)"/>
+        <path d="M 457.0 412.0 C 456.0 442.0, 457.0 464.0, 458.0 472.0 C 464.0 476.0, 472.0 476.0, 478.0 472.0 C 479.0 464.0, 480.0 442.0, 479.0 412.0 Z" fill="url(#mgShaft4)" filter="url(#mgBlur1)"/>
+        <path d="M 456.0 471.0 C 456.0 484.0, 461.0 494.0, 468.0 494.0 C 475.0 494.0, 480.0 484.0, 480.0 471.0 Z" fill="#9f565d" filter="url(#mgBlur1)"/>
+      </g>
+      
+      <rect x="364.0" y="510" width="56" height="17" rx="8.5" fill="#fffcf6" stroke="#d8c7b8" stroke-width="1"/>
+      <text x="392.0" y="522" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="700" fill="#4c3e58">Resting</text>
+      <rect x="440.0" y="510" width="56" height="17" rx="8.5" fill="#fffcf6" stroke="#d8c7b8" stroke-width="1"/>
+      <text x="468.0" y="522" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="700" fill="#4c3e58">Aroused</text>
+      <text x="430.0" y="550" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Size &amp; “grower” spectrum</text>
+      <text x="430.0" y="569" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Soft size says nothing about erect size;</text>
+      <text x="430.0" y="585" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">bigger ≠ automatically better for you!</text>
+    </g>
+    <g>
+      <rect x="578" y="354" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#mgMask5)">
+        <rect x="578" y="354" width="256" height="184" fill="#9c6147"/>
+        <ellipse cx="650.0" cy="454.0" rx="28" ry="50" fill="#bd8367" opacity="0.34" filter="url(#mgBlur10)"/>
+        <ellipse cx="762.0" cy="454.0" rx="28" ry="50" fill="#bd8367" opacity="0.34" filter="url(#mgBlur10)"/>
+        
+        <g fill="none" stroke-linecap="round"><path d="M 689.0 383.6 C 687.1 385.4, 687.8 387.3, 690.9 389.0" stroke="#1e100d" stroke-width="0.49" opacity="0.53"/>
+        <path d="M 685.4 391.2 C 685.0 393.8, 682.7 396.8, 685.1 398.8" stroke="#3a221b" stroke-width="0.45" opacity="0.31"/>
+        <path d="M 710.0 395.6 C 714.6 400.1, 709.6 403.6, 713.4 404.7" stroke="#3a221b" stroke-width="0.48" opacity="0.30"/>
+        <path d="M 737.1 399.3 C 740.2 400.6, 734.9 403.5, 736.7 405.1" stroke="#2a1813" stroke-width="0.46" opacity="0.32"/>
+        <path d="M 716.5 388.5 C 719.4 390.4, 719.1 393.7, 719.0 394.0" stroke="#3a221b" stroke-width="0.56" opacity="0.57"/>
+        <path d="M 684.9 397.3 C 685.6 400.2, 686.5 401.8, 686.6 403.8" stroke="#3a221b" stroke-width="0.44" opacity="0.35"/>
+        <path d="M 686.5 402.3 C 687.4 403.3, 681.5 407.8, 683.3 407.9" stroke="#1e100d" stroke-width="0.70" opacity="0.35"/>
+        <path d="M 700.8 394.7 C 698.6 395.4, 700.6 399.1, 702.4 400.2" stroke="#492c23" stroke-width="0.47" opacity="0.37"/>
+        <path d="M 674.6 400.6 C 675.9 401.2, 676.6 403.8, 677.8 405.9" stroke="#492c23" stroke-width="0.46" opacity="0.51"/>
+        <path d="M 679.0 385.6 C 678.7 389.6, 677.0 393.9, 674.7 394.7" stroke="#3a221b" stroke-width="0.69" opacity="0.48"/>
+        <path d="M 722.1 395.8 C 718.5 398.5, 717.2 400.4, 717.8 402.3" stroke="#3a221b" stroke-width="0.44" opacity="0.36"/>
+        <path d="M 667.4 392.3 C 664.2 395.9, 663.5 397.3, 664.1 398.5" stroke="#492c23" stroke-width="0.58" opacity="0.45"/>
+        <path d="M 718.3 391.1 C 713.9 392.4, 713.3 397.4, 714.7 398.6" stroke="#492c23" stroke-width="0.61" opacity="0.57"/>
+        <path d="M 677.0 403.3 C 673.5 405.3, 677.6 411.1, 672.6 412.5" stroke="#2a1813" stroke-width="0.51" opacity="0.55"/>
+        <path d="M 686.2 386.0 C 683.5 388.0, 681.8 391.6, 685.1 394.1" stroke="#3a221b" stroke-width="0.51" opacity="0.25"/>
+        <path d="M 732.1 393.9 C 734.4 395.7, 728.9 399.5, 728.9 400.8" stroke="#2a1813" stroke-width="0.51" opacity="0.47"/>
+        <path d="M 697.5 401.5 C 694.5 402.6, 698.7 406.4, 699.9 408.0" stroke="#3a221b" stroke-width="0.57" opacity="0.31"/>
+        <path d="M 711.8 382.6 C 708.3 385.2, 711.7 387.5, 708.7 388.7" stroke="#3a221b" stroke-width="0.46" opacity="0.29"/>
+        <path d="M 707.2 382.8 C 708.9 384.2, 706.9 387.2, 709.5 388.8" stroke="#1e100d" stroke-width="0.41" opacity="0.26"/>
+        <path d="M 689.5 385.5 C 689.2 387.7, 688.1 392.5, 689.2 395.7" stroke="#1e100d" stroke-width="0.61" opacity="0.44"/>
+        <path d="M 702.3 386.8 C 699.6 389.2, 703.5 393.3, 699.9 395.7" stroke="#492c23" stroke-width="0.68" opacity="0.29"/>
+        <path d="M 683.7 387.2 C 685.2 389.6, 687.3 394.5, 683.4 397.0" stroke="#3a221b" stroke-width="0.52" opacity="0.48"/>
+        <path d="M 711.6 403.9 C 712.1 406.4, 707.5 407.9, 708.5 409.0" stroke="#2a1813" stroke-width="0.40" opacity="0.37"/>
+        <path d="M 703.6 400.9 C 706.7 403.3, 705.1 406.3, 705.4 409.2" stroke="#492c23" stroke-width="0.59" opacity="0.41"/>
+        <path d="M 706.2 385.3 C 704.6 389.5, 704.7 393.8, 706.2 395.3" stroke="#492c23" stroke-width="0.56" opacity="0.51"/>
+        <path d="M 689.6 402.3 C 691.3 406.6, 689.4 408.7, 687.7 412.0" stroke="#1e100d" stroke-width="0.70" opacity="0.56"/>
+        <path d="M 700.2 398.2 C 701.0 400.6, 699.5 402.6, 697.0 404.5" stroke="#492c23" stroke-width="0.63" opacity="0.43"/>
+        <path d="M 695.6 396.9 C 695.5 400.8, 698.8 402.6, 697.9 404.9" stroke="#3a221b" stroke-width="0.47" opacity="0.54"/>
+        <path d="M 695.3 404.2 C 697.8 406.8, 693.4 409.8, 693.9 413.2" stroke="#492c23" stroke-width="0.47" opacity="0.36"/>
+        <path d="M 682.4 382.0 C 685.8 385.5, 685.9 389.6, 684.4 391.0" stroke="#1e100d" stroke-width="0.51" opacity="0.55"/>
+        <path d="M 681.3 399.5 C 680.3 400.4, 681.9 404.7, 683.1 405.4" stroke="#2a1813" stroke-width="0.73" opacity="0.37"/>
+        <path d="M 703.7 382.5 C 704.5 387.0, 705.2 389.6, 703.7 392.6" stroke="#492c23" stroke-width="0.54" opacity="0.47"/>
+        <path d="M 740.7 391.7 C 742.2 394.4, 737.0 397.9, 738.1 399.4" stroke="#2a1813" stroke-width="0.52" opacity="0.31"/>
+        <path d="M 697.4 386.2 C 697.7 389.4, 700.0 392.9, 696.4 396.1" stroke="#2a1813" stroke-width="0.50" opacity="0.43"/>
+        <path d="M 729.4 391.8 C 731.5 395.4, 729.4 397.0, 730.9 400.4" stroke="#3a221b" stroke-width="0.42" opacity="0.44"/>
+        <path d="M 695.9 405.5 C 697.5 406.0, 694.3 408.1, 694.1 410.4" stroke="#1e100d" stroke-width="0.42" opacity="0.49"/>
+        <path d="M 686.6 402.8 C 687.3 406.6, 691.2 408.3, 689.3 410.0" stroke="#2a1813" stroke-width="0.55" opacity="0.48"/>
+        <path d="M 704.1 388.0 C 705.8 391.7, 701.5 394.3, 700.8 395.1" stroke="#1e100d" stroke-width="0.56" opacity="0.30"/>
+        <path d="M 707.4 389.2 C 705.0 391.6, 702.7 396.5, 705.9 398.2" stroke="#492c23" stroke-width="0.71" opacity="0.28"/>
+        <path d="M 707.1 396.0 C 707.3 399.0, 702.4 400.1, 703.8 403.0" stroke="#492c23" stroke-width="0.41" opacity="0.56"/>
+        <path d="M 686.7 392.5 C 684.1 394.8, 687.8 400.3, 687.9 401.7" stroke="#1e100d" stroke-width="0.52" opacity="0.49"/>
+        <path d="M 688.9 392.2 C 684.5 394.4, 684.2 397.4, 687.3 399.2" stroke="#2a1813" stroke-width="0.66" opacity="0.32"/>
+        <path d="M 706.1 396.8 C 703.7 398.3, 699.3 401.5, 702.0 405.1" stroke="#1e100d" stroke-width="0.46" opacity="0.32"/>
+        <path d="M 720.5 400.2 C 720.2 404.0, 714.9 406.0, 717.0 406.9" stroke="#3a221b" stroke-width="0.41" opacity="0.45"/>
+        <path d="M 697.6 407.9 C 699.8 409.5, 695.3 410.3, 695.9 412.7" stroke="#1e100d" stroke-width="0.56" opacity="0.27"/>
+        <path d="M 721.7 388.3 C 718.3 390.5, 724.3 396.6, 720.5 398.2" stroke="#3a221b" stroke-width="0.67" opacity="0.38"/>
+        <path d="M 732.6 401.4 C 733.7 403.6, 729.8 406.0, 728.8 407.0" stroke="#3a221b" stroke-width="0.43" opacity="0.36"/>
+        <path d="M 686.6 390.2 C 683.8 394.1, 685.2 396.6, 688.3 398.4" stroke="#2a1813" stroke-width="0.66" opacity="0.27"/>
+        <path d="M 729.3 390.7 C 729.7 394.8, 733.8 396.4, 730.1 400.2" stroke="#2a1813" stroke-width="0.56" opacity="0.56"/>
+        <path d="M 740.1 400.3 C 738.1 402.9, 735.7 404.0, 738.4 405.2" stroke="#1e100d" stroke-width="0.41" opacity="0.24"/>
+        <path d="M 687.1 394.1 C 683.7 395.0, 688.7 399.6, 688.3 400.8" stroke="#1e100d" stroke-width="0.42" opacity="0.49"/>
+        <path d="M 711.2 389.2 C 715.9 391.9, 710.4 394.3, 714.2 397.3" stroke="#492c23" stroke-width="0.68" opacity="0.57"/>
+        <path d="M 719.3 404.8 C 722.4 408.6, 722.5 410.3, 718.4 412.2" stroke="#2a1813" stroke-width="0.57" opacity="0.40"/>
+        <path d="M 697.7 386.6 C 697.1 389.7, 701.3 391.9, 700.7 393.0" stroke="#3a221b" stroke-width="0.53" opacity="0.33"/>
+        <path d="M 711.9 404.6 C 715.2 406.7, 709.0 412.1, 709.8 414.5" stroke="#3a221b" stroke-width="0.53" opacity="0.57"/>
+        <path d="M 705.2 399.5 C 705.7 401.2, 705.6 405.3, 707.2 407.4" stroke="#492c23" stroke-width="0.60" opacity="0.29"/>
+        <path d="M 701.8 402.9 C 702.0 405.2, 708.1 409.5, 705.5 409.8" stroke="#1e100d" stroke-width="0.41" opacity="0.24"/>
+        <path d="M 714.4 402.7 C 714.3 406.1, 711.2 406.2, 713.0 408.1" stroke="#1e100d" stroke-width="0.43" opacity="0.51"/>
+        <path d="M 717.7 405.4 C 722.0 407.6, 722.3 414.1, 718.9 415.0" stroke="#492c23" stroke-width="0.40" opacity="0.57"/>
+        <path d="M 706.2 389.1 C 706.8 389.7, 701.3 391.8, 703.8 394.6" stroke="#2a1813" stroke-width="0.71" opacity="0.47"/>
+        <path d="M 721.1 386.2 C 722.8 388.0, 722.6 391.4, 722.2 391.1" stroke="#492c23" stroke-width="0.48" opacity="0.30"/>
+        <path d="M 688.5 384.5 C 693.0 387.2, 687.4 389.7, 691.2 393.4" stroke="#2a1813" stroke-width="0.68" opacity="0.53"/>
+        <path d="M 695.0 384.6 C 690.7 386.7, 695.5 389.6, 691.3 391.9" stroke="#3a221b" stroke-width="0.52" opacity="0.41"/>
+        <path d="M 730.4 395.8 C 728.8 397.5, 730.9 402.8, 732.1 404.8" stroke="#492c23" stroke-width="0.66" opacity="0.58"/>
+        <path d="M 705.6 393.5 C 705.2 394.0, 704.0 397.8, 708.3 399.2" stroke="#1e100d" stroke-width="0.74" opacity="0.51"/>
+        <path d="M 692.5 403.5 C 695.5 405.1, 694.9 409.5, 694.6 409.6" stroke="#2a1813" stroke-width="0.73" opacity="0.28"/>
+        <path d="M 717.9 397.2 C 716.6 397.9, 715.7 401.0, 718.1 402.7" stroke="#1e100d" stroke-width="0.62" opacity="0.47"/></g>
+        <!-- Left testicle hanging noticeably lower than right behind resting shaft -->
+        <ellipse cx="689.0" cy="478.0" rx="17" ry="24" fill="#5e3022" filter="url(#mgBlur2)"/>
+        <ellipse cx="723.0" cy="464.0" rx="16" ry="20" fill="#5e3022" filter="url(#mgBlur2)"/>
+        <ellipse cx="687.0" cy="478.0" rx="8" ry="12" fill="#bd8367" opacity="0.24" filter="url(#mgBlur4)"/>
+        <ellipse cx="721.0" cy="464.0" rx="7" ry="10" fill="#bd8367" opacity="0.24" filter="url(#mgBlur4)"/>
+        <path d="M 693.0 416.0 C 692.0 444.0, 693.0 464.0, 694.0 474.0 C 701.0 480.0, 711.0 480.0, 718.0 474.0 C 719.0 464.0, 720.0 444.0, 719.0 416.0 Z" fill="url(#mgShaft5)" filter="url(#mgBlur1)"/>
+        <path d="M 693.0 472.0 C 693.0 486.0, 699.0 496.0, 706.0 496.0 C 713.0 496.0, 719.0 486.0, 719.0 472.0 Z" fill="#834a36" filter="url(#mgBlur1)"/>
+              <ellipse cx="706.0" cy="415.0" rx="18" ry="8" fill="#9c6147" opacity="0.88" filter="url(#mgBlur4)"/>
+      </g>
+      
+      <text x="706.0" y="550" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Hair &amp; uneven testicles</text>
+      <text x="706.0" y="569" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">One testicle hangs lower on purpose so</text>
+      <text x="706.0" y="585" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">they don’t bump; hair &amp; folds are real!</text>
+    </g>
 
   <rect width="860" height="660" filter="url(#mgGrain)" rx="18" pointer-events="none"/>
-
-  <text x="430" y="642" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-style="italic" font-size="13.5" fill="#766682">✦ Real human bodies—female and male alike—never look like airbrushed studio lighting. Kindness goes both ways.</text>
+  <text x="430" y="638" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-style="italic" font-size="13.2" fill="#766682">✦ Real human bodies—female and male alike—never look like airbrushed studio lighting. Kindness goes both ways.</text>
 </svg>

@@ -1,153 +1,364 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520" role="img" aria-labelledby="male-title male-desc">
-  <title id="male-title">How His Body Works: Calm Watercolour Guide to Male External Anatomy</title>
-  <desc id="male-desc">A dignified, non-explicit, medically accurate watercolour educational diagram on warm Indian skin tones comparing natural uncircumcised (with foreskin) and circumcised external male anatomy, showing the shaft, glans/head, foreskin, sensitive underside, scrotum, and testicles, with normal size and skin-tone notes.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520" role="img" aria-labelledby="mf-title mf-desc">
+  <title id="mf-title">How His Body Works — Soft Lifelike Basics</title>
+  <desc id="mf-desc">Two calm, lineless soft-airbrush anatomical studies on warm Indian brown skin in natural front orientation comparing uncircumcised anatomy (with natural foreskin) and circumcised anatomy (with visible head), showing pubic hair cleanly at the upper base, downward resting shaft, scrotum with naturally uneven testicles, coronal ridge, and quiet hairline labels.</desc>
 
   <defs>
-    <filter id="mEdge" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="29" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
-    </filter>
-    <filter id="mSoft" x="-12%" y="-12%" width="124%" height="124%">
-      <feGaussianBlur stdDeviation="2.6"/>
-    </filter>
-    <filter id="mGrain" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.44  0 0 0 0 0.30  0 0 0 0 0.24  0 0 0 0.034 0"/>
+    <filter id="mBlur16" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="520"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="mBlur10" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="520"><feGaussianBlur stdDeviation="8.5"/></filter>
+    <filter id="mBlur5" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="520"><feGaussianBlur stdDeviation="4.5"/></filter>
+    <filter id="mBlur2" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="520"><feGaussianBlur stdDeviation="2.0"/></filter>
+    <filter id="mBlur1" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="520"><feGaussianBlur stdDeviation="0.9"/></filter>
+    <filter id="mGrain" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="520">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="53" result="n"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.36  0 0 0 0 0.22  0 0 0 0 0.16  0 0 0 0.028 0"/>
     </filter>
 
-    <!-- Warm Indian melanin gradients (naturally deeper brown on scrotum/shaft—just like vulvas!) -->
-    <linearGradient id="mShaft1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#c9906d"/><stop offset="65%" stop-color="#ae7454"/><stop offset="100%" stop-color="#8d573e"/>
-    </linearGradient>
-    <linearGradient id="mGlans1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#b86b72"/><stop offset="65%" stop-color="#964d56"/><stop offset="100%" stop-color="#753640"/>
-    </linearGradient>
-    <linearGradient id="mScrotum1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#9c6248"/><stop offset="100%" stop-color="#6e3f2d"/>
-    </linearGradient>
+    <radialGradient id="mFadeL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="white"/><stop offset="68%" stop-color="white"/><stop offset="100%" stop-color="black"/>
+    </radialGradient>
+    <mask id="mMaskL" maskUnits="userSpaceOnUse" x="170" y="100" width="244" height="365">
+      <rect x="170" y="100" width="244" height="365" fill="black"/>
+      <ellipse cx="292" cy="278" rx="108" ry="164" fill="url(#mFadeL)"/>
+    </mask>
+    <mask id="mMaskR" maskUnits="userSpaceOnUse" x="446" y="100" width="244" height="365">
+      <rect x="446" y="100" width="244" height="365" fill="black"/>
+      <ellipse cx="568" cy="278" rx="108" ry="164" fill="url(#mFadeL)"/>
+    </mask>
 
-    <linearGradient id="mShaft2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#b67a59"/><stop offset="65%" stop-color="#965d42"/><stop offset="100%" stop-color="#774530"/>
+    <radialGradient id="mPelvis" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#d59a75"/>
+      <stop offset="68%" stop-color="#c3825e"/>
+      <stop offset="100%" stop-color="#b47250"/>
+    </radialGradient>
+    <linearGradient id="mShaft" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#8b4f3a"/>
+      <stop offset="28%" stop-color="#ba7858"/>
+      <stop offset="52%" stop-color="#cc8b68"/>
+      <stop offset="78%" stop-color="#a8674b"/>
+      <stop offset="100%" stop-color="#7c4432"/>
     </linearGradient>
-    <linearGradient id="mGlans2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#a85c65"/><stop offset="65%" stop-color="#853f49"/><stop offset="100%" stop-color="#642a34"/>
-    </linearGradient>
-    <linearGradient id="mScrotum2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#87503a"/><stop offset="100%" stop-color="#5a3123"/>
+    <radialGradient id="mScrotum" cx="46%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#a7664a"/>
+      <stop offset="58%" stop-color="#874a36"/>
+      <stop offset="100%" stop-color="#653325"/>
+    </radialGradient>
+    <radialGradient id="mGlans" cx="42%" cy="62%" r="64%">
+      <stop offset="0%" stop-color="#cf8688"/>
+      <stop offset="48%" stop-color="#a1575e"/>
+      <stop offset="100%" stop-color="#6e353d"/>
+    </radialGradient>
+    <linearGradient id="mForeskin" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#7e4434"/>
+      <stop offset="32%" stop-color="#ae6c4f"/>
+      <stop offset="58%" stop-color="#be7d5e"/>
+      <stop offset="100%" stop-color="#723c2e"/>
     </linearGradient>
   </defs>
 
   <rect width="860" height="520" fill="#fffcf6" rx="18"/>
 
   <!-- Header -->
-  <text x="430" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="600" fill="#18121f">How His Body Works — Clean, Non-Textbook Basics</text>
-  <text x="430" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.3" fill="#5c4e68">Both uncircumcised and circumcised bodies are completely normal in India—and darker skin down there is normal for men too!</text>
+  <text x="430" y="36" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19" font-weight="600" fill="#18121f">How His Body Works — Soft, Non-Textbook Basics</text>
+  <text x="430" y="57" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" fill="#5c4e68">Both uncircumcised and circumcised bodies are completely normal in India—and darker skin down there is normal for men too!</text>
 
-  <!-- ══ LEFT CARD: UNCIRCUMCISED (WITH FORESKIN) ══ -->
-  <g transform="translate(30, 78)">
-    <rect width="388" height="360" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <rect x="16" y="14" width="274" height="24" rx="12" fill="#dcefff" stroke="#18121f" stroke-width="1.2"/>
-    <text x="28" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#1668b8" letter-spacing="0.6">UNCIRCUMCISED (NATURAL FORESKIN)</text>
+  <!-- Subtle column subtitle pills -->
+  <rect x="202" y="76" width="180" height="24" rx="12" fill="#eef6ff" stroke="#c3defa" stroke-width="1.2"/>
+  <text x="292" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#1668b8" letter-spacing="0.4">UNCIRCUMCISED (FORESKIN)</text>
 
-    <!-- Watercolour anatomical diagram (resting/gentle schematic, centered x=138, y=195) -->
-    <g transform="translate(132, 198)">
-      <ellipse cx="0" cy="4" rx="68" ry="118" fill="#ebd2c1" opacity="0.45" filter="url(#mSoft)"/>
-      <!-- Scrotum (soft sac resting beneath, slightly asymmetric—100% normal!) -->
-      <path d="M -38 26 C -48 64, -36 106, -12 108 C -2 108, 2 98, 4 92 C 7 100, 14 114, 24 112 C 44 108, 48 66, 36 26 Z"
-            fill="url(#mScrotum1)" stroke="#4c2b20" stroke-width="1.5" filter="url(#mEdge)"/>
-      <!-- Soft natural crease lines on scrotum -->
-      <path d="M -22 68 Q -12 74 -4 70 M 8 76 Q 18 82 28 74" fill="none" stroke="#4c2b20" stroke-width="1" opacity="0.38" stroke-linecap="round"/>
+  <rect x="478" y="76" width="180" height="24" rx="12" fill="#fff0f5" stroke="#f3c5d6" stroke-width="1.2"/>
+  <text x="568" y="92" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.2" font-weight="800" fill="#b5174d" letter-spacing="0.4">CIRCUMCISED (HEAD VISIBLE)</text>
 
-      <!-- Shaft -->
-      <path d="M -23 32 L -24 -60 C -24 -76, -16 -92, 0 -96 C 16 -92, 24 -76, 24 -60 L 23 32 C 12 42, -12 42, -23 32 Z"
-            fill="url(#mShaft1)" stroke="#583427" stroke-width="1.6" filter="url(#mEdge)"/>
-      <!-- Subtle soft glans tip peeking through foreskin opening -->
-      <ellipse cx="0" cy="-91" rx="9" ry="7" fill="url(#mGlans1)" stroke="#4d222b" stroke-width="1.2"/>
-      <!-- Soft foreskin cuff fold -->
-      <path d="M -23 -56 C -16 -76, -9 -86, 0 -86 C 9 -86, 16 -76, 23 -56" fill="none" stroke="#583427" stroke-width="1.5" stroke-dasharray="3.5 3" opacity="0.8"/>
-      <!-- Subtle pubic hair wisps at base -->
-      <g stroke="#42261e" stroke-width="1" fill="none" opacity="0.4" stroke-linecap="round">
-        <path d="M -36 18 Q -32 25 -38 30"/><path d="M 36 18 Q 40 25 34 30"/>
-        <path d="M -26 24 Q -22 30 -28 35"/><path d="M 26 24 Q 30 30 24 35"/>
-      </g>
+  <line x1="430" y1="112" x2="430" y2="452" stroke="#e4d6c8" stroke-width="1.2" stroke-dasharray="4 4"/>
+
+  <!-- ══ LEFT STUDY: UNCIRCUMCISED (Natural front view: pubic base at TOP, shaft hanging smoothly DOWN) ══ -->
+  <g id="male-uncirc">
+    <g mask="url(#mMaskL)">
+      <rect x="170" y="100" width="244" height="365" fill="url(#mPelvis)"/>
+      <ellipse cx="232" cy="300" rx="34" ry="86" fill="#eab997" opacity="0.34" filter="url(#mBlur10)"/>
+      <ellipse cx="352" cy="300" rx="34" ry="86" fill="#eab997" opacity="0.34" filter="url(#mBlur10)"/>
+      <!-- Natural thigh/groin fold shading -->
+      <path d="M 244 218 C 234 274, 234 344, 248 402" fill="none" stroke="#854a36" stroke-width="14" opacity="0.30" filter="url(#mBlur10)"/>
+      <path d="M 340 218 C 350 274, 350 344, 336 402" fill="none" stroke="#854a36" stroke-width="14" opacity="0.30" filter="url(#mBlur10)"/>
+      <!-- Inner thigh separation shadow below scrotum -->
+      <path d="M 292 372 L 292 448" stroke="#6c3928" stroke-width="18" opacity="0.36" filter="url(#mBlur10)"/>
     </g>
 
-    <!-- Callout labels right side of Left Card -->
-    <g font-family="'Plus Jakarta Sans', system-ui, sans-serif">
-      <line x1="156" y1="112" x2="214" y2="112" stroke="#1668b8" stroke-width="1.4" stroke-dasharray="3 3"/>
-      <circle cx="156" cy="112" r="3.4" fill="#4aa8ff" stroke="#18121f" stroke-width="1.1"/>
-      <text x="220" y="108" font-size="12.5" font-weight="700" fill="#18121f">Foreskin</text>
-      <text x="220" y="124" font-size="10.8" fill="#5c4e68">Soft hood of skin that</text>
-      <text x="220" y="138" font-size="10.8" fill="#5c4e68">rolls back gently when</text>
-      <text x="220" y="152" font-size="10.8" fill="#5c4e68">aroused—never yank!</text>
-
-      <line x1="156" y1="196" x2="214" y2="196" stroke="#583427" stroke-width="1.4" stroke-dasharray="3 3"/>
-      <circle cx="156" cy="196" r="3.4" fill="#ff6b3d" stroke="#18121f" stroke-width="1.1"/>
-      <text x="220" y="192" font-size="12.5" font-weight="700" fill="#18121f">Shaft</text>
-      <text x="220" y="208" font-size="10.8" fill="#5c4e68">Fills with blood during</text>
-      <text x="220" y="222" font-size="10.8" fill="#5c4e68">arousal (no bone inside!)</text>
-
-      <line x1="168" y1="278" x2="214" y2="278" stroke="#583427" stroke-width="1.4" stroke-dasharray="3 3"/>
-      <circle cx="168" cy="278" r="3.4" fill="#20c997" stroke="#18121f" stroke-width="1.1"/>
-      <text x="220" y="274" font-size="12.5" font-weight="700" fill="#18121f">Scrotum &amp; Testicles</text>
-      <text x="220" y="290" font-size="10.8" fill="#5c4e68">Super delicate—gentle</text>
-      <text x="220" y="304" font-size="10.8" fill="#5c4e68">touch only! One side</text>
-      <text x="220" y="318" font-size="10.8" fill="#5c4e68">hanging lower is normal.</text>
+    <!-- Natural soft pubic hair at TOP mons / base -->
+    <ellipse cx="292" cy="162" rx="48" ry="20" fill="#47281e" opacity="0.16" filter="url(#mBlur10)"/>
+    <g fill="none" stroke-linecap="round">
+        <path d="M 307.7 136.8 C 307.0 140.8, 307.1 143.3, 310.9 145.3" stroke="#2a1813" stroke-width="0.68" opacity="0.34"/>
+        <path d="M 307.0 137.4 C 306.5 139.9, 307.5 142.8, 305.5 145.9" stroke="#3a221b" stroke-width="0.47" opacity="0.49"/>
+        <path d="M 274.5 166.7 C 272.0 167.7, 275.6 169.5, 277.2 171.5" stroke="#3a221b" stroke-width="0.59" opacity="0.42"/>
+        <path d="M 280.7 175.3 C 284.1 176.1, 277.6 180.3, 281.7 180.9" stroke="#2a1813" stroke-width="0.52" opacity="0.26"/>
+        <path d="M 285.8 150.8 C 290.2 153.0, 285.3 155.5, 290.3 158.6" stroke="#1e100d" stroke-width="0.60" opacity="0.56"/>
+        <path d="M 294.0 174.5 C 294.0 175.6, 297.6 177.4, 293.9 180.4" stroke="#3a221b" stroke-width="0.51" opacity="0.45"/>
+        <path d="M 314.7 174.2 C 314.7 175.3, 318.1 178.1, 315.2 181.2" stroke="#492c23" stroke-width="0.54" opacity="0.51"/>
+        <path d="M 269.8 158.8 C 274.0 162.9, 273.9 164.3, 274.5 166.1" stroke="#3a221b" stroke-width="0.68" opacity="0.41"/>
+        <path d="M 283.0 151.8 C 284.9 154.6, 281.7 154.9, 285.8 156.8" stroke="#3a221b" stroke-width="0.55" opacity="0.42"/>
+        <path d="M 274.7 136.9 C 272.2 139.6, 273.1 143.3, 273.1 144.0" stroke="#492c23" stroke-width="0.73" opacity="0.25"/>
+        <path d="M 326.5 157.8 C 327.6 160.7, 322.8 162.8, 324.6 162.8" stroke="#492c23" stroke-width="0.69" opacity="0.28"/>
+        <path d="M 274.5 169.7 C 272.1 172.5, 270.1 173.0, 273.7 176.0" stroke="#492c23" stroke-width="0.52" opacity="0.40"/>
+        <path d="M 299.6 146.7 C 296.0 149.4, 302.5 151.4, 298.4 151.6" stroke="#1e100d" stroke-width="0.54" opacity="0.41"/>
+        <path d="M 315.5 138.8 C 314.1 140.9, 317.0 145.2, 313.3 145.4" stroke="#1e100d" stroke-width="0.46" opacity="0.39"/>
+        <path d="M 309.8 163.6 C 308.9 165.1, 313.4 169.2, 313.0 170.5" stroke="#1e100d" stroke-width="0.48" opacity="0.39"/>
+        <path d="M 263.1 152.0 C 265.0 156.0, 261.3 160.2, 260.4 161.8" stroke="#3a221b" stroke-width="0.51" opacity="0.37"/>
+        <path d="M 308.6 136.0 C 309.1 139.7, 305.8 144.5, 305.4 145.7" stroke="#1e100d" stroke-width="0.53" opacity="0.34"/>
+        <path d="M 290.9 146.0 C 290.5 147.6, 291.5 149.1, 290.1 151.0" stroke="#492c23" stroke-width="0.71" opacity="0.34"/>
+        <path d="M 275.4 171.3 C 278.9 175.6, 278.0 177.2, 279.3 180.7" stroke="#1e100d" stroke-width="0.60" opacity="0.42"/>
+        <path d="M 290.7 161.8 C 287.1 163.5, 288.8 165.2, 287.9 166.3" stroke="#492c23" stroke-width="0.49" opacity="0.56"/>
+        <path d="M 268.2 159.4 C 266.6 162.4, 265.2 162.6, 265.3 164.3" stroke="#2a1813" stroke-width="0.45" opacity="0.49"/>
+        <path d="M 284.1 134.8 C 283.8 139.1, 284.3 142.9, 279.3 143.8" stroke="#3a221b" stroke-width="0.44" opacity="0.41"/>
+        <path d="M 294.4 139.7 C 298.2 143.3, 293.1 147.5, 294.9 149.5" stroke="#492c23" stroke-width="0.73" opacity="0.42"/>
+        <path d="M 250.1 143.3 C 251.6 144.4, 251.9 148.4, 251.1 148.5" stroke="#1e100d" stroke-width="0.67" opacity="0.52"/>
+        <path d="M 279.1 143.6 C 276.7 147.8, 276.8 148.2, 279.5 151.7" stroke="#2a1813" stroke-width="0.51" opacity="0.53"/>
+        <path d="M 322.5 155.5 C 320.1 158.7, 323.3 160.8, 321.0 162.9" stroke="#2a1813" stroke-width="0.64" opacity="0.45"/>
+        <path d="M 285.4 161.8 C 286.7 164.5, 284.2 169.5, 284.3 170.7" stroke="#1e100d" stroke-width="0.61" opacity="0.25"/>
+        <path d="M 275.9 153.0 C 274.2 155.2, 274.8 157.5, 278.7 157.5" stroke="#1e100d" stroke-width="0.51" opacity="0.58"/>
+        <path d="M 279.3 142.6 C 280.3 144.3, 279.4 149.5, 280.6 151.4" stroke="#3a221b" stroke-width="0.63" opacity="0.51"/>
+        <path d="M 268.0 133.4 C 268.2 136.0, 264.8 137.8, 264.0 140.3" stroke="#3a221b" stroke-width="0.42" opacity="0.42"/>
+        <path d="M 317.8 171.1 C 322.7 172.7, 323.9 176.7, 322.1 178.8" stroke="#492c23" stroke-width="0.72" opacity="0.44"/>
+        <path d="M 299.3 157.5 C 296.8 160.2, 297.9 164.7, 298.7 165.6" stroke="#1e100d" stroke-width="0.66" opacity="0.40"/>
+        <path d="M 295.0 167.6 C 299.9 169.6, 301.3 174.5, 298.4 177.3" stroke="#492c23" stroke-width="0.71" opacity="0.32"/>
+        <path d="M 314.9 135.0 C 317.5 138.1, 312.3 138.0, 315.8 140.9" stroke="#2a1813" stroke-width="0.73" opacity="0.25"/>
+        <path d="M 300.6 133.0 C 298.0 135.7, 299.8 139.6, 299.9 143.3" stroke="#3a221b" stroke-width="0.58" opacity="0.57"/>
+        <path d="M 305.3 144.5 C 306.0 146.2, 304.2 149.6, 306.9 151.2" stroke="#492c23" stroke-width="0.47" opacity="0.36"/>
+        <path d="M 262.3 136.5 C 267.1 139.4, 262.6 142.0, 266.3 142.3" stroke="#2a1813" stroke-width="0.60" opacity="0.32"/>
+        <path d="M 302.1 141.4 C 302.7 144.2, 303.5 149.0, 299.9 150.3" stroke="#492c23" stroke-width="0.60" opacity="0.56"/>
+        <path d="M 266.3 146.4 C 267.5 149.2, 270.5 149.5, 267.2 152.3" stroke="#2a1813" stroke-width="0.71" opacity="0.44"/>
+        <path d="M 323.9 163.6 C 326.1 167.3, 320.5 168.1, 320.4 170.0" stroke="#3a221b" stroke-width="0.59" opacity="0.40"/>
+        <path d="M 268.6 153.5 C 267.4 156.1, 267.9 160.3, 263.2 161.9" stroke="#1e100d" stroke-width="0.64" opacity="0.57"/>
+        <path d="M 324.3 137.9 C 321.8 138.8, 322.4 142.4, 320.2 143.9" stroke="#2a1813" stroke-width="0.58" opacity="0.33"/>
+        <path d="M 270.6 174.5 C 267.2 176.8, 272.5 179.8, 272.1 181.8" stroke="#1e100d" stroke-width="0.44" opacity="0.35"/>
+        <path d="M 292.5 134.2 C 293.0 138.7, 291.3 140.0, 289.4 143.3" stroke="#492c23" stroke-width="0.44" opacity="0.31"/>
+        <path d="M 290.2 173.2 C 289.9 176.1, 290.9 177.2, 291.0 179.5" stroke="#492c23" stroke-width="0.60" opacity="0.25"/>
+        <path d="M 319.9 149.1 C 324.2 152.7, 322.6 154.9, 324.1 157.4" stroke="#3a221b" stroke-width="0.68" opacity="0.56"/>
+        <path d="M 283.8 155.4 C 286.3 158.3, 287.1 161.1, 287.1 163.3" stroke="#3a221b" stroke-width="0.72" opacity="0.29"/>
+        <path d="M 278.6 167.8 C 277.7 169.0, 279.6 174.7, 275.0 175.2" stroke="#492c23" stroke-width="0.60" opacity="0.35"/>
+        <path d="M 305.7 141.6 C 304.0 145.7, 305.6 147.5, 309.9 150.6" stroke="#492c23" stroke-width="0.46" opacity="0.49"/>
+        <path d="M 267.8 138.9 C 267.6 143.2, 267.4 147.2, 267.3 148.2" stroke="#2a1813" stroke-width="0.56" opacity="0.35"/>
+        <path d="M 253.8 146.4 C 257.6 148.6, 253.3 151.1, 255.1 153.3" stroke="#2a1813" stroke-width="0.54" opacity="0.56"/>
+        <path d="M 279.8 165.6 C 277.5 169.7, 276.9 173.1, 277.3 173.7" stroke="#2a1813" stroke-width="0.52" opacity="0.50"/>
+        <path d="M 266.3 172.7 C 267.3 176.1, 267.9 175.6, 264.8 178.3" stroke="#492c23" stroke-width="0.57" opacity="0.52"/>
+        <path d="M 291.7 145.4 C 297.1 148.0, 294.0 150.4, 295.9 153.4" stroke="#2a1813" stroke-width="0.47" opacity="0.33"/>
+        <path d="M 311.1 174.2 C 309.0 176.9, 311.9 179.6, 307.5 182.5" stroke="#492c23" stroke-width="0.50" opacity="0.57"/>
+        <path d="M 266.5 143.1 C 265.5 145.1, 266.6 149.0, 263.6 150.7" stroke="#3a221b" stroke-width="0.55" opacity="0.31"/>
+        <path d="M 265.7 165.5 C 266.3 168.6, 269.0 171.9, 269.2 174.3" stroke="#2a1813" stroke-width="0.74" opacity="0.41"/>
+        <path d="M 270.1 150.6 C 269.4 153.7, 270.5 158.4, 271.5 160.9" stroke="#3a221b" stroke-width="0.57" opacity="0.54"/>
+        <path d="M 340.6 138.6 C 344.7 140.6, 339.8 142.3, 343.1 144.4" stroke="#3a221b" stroke-width="0.41" opacity="0.56"/>
+        <path d="M 305.9 164.8 C 306.4 166.5, 309.5 170.3, 305.9 171.8" stroke="#1e100d" stroke-width="0.62" opacity="0.26"/>
+        <path d="M 319.3 133.3 C 322.8 135.3, 318.7 138.0, 323.3 140.7" stroke="#1e100d" stroke-width="0.63" opacity="0.57"/>
+        <path d="M 277.0 165.0 C 274.6 169.0, 281.5 173.7, 279.4 174.7" stroke="#3a221b" stroke-width="0.73" opacity="0.51"/>
+        <path d="M 277.1 151.0 C 278.7 153.9, 278.7 157.1, 275.9 157.2" stroke="#1e100d" stroke-width="0.67" opacity="0.54"/>
+        <path d="M 305.3 169.2 C 308.4 171.5, 309.4 176.1, 307.7 178.1" stroke="#2a1813" stroke-width="0.48" opacity="0.56"/>
+        <path d="M 286.0 159.5 C 283.9 162.9, 283.9 166.2, 282.1 168.7" stroke="#2a1813" stroke-width="0.57" opacity="0.35"/>
+        <path d="M 279.4 154.7 C 281.9 157.0, 283.3 161.0, 279.6 164.1" stroke="#2a1813" stroke-width="0.69" opacity="0.41"/>
+        <path d="M 330.7 132.8 C 330.3 136.3, 329.0 139.4, 332.2 142.1" stroke="#492c23" stroke-width="0.40" opacity="0.49"/>
+        <path d="M 327.8 148.4 C 324.7 151.8, 330.3 153.2, 330.0 156.3" stroke="#1e100d" stroke-width="0.43" opacity="0.42"/>
+        <path d="M 306.1 148.3 C 303.4 151.0, 303.9 151.6, 307.9 153.5" stroke="#2a1813" stroke-width="0.46" opacity="0.29"/>
+        <path d="M 304.2 132.7 C 305.3 133.9, 305.4 137.8, 301.4 137.7" stroke="#1e100d" stroke-width="0.58" opacity="0.27"/>
+        <path d="M 334.5 158.2 C 338.6 160.1, 339.5 164.6, 337.3 165.9" stroke="#3a221b" stroke-width="0.65" opacity="0.25"/>
+        <path d="M 300.4 136.7 C 302.2 138.3, 298.5 141.2, 301.0 143.5" stroke="#1e100d" stroke-width="0.72" opacity="0.55"/>
+        <path d="M 307.6 168.6 C 308.2 170.9, 302.0 173.9, 303.5 175.6" stroke="#2a1813" stroke-width="0.46" opacity="0.45"/>
+        <path d="M 272.5 139.3 C 272.0 142.1, 276.3 146.1, 272.8 148.6" stroke="#3a221b" stroke-width="0.46" opacity="0.29"/>
+        <path d="M 284.4 155.5 C 281.5 158.2, 283.4 162.9, 284.8 165.4" stroke="#3a221b" stroke-width="0.63" opacity="0.36"/>
+        <path d="M 301.4 148.1 C 300.6 150.2, 299.3 152.2, 302.8 154.2" stroke="#492c23" stroke-width="0.55" opacity="0.46"/>
+        <path d="M 294.4 168.8 C 294.0 171.6, 290.2 173.3, 293.7 174.4" stroke="#1e100d" stroke-width="0.57" opacity="0.35"/>
+        <path d="M 305.5 143.3 C 306.9 145.8, 300.4 149.8, 301.1 150.5" stroke="#1e100d" stroke-width="0.47" opacity="0.53"/>
+        <path d="M 291.6 164.3 C 289.5 165.9, 288.1 170.8, 292.1 173.1" stroke="#3a221b" stroke-width="0.60" opacity="0.32"/>
     </g>
+
+    <!-- Scrotum resting gently BEHIND & beneath base of shaft (left side subtly lower!) -->
+    <ellipse cx="292" cy="304" rx="46" ry="44" fill="#5e2e20" opacity="0.24" filter="url(#mBlur10)"/>
+    <path d="M 250 250 C 240 294, 248 346, 272 356 C 284 361, 290 350, 294 340 C 300 348, 314 352, 326 338 C 340 318, 338 282, 328 248 C 316 232, 264 232, 250 250 Z"
+          fill="url(#mScrotum)" filter="url(#mBlur2)"/>
+    <ellipse cx="266" cy="316" rx="12" ry="18" fill="#c68666" opacity="0.26" filter="url(#mBlur5)"/>
+    <ellipse cx="318" cy="306" rx="11" ry="16" fill="#c68666" opacity="0.24" filter="url(#mBlur5)"/>
+
+    <!-- Soft drop shadow cast by shaft onto scrotum -->
+    <path d="M 271 214 L 271 364 C 276 376, 308 376, 313 364 L 313 214 Z" fill="#461e15" opacity="0.28" filter="url(#mBlur5)"/>
+
+    <!-- Penile Shaft descending smoothly from pubic base (y=194 -> y=342) -->
+    <path d="M 271 194 C 268 232, 268 298, 271 344 C 276 352, 308 352, 313 344 C 316 298, 316 232, 313 194 C 306 184, 278 184, 271 194 Z"
+          fill="url(#mShaft)" filter="url(#mBlur1)"/>
+    <path d="M 286 206 L 286 334" stroke="#e4b08e" stroke-width="10" stroke-linecap="round" opacity="0.30" filter="url(#mBlur5)"/>
+    <!-- Soft airbrushed skin bridge blending root seamlessly into mons -->
+    <ellipse cx="292" cy="190" rx="28" ry="14" fill="#c98965" opacity="0.88" filter="url(#mBlur5)"/>
+
+    <!-- Natural Foreskin hood covering the lower head cleanly (tapered soft fold, zero outlines) -->
+    <path d="M 270 338 C 269 362, 274 382, 284 392 C 288 396, 296 396, 300 392 C 310 382, 315 362, 314 338 C 304 330, 280 330, 270 338 Z"
+          fill="url(#mForeskin)" filter="url(#mBlur1)"/>
+    <path d="M 277 350 Q 292 342 307 350" fill="none" stroke="#623225" stroke-width="2.2" opacity="0.30" filter="url(#mBlur2)"/>
+    <ellipse cx="292" cy="389" rx="6.2" ry="4.2" fill="#70363e" opacity="0.60" filter="url(#mBlur1)"/>
+    <ellipse cx="288" cy="366" rx="7" ry="11" fill="#dfa988" opacity="0.30" filter="url(#mBlur5)"/>
   </g>
 
-  <!-- ══ RIGHT CARD: CIRCUMCISED (HEAD EXPOSED) ══ -->
-  <g transform="translate(442, 78)">
-    <rect width="388" height="360" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <rect x="16" y="14" width="214" height="24" rx="12" fill="#ffe4ee" stroke="#18121f" stroke-width="1.2"/>
-    <text x="28" y="30" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="800" fill="#c91854" letter-spacing="0.6">CIRCUMCISED (HEAD VISIBLE)</text>
-
-    <g transform="translate(132, 198)">
-      <ellipse cx="0" cy="4" rx="68" ry="118" fill="#e6cab8" opacity="0.45" filter="url(#mSoft)"/>
-      <!-- Scrotum -->
-      <path d="M -38 26 C -48 64, -36 106, -12 108 C -2 108, 2 98, 4 92 C 7 100, 14 114, 24 112 C 44 108, 48 66, 36 26 Z"
-            fill="url(#mScrotum2)" stroke="#3e2118" stroke-width="1.5" filter="url(#mEdge)"/>
-      <path d="M -22 68 Q -12 74 -4 70 M 8 76 Q 18 82 28 74" fill="none" stroke="#3e2118" stroke-width="1" opacity="0.38" stroke-linecap="round"/>
-
-      <!-- Shaft -->
-      <path d="M -22 32 L -22 -52 L 22 -52 L 22 32 C 11 42, -11 42, -22 32 Z"
-            fill="url(#mShaft2)" stroke="#4c2a20" stroke-width="1.6" filter="url(#mEdge)"/>
-      <!-- Exposed smooth rounded head (glans) -->
-      <path d="M -26 -50 C -28 -78, -16 -100, 0 -100 C 16 -100, 28 -78, 26 -50 C 16 -44, -16 -44, -26 -50 Z"
-            fill="url(#mGlans2)" stroke="#4c202a" stroke-width="1.6" filter="url(#mEdge)"/>
-      <!-- Gentle highlight on glans -->
-      <ellipse cx="-6" cy="-76" rx="4.5" ry="9" fill="#e2a6ae" opacity="0.32"/>
-      <!-- Soft sensitive ridge indicator right beneath head (frenulum/corona) -->
-      <path d="M -25 -49 Q 0 -41 25 -49" fill="none" stroke="#ff3d7f" stroke-width="1.8" stroke-dasharray="3.5 3" opacity="0.8"/>
-      <g stroke="#3a2019" stroke-width="1" fill="none" opacity="0.4" stroke-linecap="round">
-        <path d="M -36 18 Q -32 25 -38 30"/><path d="M 36 18 Q 40 25 34 30"/>
-      </g>
+  <!-- ══ RIGHT STUDY: CIRCUMCISED (Natural front view: pubic base at TOP, visible glans at BOTTOM) ══ -->
+  <g id="male-circ">
+    <g mask="url(#mMaskR)">
+      <rect x="446" y="100" width="244" height="365" fill="url(#mPelvis)"/>
+      <ellipse cx="508" cy="300" rx="34" ry="86" fill="#eab997" opacity="0.34" filter="url(#mBlur10)"/>
+      <ellipse cx="628" cy="300" rx="34" ry="86" fill="#eab997" opacity="0.34" filter="url(#mBlur10)"/>
+      <path d="M 520 218 C 510 274, 510 344, 524 402" fill="none" stroke="#854a36" stroke-width="14" opacity="0.30" filter="url(#mBlur10)"/>
+      <path d="M 616 218 C 626 274, 626 344, 612 402" fill="none" stroke="#854a36" stroke-width="14" opacity="0.30" filter="url(#mBlur10)"/>
+      <path d="M 568 372 L 568 448" stroke="#6c3928" stroke-width="18" opacity="0.36" filter="url(#mBlur10)"/>
     </g>
 
-    <g font-family="'Plus Jakarta Sans', system-ui, sans-serif">
-      <line x1="158" y1="118" x2="214" y2="118" stroke="#c91854" stroke-width="1.5" stroke-dasharray="3 3"/>
-      <circle cx="158" cy="118" r="3.6" fill="#ff3d7f" stroke="#18121f" stroke-width="1.1"/>
-      <text x="220" y="114" font-size="12.5" font-weight="700" fill="#c91854">Head (Glans)</text>
-      <text x="220" y="130" font-size="10.8" fill="#5c4e68">Most sensitive spot—use</text>
-      <text x="220" y="144" font-size="10.8" fill="#5c4e68">lube &amp; light touch, never</text>
-      <text x="220" y="158" font-size="10.8" fill="#5c4e68">rub hard while dry!</text>
-
-      <line x1="157" y1="152" x2="214" y2="192" stroke="#6135c9" stroke-width="1.4" stroke-dasharray="3 3"/>
-      <circle cx="157" cy="152" r="3.4" fill="#9b6bff" stroke="#18121f" stroke-width="1.1"/>
-      <text x="220" y="192" font-size="12.5" font-weight="700" fill="#6135c9">Ridge &amp; underside</text>
-      <text x="220" y="208" font-size="10.8" fill="#5c4e68">Right under the head is</text>
-      <text x="220" y="222" font-size="10.8" fill="#5c4e68">packed with nerve endings</text>
-
-      <text x="220" y="268" font-size="12.5" font-weight="700" fill="#18121f">Size &amp; Curve Reality</text>
-      <text x="220" y="284" font-size="10.8" fill="#5c4e68">Average erect length is</text>
-      <text x="220" y="298" font-size="10.8" fill="#5c4e68">~5–5.5 in. Slight curves &amp;</text>
-      <text x="220" y="312" font-size="10.8" fill="#5c4e68">darker skin are normal.</text>
+    <!-- Natural soft pubic hair at TOP mons / base -->
+    <ellipse cx="568" cy="162" rx="48" ry="20" fill="#47281e" opacity="0.16" filter="url(#mBlur10)"/>
+    <g fill="none" stroke-linecap="round">
+        <path d="M 582.1 154.4 C 583.6 157.2, 576.0 158.8, 577.9 161.8" stroke="#2a1813" stroke-width="0.43" opacity="0.38"/>
+        <path d="M 568.6 152.3 C 566.4 154.2, 564.9 159.9, 565.6 161.9" stroke="#2a1813" stroke-width="0.45" opacity="0.58"/>
+        <path d="M 584.8 139.0 C 584.1 142.3, 582.6 144.8, 580.5 148.3" stroke="#1e100d" stroke-width="0.73" opacity="0.32"/>
+        <path d="M 573.7 145.7 C 570.0 148.4, 574.5 148.2, 572.3 151.1" stroke="#3a221b" stroke-width="0.47" opacity="0.47"/>
+        <path d="M 529.6 159.6 C 528.6 161.4, 525.0 163.2, 528.8 164.6" stroke="#1e100d" stroke-width="0.66" opacity="0.35"/>
+        <path d="M 533.9 165.7 C 536.3 168.3, 534.9 170.9, 534.8 174.6" stroke="#3a221b" stroke-width="0.44" opacity="0.45"/>
+        <path d="M 569.7 162.0 C 565.6 164.5, 565.9 168.6, 568.7 172.4" stroke="#3a221b" stroke-width="0.56" opacity="0.50"/>
+        <path d="M 611.0 145.5 C 608.5 146.6, 607.0 148.5, 608.5 151.0" stroke="#3a221b" stroke-width="0.43" opacity="0.30"/>
+        <path d="M 560.7 137.1 C 558.7 139.8, 562.8 141.6, 559.6 142.2" stroke="#3a221b" stroke-width="0.70" opacity="0.27"/>
+        <path d="M 530.7 170.5 C 532.6 172.1, 532.0 175.4, 530.8 178.0" stroke="#492c23" stroke-width="0.58" opacity="0.53"/>
+        <path d="M 603.4 142.6 C 602.1 143.6, 601.7 146.4, 600.3 147.3" stroke="#2a1813" stroke-width="0.47" opacity="0.35"/>
+        <path d="M 569.1 154.6 C 572.8 156.8, 566.4 161.1, 570.8 164.7" stroke="#492c23" stroke-width="0.67" opacity="0.46"/>
+        <path d="M 545.6 161.1 C 542.6 163.7, 542.4 168.8, 542.6 170.0" stroke="#1e100d" stroke-width="0.50" opacity="0.49"/>
+        <path d="M 565.5 148.0 C 566.9 149.6, 567.8 154.2, 569.5 154.8" stroke="#3a221b" stroke-width="0.64" opacity="0.53"/>
+        <path d="M 559.2 160.5 C 557.8 164.8, 562.0 168.6, 562.1 170.3" stroke="#3a221b" stroke-width="0.59" opacity="0.41"/>
+        <path d="M 557.5 136.1 C 553.5 138.7, 554.3 143.6, 555.1 145.4" stroke="#492c23" stroke-width="0.61" opacity="0.30"/>
+        <path d="M 569.3 164.2 C 569.2 165.8, 568.5 170.3, 569.5 172.8" stroke="#2a1813" stroke-width="0.49" opacity="0.54"/>
+        <path d="M 578.0 162.7 C 574.6 164.7, 576.2 170.2, 575.3 171.0" stroke="#2a1813" stroke-width="0.73" opacity="0.55"/>
+        <path d="M 527.3 162.6 C 527.4 165.9, 525.0 167.6, 524.3 169.1" stroke="#3a221b" stroke-width="0.42" opacity="0.29"/>
+        <path d="M 577.4 140.3 C 574.5 144.4, 577.1 147.5, 578.3 148.2" stroke="#3a221b" stroke-width="0.48" opacity="0.42"/>
+        <path d="M 603.3 166.8 C 601.4 169.0, 604.6 171.3, 606.5 172.9" stroke="#1e100d" stroke-width="0.72" opacity="0.50"/>
+        <path d="M 530.0 143.4 C 531.5 147.6, 530.4 151.7, 532.5 153.0" stroke="#492c23" stroke-width="0.42" opacity="0.40"/>
+        <path d="M 557.4 151.5 C 559.9 152.5, 554.3 156.9, 554.9 157.3" stroke="#3a221b" stroke-width="0.62" opacity="0.54"/>
+        <path d="M 541.0 133.5 C 537.9 135.8, 537.7 138.0, 540.0 139.9" stroke="#3a221b" stroke-width="0.61" opacity="0.38"/>
+        <path d="M 597.6 145.9 C 597.0 148.3, 603.0 152.3, 601.7 153.1" stroke="#2a1813" stroke-width="0.49" opacity="0.57"/>
+        <path d="M 608.5 133.3 C 605.7 134.4, 608.9 137.9, 608.2 138.5" stroke="#2a1813" stroke-width="0.58" opacity="0.54"/>
+        <path d="M 600.2 142.8 C 600.0 146.1, 596.6 146.7, 598.6 149.1" stroke="#2a1813" stroke-width="0.72" opacity="0.50"/>
+        <path d="M 546.1 152.9 C 546.3 155.9, 550.3 158.4, 547.3 158.2" stroke="#492c23" stroke-width="0.69" opacity="0.26"/>
+        <path d="M 537.6 165.2 C 538.9 165.7, 543.2 167.8, 540.9 170.2" stroke="#492c23" stroke-width="0.48" opacity="0.29"/>
+        <path d="M 591.5 171.5 C 587.5 173.1, 586.2 177.6, 588.3 179.8" stroke="#2a1813" stroke-width="0.65" opacity="0.51"/>
+        <path d="M 550.7 160.3 C 553.3 163.1, 554.1 167.9, 551.4 169.7" stroke="#492c23" stroke-width="0.72" opacity="0.47"/>
+        <path d="M 565.9 142.5 C 566.2 144.2, 565.8 147.7, 565.2 148.7" stroke="#1e100d" stroke-width="0.69" opacity="0.50"/>
+        <path d="M 581.7 152.6 C 579.2 155.8, 584.8 157.6, 584.1 160.8" stroke="#1e100d" stroke-width="0.69" opacity="0.49"/>
+        <path d="M 559.7 138.7 C 556.1 140.1, 559.8 143.1, 557.0 143.3" stroke="#492c23" stroke-width="0.67" opacity="0.41"/>
+        <path d="M 551.8 158.4 C 550.6 160.6, 549.8 161.4, 551.9 163.7" stroke="#2a1813" stroke-width="0.53" opacity="0.32"/>
+        <path d="M 559.9 160.9 C 562.1 164.2, 554.2 167.3, 557.1 170.7" stroke="#1e100d" stroke-width="0.61" opacity="0.31"/>
+        <path d="M 549.4 143.1 C 552.1 146.7, 552.3 148.1, 550.9 150.7" stroke="#1e100d" stroke-width="0.56" opacity="0.43"/>
+        <path d="M 547.6 133.8 C 542.9 136.4, 547.7 140.7, 545.2 141.4" stroke="#3a221b" stroke-width="0.41" opacity="0.26"/>
+        <path d="M 608.4 159.0 C 607.3 161.8, 608.6 166.0, 609.4 167.4" stroke="#2a1813" stroke-width="0.69" opacity="0.24"/>
+        <path d="M 572.7 163.7 C 572.1 166.6, 572.5 166.9, 576.1 169.0" stroke="#3a221b" stroke-width="0.65" opacity="0.40"/>
+        <path d="M 555.0 171.2 C 558.8 172.2, 557.5 174.9, 556.4 176.4" stroke="#492c23" stroke-width="0.41" opacity="0.47"/>
+        <path d="M 598.4 137.5 C 597.8 139.9, 604.0 141.6, 601.6 143.9" stroke="#492c23" stroke-width="0.49" opacity="0.41"/>
+        <path d="M 521.5 149.9 C 519.9 152.9, 518.7 154.3, 519.7 155.9" stroke="#3a221b" stroke-width="0.67" opacity="0.55"/>
+        <path d="M 566.7 172.8 C 569.5 177.0, 566.8 180.8, 564.3 181.6" stroke="#1e100d" stroke-width="0.50" opacity="0.54"/>
+        <path d="M 542.2 168.7 C 542.0 170.3, 543.8 175.8, 541.9 176.2" stroke="#2a1813" stroke-width="0.72" opacity="0.33"/>
+        <path d="M 583.8 156.3 C 587.7 158.0, 582.0 159.8, 586.1 160.8" stroke="#492c23" stroke-width="0.68" opacity="0.56"/>
+        <path d="M 591.6 151.4 C 592.0 154.0, 586.4 157.4, 588.3 160.2" stroke="#1e100d" stroke-width="0.60" opacity="0.44"/>
+        <path d="M 554.9 150.6 C 555.5 153.5, 558.3 159.2, 555.1 160.9" stroke="#2a1813" stroke-width="0.45" opacity="0.34"/>
+        <path d="M 562.1 149.0 C 563.1 149.6, 559.0 153.2, 560.5 153.9" stroke="#3a221b" stroke-width="0.70" opacity="0.28"/>
+        <path d="M 546.1 175.7 C 549.4 177.6, 548.0 180.8, 549.5 183.6" stroke="#492c23" stroke-width="0.71" opacity="0.48"/>
+        <path d="M 552.5 154.6 C 553.5 158.9, 550.1 161.6, 552.3 162.6" stroke="#3a221b" stroke-width="0.49" opacity="0.57"/>
+        <path d="M 545.1 167.3 C 541.5 171.6, 542.3 174.2, 545.3 177.1" stroke="#2a1813" stroke-width="0.41" opacity="0.41"/>
+        <path d="M 548.6 165.7 C 553.4 168.0, 554.3 172.6, 552.5 173.3" stroke="#2a1813" stroke-width="0.43" opacity="0.54"/>
+        <path d="M 524.6 149.4 C 521.7 153.4, 524.2 155.6, 524.4 159.3" stroke="#3a221b" stroke-width="0.68" opacity="0.53"/>
+        <path d="M 588.2 150.3 C 589.6 153.6, 591.6 156.6, 588.8 158.4" stroke="#2a1813" stroke-width="0.51" opacity="0.30"/>
+        <path d="M 569.9 175.6 C 568.8 178.6, 563.2 181.1, 565.6 183.5" stroke="#3a221b" stroke-width="0.44" opacity="0.50"/>
+        <path d="M 563.3 167.0 C 559.8 170.1, 561.8 171.9, 560.1 171.9" stroke="#2a1813" stroke-width="0.57" opacity="0.55"/>
+        <path d="M 581.1 133.8 C 583.4 134.7, 580.3 137.8, 582.7 140.4" stroke="#3a221b" stroke-width="0.56" opacity="0.50"/>
+        <path d="M 579.9 142.6 C 579.8 146.3, 572.3 148.6, 574.7 150.5" stroke="#2a1813" stroke-width="0.43" opacity="0.54"/>
+        <path d="M 585.5 162.7 C 583.0 165.2, 583.0 167.9, 587.2 169.0" stroke="#2a1813" stroke-width="0.69" opacity="0.56"/>
+        <path d="M 559.1 159.3 C 559.4 161.8, 555.5 162.2, 556.5 164.6" stroke="#3a221b" stroke-width="0.46" opacity="0.37"/>
+        <path d="M 580.0 148.4 C 582.7 150.6, 582.7 153.5, 580.0 154.4" stroke="#2a1813" stroke-width="0.72" opacity="0.43"/>
+        <path d="M 594.6 159.2 C 595.4 161.4, 593.5 162.9, 596.4 165.6" stroke="#492c23" stroke-width="0.41" opacity="0.35"/>
+        <path d="M 546.4 174.8 C 550.6 177.0, 550.1 180.2, 550.4 181.0" stroke="#3a221b" stroke-width="0.70" opacity="0.26"/>
+        <path d="M 595.5 141.6 C 593.7 145.0, 595.7 146.3, 592.7 149.5" stroke="#3a221b" stroke-width="0.72" opacity="0.56"/>
+        <path d="M 593.2 134.0 C 591.0 135.8, 593.6 139.8, 594.6 141.7" stroke="#3a221b" stroke-width="0.69" opacity="0.51"/>
+        <path d="M 559.5 153.8 C 558.1 155.2, 556.5 160.1, 557.0 161.5" stroke="#2a1813" stroke-width="0.58" opacity="0.24"/>
+        <path d="M 553.0 157.1 C 550.4 161.1, 552.2 161.9, 551.1 164.6" stroke="#2a1813" stroke-width="0.56" opacity="0.35"/>
+        <path d="M 597.0 170.6 C 600.6 174.9, 595.2 177.5, 599.2 178.8" stroke="#2a1813" stroke-width="0.72" opacity="0.53"/>
+        <path d="M 547.3 163.2 C 545.2 167.0, 545.7 171.2, 547.8 171.9" stroke="#2a1813" stroke-width="0.45" opacity="0.36"/>
+        <path d="M 576.7 157.3 C 579.2 158.0, 572.7 161.0, 575.5 162.4" stroke="#3a221b" stroke-width="0.50" opacity="0.31"/>
+        <path d="M 576.2 175.7 C 574.1 178.7, 574.5 181.6, 576.8 181.6" stroke="#1e100d" stroke-width="0.45" opacity="0.55"/>
+        <path d="M 582.3 165.4 C 586.0 169.6, 586.8 171.0, 582.9 174.2" stroke="#492c23" stroke-width="0.64" opacity="0.42"/>
+        <path d="M 568.1 175.7 C 563.9 176.8, 565.3 179.0, 565.3 181.3" stroke="#3a221b" stroke-width="0.71" opacity="0.38"/>
+        <path d="M 539.7 164.7 C 537.9 165.3, 541.4 168.9, 542.2 169.4" stroke="#3a221b" stroke-width="0.50" opacity="0.55"/>
+        <path d="M 568.3 134.5 C 565.1 137.2, 566.9 137.9, 567.2 139.7" stroke="#492c23" stroke-width="0.72" opacity="0.42"/>
+        <path d="M 589.5 135.0 C 585.6 137.8, 585.6 138.5, 588.0 141.4" stroke="#492c23" stroke-width="0.58" opacity="0.55"/>
+        <path d="M 595.9 153.0 C 593.6 156.6, 595.8 158.7, 599.2 159.1" stroke="#3a221b" stroke-width="0.57" opacity="0.27"/>
+        <path d="M 595.8 173.1 C 598.4 174.4, 595.6 178.8, 598.4 179.2" stroke="#492c23" stroke-width="0.56" opacity="0.33"/>
+        <path d="M 584.8 132.1 C 581.9 134.7, 587.8 136.9, 584.8 140.0" stroke="#2a1813" stroke-width="0.51" opacity="0.47"/>
     </g>
+
+    <!-- Scrotum resting behind base -->
+    <ellipse cx="568" cy="304" rx="46" ry="44" fill="#5e2e20" opacity="0.24" filter="url(#mBlur10)"/>
+    <path d="M 526 250 C 516 294, 524 346, 548 356 C 560 361, 566 350, 570 340 C 576 348, 590 352, 602 338 C 616 318, 614 282, 604 248 C 592 232, 540 232, 526 250 Z"
+          fill="url(#mScrotum)" filter="url(#mBlur2)"/>
+    <ellipse cx="542" cy="316" rx="12" ry="18" fill="#c68666" opacity="0.26" filter="url(#mBlur5)"/>
+    <ellipse cx="594" cy="306" rx="11" ry="16" fill="#c68666" opacity="0.24" filter="url(#mBlur5)"/>
+
+    <!-- Soft drop shadow cast by shaft -->
+    <path d="M 547 214 L 547 364 C 552 376, 584 376, 589 364 L 589 214 Z" fill="#461e15" opacity="0.28" filter="url(#mBlur5)"/>
+
+    <!-- Shaft -->
+    <path d="M 547 194 C 544 232, 544 296, 547 338 C 552 346, 584 346, 589 338 C 592 296, 592 232, 589 194 C 582 184, 554 184, 547 194 Z"
+          fill="url(#mShaft)" filter="url(#mBlur1)"/>
+    <path d="M 562 206 L 562 330" stroke="#e4b08e" stroke-width="10" stroke-linecap="round" opacity="0.30" filter="url(#mBlur5)"/>
+    <!-- Soft airbrushed skin bridge blending root seamlessly into mons -->
+    <ellipse cx="568" cy="190" rx="28" ry="14" fill="#c98965" opacity="0.88" filter="url(#mBlur5)"/>
+
+    <!-- Soft recessed shadow right above coronal ridge -->
+    <path d="M 544 336 Q 568 326 592 336" fill="none" stroke="#4f1e24" stroke-width="4.5" opacity="0.40" filter="url(#mBlur2)"/>
+
+    <!-- Visible smooth rounded Head (Glans) & Coronal Ridge at bottom tip -->
+    <path d="M 543 338 C 541 366, 550 392, 568 392 C 586 392, 595 366, 593 338 C 585 330, 551 330, 543 338 Z"
+          fill="url(#mGlans)" filter="url(#mBlur1)"/>
+    <ellipse cx="562" cy="366" rx="7.5" ry="12" fill="#ebb5ba" opacity="0.40" filter="url(#mBlur2)"/>
+    <ellipse cx="568" cy="384" rx="1.6" ry="3.5" fill="#4c1b24" opacity="0.62" filter="url(#mBlur1)"/>
+  </g>
+
+  <!-- ══ QUIET HAIRLINE LABELS (CLEANLY POINTING TO EVERY REAL LANDMARK!) ══ -->
+  <g font-family="'Plus Jakarta Sans', system-ui, sans-serif">
+    <!-- Left Column -->
+    <line x1="184" y1="246" x2="270" y2="246" stroke="#3b2f3e" stroke-width="0.85" opacity="0.72"/>
+    <circle cx="270" cy="246" r="2.2" fill="#3b2f3e"/>
+    <text x="174" y="242" text-anchor="end" font-size="13" font-weight="700" fill="#18121f">Shaft</text>
+    <text x="174" y="258" text-anchor="end" font-size="10.8" fill="#5c4e68">Fills with blood during</text>
+    <text x="174" y="272" text-anchor="end" font-size="10.8" fill="#5c4e68">arousal (no bone inside!)</text>
+
+    <line x1="184" y1="316" x2="254" y2="316" stroke="#3b2f3e" stroke-width="0.85" opacity="0.72"/>
+    <circle cx="254" cy="316" r="2.2" fill="#3b2f3e"/>
+    <text x="174" y="312" text-anchor="end" font-size="13" font-weight="700" fill="#18121f">Scrotum &amp; Testicles</text>
+    <text x="174" y="328" text-anchor="end" font-size="10.8" fill="#5c4e68">Super delicate—gentle</text>
+    <text x="174" y="342" text-anchor="end" font-size="10.8" fill="#5c4e68">touch only! One side</text>
+    <text x="174" y="356" text-anchor="end" font-size="10.8" fill="#5c4e68">hanging lower is normal.</text>
+
+    <line x1="184" y1="396" x2="276" y2="374" stroke="#1668b8" stroke-width="0.95" opacity="0.82"/>
+    <circle cx="276" cy="374" r="2.3" fill="#1668b8"/>
+    <text x="174" y="392" text-anchor="end" font-size="13" font-weight="700" fill="#1668b8">Foreskin</text>
+    <text x="174" y="408" text-anchor="end" font-size="10.8" fill="#5c4e68">Soft hood of skin that</text>
+    <text x="174" y="422" text-anchor="end" font-size="10.8" fill="#5c4e68">rolls back gently when</text>
+    <text x="174" y="436" text-anchor="end" font-size="10.8" fill="#5c4e68">aroused—never yank!</text>
+
+    <!-- Right Column -->
+    <rect x="684" y="138" width="154" height="86" rx="14" fill="#fff7eb" stroke="#e4cfb7" stroke-width="1.3"/>
+    <text x="696" y="159" font-size="11.2" font-weight="800" fill="#a85e00">Size &amp; Curve Reality</text>
+    <text x="696" y="176" font-size="10.4" fill="#4c3e58">Average erect length is</text>
+    <text x="696" y="190" font-size="10.4" fill="#4c3e58">~5–5.5 in (13–14 cm).</text>
+    <text x="696" y="204" font-size="10.4" fill="#4c3e58">Gentle curves are normal!</text>
+
+    <line x1="592" y1="336" x2="676" y2="294" stroke="#3b2f3e" stroke-width="0.85" opacity="0.72"/>
+    <circle cx="592" cy="336" r="2.2" fill="#3b2f3e"/>
+    <text x="686" y="290" text-anchor="start" font-size="13" font-weight="700" fill="#18121f">Ridge &amp; underside</text>
+    <text x="686" y="306" text-anchor="start" font-size="10.8" fill="#5c4e68">Right around the rim is</text>
+    <text x="686" y="320" text-anchor="start" font-size="10.8" fill="#5c4e68">packed with nerve endings</text>
+
+    <line x1="590" y1="370" x2="676" y2="386" stroke="#b5174d" stroke-width="0.95" opacity="0.82"/>
+    <circle cx="590" cy="370" r="2.3" fill="#b5174d"/>
+    <text x="686" y="382" text-anchor="start" font-size="13" font-weight="700" fill="#b5174d">Head (Glans)</text>
+    <text x="686" y="398" text-anchor="start" font-size="10.8" fill="#5c4e68">Most sensitive spot—use</text>
+    <text x="686" y="412" text-anchor="start" font-size="10.8" fill="#5c4e68">lube &amp; light touch, never</text>
+    <text x="686" y="426" text-anchor="start" font-size="10.8" fill="#5c4e68">rub hard while dry!</text>
   </g>
 
   <rect width="860" height="520" filter="url(#mGrain)" rx="18" pointer-events="none"/>
-
-  <!-- Bottom grounding pill -->
-  <rect x="38" y="458" width="784" height="38" rx="19" fill="#fff1cc" stroke="#18121f" stroke-width="1.5"/>
-  <text x="430" y="481" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#18121f">✦ Quick note: If an uncircumcised foreskin hurts or won’t pull back gently (phimosis), never force it—a urologist fixes it easily.</text>
+  <text x="430" y="494" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-style="italic" font-size="12.6" fill="#766682">✦ Soft lineless anatomical plate · Real bodies vary widely in tone, curve, foreskin &amp; size—never compare against porn.</text>
 </svg>

@@ -1,159 +1,381 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 660" width="860" height="660" role="img" aria-labelledby="bgal-title bgal-desc">
-  <title id="bgal-title">Real Indian Breasts — A Calm Watercolour Gallery</title>
-  <desc id="bgal-desc">Six dignified, non-explicit hand-painted watercolour studies on warm Indian skin tones celebrating normal breast diversity: natural asymmetry where one breast is bigger, darker brown and plum areolas with bumpy Montgomery glands, natural stretch marks and subtle veins, relaxed softer shapes, small and athletic chests with flat or inverted nipples, and natural hair around the areola.</desc>
-
+  <title id="bgal-title">Real Indian Breasts — Soft Lifelike Gallery</title>
+  <desc id="bgal-desc">Six soft lineless airbrush studies celebrating real Indian breast diversity: natural asymmetry where one breast is bigger, darker areolas with Montgomery bumps, stretch marks and faint veins, soft natural gravity slope, small chests with flat or inverted nipples, and wide-set breasts with nipple hair.</desc>
   <defs>
-    <filter id="bgEdge" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.032" numOctaves="3" seed="52" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.1" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="bBlur12" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="bBlur8" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="7.5"/></filter>
+    <filter id="bBlur6" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="5.5"/></filter>
+    <filter id="bBlur4" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="3.8"/></filter>
+    <filter id="bBlur2" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="2.0"/></filter>
+    <filter id="bBlur1" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="0.9"/></filter>
+    <filter id="bGrain" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="31" result="n"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.36  0 0 0 0 0.22  0 0 0 0 0.16  0 0 0 0.028 0"/>
     </filter>
-    <filter id="bgSoft" x="-12%" y="-12%" width="124%" height="124%">
-      <feGaussianBlur stdDeviation="2.8"/>
-    </filter>
-    <filter id="bgGrain" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.44  0 0 0 0 0.30  0 0 0 0 0.24  0 0 0 0.033 0"/>
-    </filter>
-
-    <linearGradient id="bs1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f0ccb0"/><stop offset="100%" stop-color="#d49e7c"/></linearGradient>
-    <linearGradient id="bs2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#a86d52"/><stop offset="100%" stop-color="#754330"/></linearGradient>
-    <linearGradient id="bs3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#e3b695"/><stop offset="100%" stop-color="#bd8463"/></linearGradient>
-    <linearGradient id="bs4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#cf9674"/><stop offset="100%" stop-color="#a2684b"/></linearGradient>
-    <linearGradient id="bs5" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#eabfa0"/><stop offset="100%" stop-color="#c68e6c"/></linearGradient>
-    <linearGradient id="bs6" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#be8362"/><stop offset="100%" stop-color="#8b533c"/></linearGradient>
+    <mask id="bMask0" maskUnits="userSpaceOnUse" x="26" y="84" width="256" height="184">
+      <rect x="26" y="84" width="256" height="184" fill="black"/>
+      <ellipse cx="154.0" cy="180.0" rx="94" ry="70" fill="white" filter="url(#bBlur12)"/>
+    </mask>
+    <radialGradient id="bAreola0" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#6a3a2d" stop-opacity="0.92"/>
+      <stop offset="72%" stop-color="#6a3a2d" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#d49873" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="bMask1" maskUnits="userSpaceOnUse" x="302" y="84" width="256" height="184">
+      <rect x="302" y="84" width="256" height="184" fill="black"/>
+      <ellipse cx="430.0" cy="180.0" rx="94" ry="70" fill="white" filter="url(#bBlur12)"/>
+    </mask>
+    <radialGradient id="bAreola1" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#45211a" stop-opacity="0.92"/>
+      <stop offset="72%" stop-color="#45211a" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#9d6248" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="bMask2" maskUnits="userSpaceOnUse" x="578" y="84" width="256" height="184">
+      <rect x="578" y="84" width="256" height="184" fill="black"/>
+      <ellipse cx="706.0" cy="180.0" rx="94" ry="70" fill="white" filter="url(#bBlur12)"/>
+    </mask>
+    <radialGradient id="bAreola2" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#6e3e33" stop-opacity="0.92"/>
+      <stop offset="72%" stop-color="#6e3e33" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#ce916b" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="bMask3" maskUnits="userSpaceOnUse" x="26" y="354" width="256" height="184">
+      <rect x="26" y="354" width="256" height="184" fill="black"/>
+      <ellipse cx="154.0" cy="450.0" rx="94" ry="70" fill="white" filter="url(#bBlur12)"/>
+    </mask>
+    <radialGradient id="bAreola3" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#5e3127" stop-opacity="0.92"/>
+      <stop offset="72%" stop-color="#5e3127" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#bf7f5b" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="bMask4" maskUnits="userSpaceOnUse" x="302" y="354" width="256" height="184">
+      <rect x="302" y="354" width="256" height="184" fill="black"/>
+      <ellipse cx="430.0" cy="450.0" rx="94" ry="70" fill="white" filter="url(#bBlur12)"/>
+    </mask>
+    <radialGradient id="bAreola4" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#7a473a" stop-opacity="0.92"/>
+      <stop offset="72%" stop-color="#7a473a" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#cf936e" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="bMask5" maskUnits="userSpaceOnUse" x="578" y="354" width="256" height="184">
+      <rect x="578" y="354" width="256" height="184" fill="black"/>
+      <ellipse cx="706.0" cy="450.0" rx="94" ry="70" fill="white" filter="url(#bBlur12)"/>
+    </mask>
+    <radialGradient id="bAreola5" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#562d24" stop-opacity="0.92"/>
+      <stop offset="72%" stop-color="#562d24" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#b27351" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
   <rect width="860" height="660" fill="#fffcf6" rx="18"/>
 
-  <!-- Header -->
-  <text x="430" y="38" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19.5" font-weight="600" fill="#18121f">Real Indian Breasts — A Calm Watercolour Gallery</text>
-  <text x="430" y="60" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.4" fill="#5c4e68">Sisters, not twins! Asymmetry, darker areolas, stretch marks, little bumps &amp; soft slopes are all 100% normal human bodies</text>
+  <text x="430" y="38" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19.5" font-weight="600" fill="#18121f">Real Indian Breasts — A Soft Lifelike Gallery</text>
+  <text x="430" y="59" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.2" fill="#5c4e68">Sisters, not twins! Asymmetry, darker areolas, stretch marks, little bumps &amp; soft slopes are all 100% normal human bodies</text>
 
-  <!-- ══ PORTRAIT 1: Natural Asymmetry (One Bigger!) ══ -->
-  <g transform="translate(28, 82)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="104" rx="88" ry="62" fill="#f3dcd0" opacity="0.52" filter="url(#bgSoft)"/>
-    <g transform="translate(127, 108)" filter="url(#bgEdge)">
-      <!-- Torso contour -->
-      <path d="M -72 -46 L -74 56 L 74 56 L 72 -46 Z" fill="url(#bs1)" opacity="0.35"/>
-      <!-- Left breast (visibly fuller/lower—completely normal!) -->
-      <path d="M -66 -20 C -72 18, -56 46, -26 46 C -4 46, -2 22, -4 -14" fill="url(#bs1)" stroke="#6c4539" stroke-width="1.7" stroke-linecap="round"/>
-      <circle cx="-32" cy="16" r="14" fill="#8d504c" opacity="0.88"/>
-      <circle cx="-32" cy="16" r="4.5" fill="#6d3735"/>
-      <!-- Right breast (visibly smaller/higher) -->
-      <path d="M 6 -16 C 4 14, 14 34, 36 34 C 58 34, 68 12, 62 -20" fill="url(#bs1)" stroke="#6c4539" stroke-width="1.7" stroke-linecap="round"/>
-      <circle cx="36" cy="10" r="12" fill="#8d504c" opacity="0.88"/>
-      <circle cx="36" cy="10" r="4" fill="#6d3735"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">One visibly bigger</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Up to a full cup difference is super</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">common—fit your bra to the larger side!</text>
-  </g>
+    <!-- Breast Portrait 1: One visibly bigger -->
+    <g>
+      <rect x="26" y="84" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#bMask0)">
+        <!-- Soft Indian torso & shoulders backdrop -->
+        <rect x="26" y="84" width="256" height="184" fill="#d49873"/>
+        <!-- Subtle collarbone shadows & warm upper-chest light -->
+        <path d="M 88.0 134.0 Q 122.0 142.0 148.0 138.0" fill="none" stroke="#95593f" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <path d="M 220.0 134.0 Q 186.0 142.0 160.0 138.0" fill="none" stroke="#95593f" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <ellipse cx="154.0" cy="154.0" rx="54" ry="18" fill="#eabfa0" opacity="0.34" filter="url(#bBlur8)"/>
+        <!-- Soft side ribcage shading -->
+        <ellipse cx="68.0" cy="196.0" rx="20" ry="62" fill="#95593f" opacity="0.30" filter="url(#bBlur12)"/>
+        <ellipse cx="240.0" cy="196.0" rx="20" ry="62" fill="#95593f" opacity="0.30" filter="url(#bBlur12)"/>
 
-  <!-- ══ PORTRAIT 2: Darker Brown/Plum Areolas & Montgomery Bumps ══ -->
-  <g transform="translate(303, 82)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="104" rx="88" ry="62" fill="#e6cab8" opacity="0.5" filter="url(#bgSoft)"/>
-    <g transform="translate(127, 108)" filter="url(#bgEdge)">
-      <path d="M -72 -46 L -74 56 L 74 56 L 72 -46 Z" fill="url(#bs2)" opacity="0.32"/>
-      <path d="M -68 -20 C -72 20, -54 44, -28 44 C -4 44, -2 18, -4 -16" fill="url(#bs2)" stroke="#3e2118" stroke-width="1.7" stroke-linecap="round"/>
-      <circle cx="-34" cy="14" r="17" fill="#472226" opacity="0.92"/>
-      <circle cx="-34" cy="14" r="5" fill="#32151a"/>
-      <!-- Tiny harmless Montgomery gland bumps around areola -->
-      <g fill="#6b383d"><circle cx="-44" cy="8" r="1.4"/><circle cx="-25" cy="6" r="1.3"/><circle cx="-41" cy="24" r="1.3"/><circle cx="-24" cy="21" r="1.4"/></g>
-      <path d="M 4 -16 C 2 18, 4 44, 28 44 C 54 44, 72 20, 68 -20" fill="url(#bs2)" stroke="#3e2118" stroke-width="1.7" stroke-linecap="round"/>
-      <circle cx="34" cy="14" r="17" fill="#472226" opacity="0.92"/>
-      <circle cx="34" cy="14" r="5" fill="#32151a"/>
-      <g fill="#6b383d"><circle cx="24" cy="8" r="1.3"/><circle cx="43" cy="7" r="1.4"/><circle cx="26" cy="22" r="1.4"/><circle cx="44" cy="22" r="1.3"/></g>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Darker areolas &amp; bumps</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Large deep-brown areolas + tiny oil-gland</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">bumps (Montgomery glands)—totally normal</text>
-  </g>
+        <!-- Under-breast ambient shadows (inframammary folds — pure soft airbrush!) -->
+        <path d="M 88.3 200.5 Q 120.0 237.9 150.2 204.4" fill="none" stroke="#95593f" stroke-width="11" stroke-linecap="round" opacity="0.52" filter="url(#bBlur6)"/>
+        <path d="M 164.3 195.2 Q 187.0 220.1 210.8 192.3" fill="none" stroke="#95593f" stroke-width="11" stroke-linecap="round" opacity="0.52" filter="url(#bBlur6)"/>
+        <!-- Soft cleavage / sternum gentle valley shadow -->
+        <ellipse cx="154.0" cy="188.0" rx="7" ry="28" fill="#95593f" opacity="0.26" filter="url(#bBlur6)"/>
 
-  <!-- ══ PORTRAIT 3: Stretch Marks & Subtle Veins ══ -->
-  <g transform="translate(578, 82)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="104" rx="88" ry="62" fill="#f0d9c8" opacity="0.52" filter="url(#bgSoft)"/>
-    <g transform="translate(127, 108)" filter="url(#bgEdge)">
-      <path d="M -72 -46 L -74 56 L 74 56 L 72 -46 Z" fill="url(#bs3)" opacity="0.34"/>
-      <path d="M -68 -20 C -72 22, -52 46, -26 46 C -4 46, -2 20, -4 -16" fill="url(#bs3)" stroke="#5c382c" stroke-width="1.7" stroke-linecap="round"/>
-      <path d="M 4 -16 C 2 20, 4 46, 26 46 C 52 46, 72 22, 68 -20" fill="url(#bs3)" stroke="#5c382c" stroke-width="1.7" stroke-linecap="round"/>
-      <!-- Soft natural stretch marks (tiger stripes from normal growth!) -->
-      <g stroke="#f7e4d6" stroke-width="1.4" fill="none" opacity="0.72" stroke-linecap="round">
-        <path d="M -54 -6 Q -46 6 -48 18"/><path d="M -46 -12 Q -40 -2 -40 8"/>
-        <path d="M 54 -6 Q 46 6 48 18"/><path d="M 46 -12 Q 40 -2 40 8"/>
+        <!-- Left & Right soft volumetric breast mounds (lineless!) -->
+        <ellipse cx="120.0" cy="188.0" rx="36" ry="39" fill="#d49873" filter="url(#bBlur2)"/>
+        <ellipse cx="187.0" cy="183.0" rx="27" ry="29" fill="#d49873" filter="url(#bBlur2)"/>
+        <!-- Sunlit upper-outer fullness highlights -->
+        <ellipse cx="113.5" cy="177.1" rx="20.9" ry="16.4" fill="#eabfa0" opacity="0.42" filter="url(#bBlur8)"/>
+        <ellipse cx="191.9" cy="174.9" rx="15.7" ry="12.2" fill="#eabfa0" opacity="0.42" filter="url(#bBlur8)"/>
+        <!-- Soft lower-curve contour shade -->
+        <path d="M 94.1 209.8 Q 120.0 228.6 143.8 212.2" fill="none" stroke="#95593f" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
+        <path d="M 169.2 201.0 Q 187.0 213.2 206.4 199.2" fill="none" stroke="#95593f" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
+
+        <!-- Soft-edged natural brown areolas -->
+        <circle cx="118.0" cy="196.0" r="12" fill="url(#bAreola0)"/>
+        <circle cx="189.0" cy="188.0" r="12" fill="url(#bAreola0)"/>
+        
+        <circle cx="118.0" cy="197.5" r="4.6" fill="#2c120d" opacity="0.28" filter="url(#bBlur2)"/>
+        <circle cx="118.0" cy="196.0" r="4.2" fill="#502820"/>
+        <circle cx="116.8" cy="194.8" r="1.4" fill="#eabfa0" opacity="0.45" filter="url(#bBlur1)"/>
+        <circle cx="189.0" cy="189.5" r="4.6" fill="#2c120d" opacity="0.28" filter="url(#bBlur2)"/>
+        <circle cx="189.0" cy="188.0" r="4.2" fill="#502820"/>
+        <circle cx="187.8" cy="186.8" r="1.4" fill="#eabfa0" opacity="0.45" filter="url(#bBlur1)"/>
+        
       </g>
-      <!-- Subtle soft blue-teal natural skin veins -->
-      <path d="M -22 -14 Q -26 -2 -30 4 M 24 -12 Q 28 0 30 6" fill="none" stroke="#6f9bb0" stroke-width="1.1" opacity="0.4" stroke-linecap="round"/>
-      <circle cx="-34" cy="18" r="14" fill="#7c4242" opacity="0.88"/><circle cx="-34" cy="18" r="4.5" fill="#5e2e2f"/>
-      <circle cx="34" cy="18" r="14" fill="#7c4242" opacity="0.88"/><circle cx="34" cy="18" r="4.5" fill="#5e2e2f"/>
+      <text x="154.0" y="280" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">One visibly bigger</text>
+      <text x="154.0" y="299" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Up to a full cup difference is super</text>
+      <text x="154.0" y="315" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">common—fit your bra to the larger side!</text>
     </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Stretch marks &amp; veins</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Normal puberty growth lines &amp; faint</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">veins show on almost everyone</text>
-  </g>
+    <!-- Breast Portrait 2: Darker areolas &amp; bumps -->
+    <g>
+      <rect x="302" y="84" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#bMask1)">
+        <!-- Soft Indian torso & shoulders backdrop -->
+        <rect x="302" y="84" width="256" height="184" fill="#9d6248"/>
+        <!-- Subtle collarbone shadows & warm upper-chest light -->
+        <path d="M 364.0 134.0 Q 398.0 142.0 424.0 138.0" fill="none" stroke="#653624" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <path d="M 496.0 134.0 Q 462.0 142.0 436.0 138.0" fill="none" stroke="#653624" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <ellipse cx="430.0" cy="154.0" rx="54" ry="18" fill="#be8468" opacity="0.34" filter="url(#bBlur8)"/>
+        <!-- Soft side ribcage shading -->
+        <ellipse cx="344.0" cy="196.0" rx="20" ry="62" fill="#653624" opacity="0.30" filter="url(#bBlur12)"/>
+        <ellipse cx="516.0" cy="196.0" rx="20" ry="62" fill="#653624" opacity="0.30" filter="url(#bBlur12)"/>
 
-  <!-- ══ PORTRAIT 4: Relaxed, Soft & Naturally Sloped ══ -->
-  <g transform="translate(28, 358)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="104" rx="88" ry="62" fill="#edd4c4" opacity="0.52" filter="url(#bgSoft)"/>
-    <g transform="translate(127, 108)" filter="url(#bgEdge)">
-      <path d="M -72 -46 L -74 56 L 74 56 L 72 -46 Z" fill="url(#bs4)" opacity="0.34"/>
-      <!-- Soft relaxed teardrop / natural gravity slope -->
-      <path d="M -64 -26 C -74 18, -62 56, -34 56 C -10 56, -4 30, -8 -16" fill="url(#bs4)" stroke="#543025" stroke-width="1.7" stroke-linecap="round"/>
-      <path d="M 8 -16 C 4 30, 10 56, 34 56 C 62 56, 74 18, 64 -26" fill="url(#bs4)" stroke="#543025" stroke-width="1.7" stroke-linecap="round"/>
-      <ellipse cx="-38" cy="36" rx="13" ry="11" fill="#6e3838" opacity="0.9"/><circle cx="-38" cy="38" r="4" fill="#4f2426"/>
-      <ellipse cx="38" cy="36" rx="13" ry="11" fill="#6e3838" opacity="0.9"/><circle cx="38" cy="38" r="4" fill="#4f2426"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Soft &amp; natural gravity</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Real heavy/soft breasts naturally slope</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">downward—even in your teens &amp; 20s!</text>
-  </g>
+        <!-- Under-breast ambient shadows (inframammary folds — pure soft airbrush!) -->
+        <path d="M 366.1 197.5 Q 396.0 232.1 424.6 201.1" fill="none" stroke="#653624" stroke-width="11" stroke-linecap="round" opacity="0.52" filter="url(#bBlur6)"/>
+        <path d="M 435.4 201.1 Q 464.0 232.1 493.9 197.5" fill="none" stroke="#653624" stroke-width="11" stroke-linecap="round" opacity="0.52" filter="url(#bBlur6)"/>
+        <!-- Soft cleavage / sternum gentle valley shadow -->
+        <ellipse cx="430.0" cy="188.0" rx="7" ry="28" fill="#653624" opacity="0.26" filter="url(#bBlur6)"/>
 
-  <!-- ══ PORTRAIT 5: Small / Athletic & Flat/Inverted Nipples ══ -->
-  <g transform="translate(303, 358)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="104" rx="88" ry="62" fill="#f3dcd0" opacity="0.52" filter="url(#bgSoft)"/>
-    <g transform="translate(127, 108)" filter="url(#bgEdge)">
-      <path d="M -72 -46 L -74 56 L 74 56 L 72 -46 Z" fill="url(#bs5)" opacity="0.34"/>
-      <!-- Compact, gently curved smaller breasts -->
-      <path d="M -60 -12 C -62 12, -48 26, -28 26 C -12 26, -8 12, -10 -10" fill="url(#bs5)" stroke="#623e32" stroke-width="1.7" stroke-linecap="round"/>
-      <path d="M 10 -10 C 8 12, 12 26, 28 26 C 48 26, 62 12, 60 -12" fill="url(#bs5)" stroke="#623e32" stroke-width="1.7" stroke-linecap="round"/>
-      <circle cx="-34" cy="8" r="10.5" fill="#925452" opacity="0.88"/>
-      <!-- Subtle flat/inverted crease indicator -->
-      <path d="M -37 8 Q -34 10 -31 8" fill="none" stroke="#5a2c2d" stroke-width="1.4" stroke-linecap="round"/>
-      <circle cx="34" cy="8" r="10.5" fill="#925452" opacity="0.88"/>
-      <path d="M 31 8 Q 34 10 37 8" fill="none" stroke="#5a2c2d" stroke-width="1.4" stroke-linecap="round"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Small &amp; flat/inverted</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Petite chests &amp; flat or inverted nipples</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">(if always that way) are 100% healthy</text>
-  </g>
+        <!-- Left & Right soft volumetric breast mounds (lineless!) -->
+        <ellipse cx="396.0" cy="186.0" rx="34" ry="36" fill="#9d6248" filter="url(#bBlur2)"/>
+        <ellipse cx="464.0" cy="186.0" rx="34" ry="36" fill="#9d6248" filter="url(#bBlur2)"/>
+        <!-- Sunlit upper-outer fullness highlights -->
+        <ellipse cx="389.9" cy="175.9" rx="19.7" ry="15.1" fill="#be8468" opacity="0.42" filter="url(#bBlur8)"/>
+        <ellipse cx="470.1" cy="175.9" rx="19.7" ry="15.1" fill="#be8468" opacity="0.42" filter="url(#bBlur8)"/>
+        <!-- Soft lower-curve contour shade -->
+        <path d="M 371.5 206.2 Q 396.0 223.4 418.4 208.3" fill="none" stroke="#653624" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
+        <path d="M 441.6 208.3 Q 464.0 223.4 488.5 206.2" fill="none" stroke="#653624" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
 
-  <!-- ══ PORTRAIT 6: East-West & Hair Around Nipples ══ -->
-  <g transform="translate(578, 358)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="104" rx="88" ry="62" fill="#ead0c0" opacity="0.52" filter="url(#bgSoft)"/>
-    <g transform="translate(127, 108)" filter="url(#bgEdge)">
-      <path d="M -72 -46 L -74 56 L 74 56 L 72 -46 Z" fill="url(#bs6)" opacity="0.34"/>
-      <!-- Naturally wide-set / outward-pointing east-west shape -->
-      <path d="M -68 -18 C -74 16, -60 40, -34 40 C -14 40, -10 18, -14 -14" fill="url(#bs6)" stroke="#4c2b20" stroke-width="1.7" stroke-linecap="round"/>
-      <path d="M 14 -14 C 10 18, 14 40, 34 40 C 60 40, 74 16, 68 -18" fill="url(#bs6)" stroke="#4c2b20" stroke-width="1.7" stroke-linecap="round"/>
-      <circle cx="-46" cy="16" r="13" fill="#643134" opacity="0.9"/><circle cx="-47" cy="16" r="4" fill="#461e21"/>
-      <circle cx="46" cy="16" r="13" fill="#643134" opacity="0.9"/><circle cx="47" cy="16" r="4" fill="#461e21"/>
-      <!-- Tiny completely normal dark hairs around areola edge -->
-      <g stroke="#361c16" stroke-width="1" fill="none" opacity="0.6" stroke-linecap="round">
-        <path d="M -34 10 Q -30 8 -28 11"/><path d="M -42 29 Q -40 34 -43 35"/>
-        <path d="M 34 10 Q 30 8 28 11"/><path d="M 42 29 Q 40 34 43 35"/>
+        <!-- Soft-edged natural brown areolas -->
+        <circle cx="394.0" cy="192.0" r="18" fill="url(#bAreola1)"/>
+        <circle cx="466.0" cy="192.0" r="18" fill="url(#bAreola1)"/>
+        
+        <circle cx="394.0" cy="193.5" r="4.6" fill="#2c120d" opacity="0.28" filter="url(#bBlur2)"/>
+        <circle cx="394.0" cy="192.0" r="4.2" fill="#321612"/>
+        <circle cx="392.8" cy="190.8" r="1.4" fill="#be8468" opacity="0.45" filter="url(#bBlur1)"/>
+        <circle cx="466.0" cy="193.5" r="4.6" fill="#2c120d" opacity="0.28" filter="url(#bBlur2)"/>
+        <circle cx="466.0" cy="192.0" r="4.2" fill="#321612"/>
+        <circle cx="464.8" cy="190.8" r="1.4" fill="#be8468" opacity="0.45" filter="url(#bBlur1)"/>
+        <circle cx="404.8" cy="195.9" r="1.2" fill="#be8468" opacity="0.45"/>
+        <circle cx="397.0" cy="203.1" r="1.2" fill="#be8468" opacity="0.45"/>
+        <circle cx="386.6" cy="200.8" r="1.2" fill="#be8468" opacity="0.45"/>
+        <circle cx="382.9" cy="189.0" r="1.2" fill="#be8468" opacity="0.45"/>
+        <circle cx="390.1" cy="181.2" r="1.2" fill="#be8468" opacity="0.45"/>
+        <circle cx="401.4" cy="183.2" r="1.2" fill="#be8468" opacity="0.45"/>
+        <circle cx="476.8" cy="195.9" r="1.2" fill="#be8468" opacity="0.45"/>
+        <circle cx="469.0" cy="203.1" r="1.2" fill="#be8468" opacity="0.45"/>
+        <circle cx="458.6" cy="200.8" r="1.2" fill="#be8468" opacity="0.45"/>
+        <circle cx="454.9" cy="189.0" r="1.2" fill="#be8468" opacity="0.45"/>
+        <circle cx="462.1" cy="181.2" r="1.2" fill="#be8468" opacity="0.45"/>
+        <circle cx="473.4" cy="183.2" r="1.2" fill="#be8468" opacity="0.45"/>
       </g>
+      <text x="430.0" y="280" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Darker areolas &amp; bumps</text>
+      <text x="430.0" y="299" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Large deep-brown areolas + tiny oil-gland</text>
+      <text x="430.0" y="315" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">bumps (Montgomery glands)—totally normal</text>
     </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Wide-set &amp; nipple hair</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">Breasts pointing slightly outward + stray</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.1" fill="#5c4e68">dark hairs around areolas—super normal!</text>
-  </g>
+    <!-- Breast Portrait 3: Stretch marks &amp; veins -->
+    <g>
+      <rect x="578" y="84" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#bMask2)">
+        <!-- Soft Indian torso & shoulders backdrop -->
+        <rect x="578" y="84" width="256" height="184" fill="#ce916b"/>
+        <!-- Subtle collarbone shadows & warm upper-chest light -->
+        <path d="M 640.0 134.0 Q 674.0 142.0 700.0 138.0" fill="none" stroke="#8d523a" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <path d="M 772.0 134.0 Q 738.0 142.0 712.0 138.0" fill="none" stroke="#8d523a" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <ellipse cx="706.0" cy="154.0" rx="54" ry="18" fill="#e6b998" opacity="0.34" filter="url(#bBlur8)"/>
+        <!-- Soft side ribcage shading -->
+        <ellipse cx="620.0" cy="196.0" rx="20" ry="62" fill="#8d523a" opacity="0.30" filter="url(#bBlur12)"/>
+        <ellipse cx="792.0" cy="196.0" rx="20" ry="62" fill="#8d523a" opacity="0.30" filter="url(#bBlur12)"/>
 
-  <rect width="860" height="660" filter="url(#bgGrain)" rx="18" pointer-events="none"/>
+        <!-- Under-breast ambient shadows (inframammary folds — pure soft airbrush!) -->
+        <path d="M 642.1 197.5 Q 672.0 232.1 700.6 201.1" fill="none" stroke="#8d523a" stroke-width="11" stroke-linecap="round" opacity="0.52" filter="url(#bBlur6)"/>
+        <path d="M 711.4 201.1 Q 740.0 232.1 769.9 197.5" fill="none" stroke="#8d523a" stroke-width="11" stroke-linecap="round" opacity="0.52" filter="url(#bBlur6)"/>
+        <!-- Soft cleavage / sternum gentle valley shadow -->
+        <ellipse cx="706.0" cy="188.0" rx="7" ry="28" fill="#8d523a" opacity="0.26" filter="url(#bBlur6)"/>
 
-  <text x="430" y="642" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-style="italic" font-size="13.5" fill="#766682">✦ Zero need to sleep in a bra or buy “firming” creams—real breasts are soft, varied, and move with you.</text>
+        <!-- Left & Right soft volumetric breast mounds (lineless!) -->
+        <ellipse cx="672.0" cy="186.0" rx="34" ry="36" fill="#ce916b" filter="url(#bBlur2)"/>
+        <ellipse cx="740.0" cy="186.0" rx="34" ry="36" fill="#ce916b" filter="url(#bBlur2)"/>
+        <!-- Sunlit upper-outer fullness highlights -->
+        <ellipse cx="665.9" cy="175.9" rx="19.7" ry="15.1" fill="#e6b998" opacity="0.42" filter="url(#bBlur8)"/>
+        <ellipse cx="746.1" cy="175.9" rx="19.7" ry="15.1" fill="#e6b998" opacity="0.42" filter="url(#bBlur8)"/>
+        <!-- Soft lower-curve contour shade -->
+        <path d="M 647.5 206.2 Q 672.0 223.4 694.4 208.3" fill="none" stroke="#8d523a" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
+        <path d="M 717.6 208.3 Q 740.0 223.4 764.5 206.2" fill="none" stroke="#8d523a" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
+
+        <!-- Soft-edged natural brown areolas -->
+        <circle cx="670.0" cy="192.0" r="12.5" fill="url(#bAreola2)"/>
+        <circle cx="742.0" cy="192.0" r="12.5" fill="url(#bAreola2)"/>
+        
+        <circle cx="670.0" cy="193.5" r="4.6" fill="#2c120d" opacity="0.28" filter="url(#bBlur2)"/>
+        <circle cx="670.0" cy="192.0" r="4.2" fill="#562c24"/>
+        <circle cx="668.8" cy="190.8" r="1.4" fill="#e6b998" opacity="0.45" filter="url(#bBlur1)"/>
+        <circle cx="742.0" cy="193.5" r="4.6" fill="#2c120d" opacity="0.28" filter="url(#bBlur2)"/>
+        <circle cx="742.0" cy="192.0" r="4.2" fill="#562c24"/>
+        <circle cx="740.8" cy="190.8" r="1.4" fill="#e6b998" opacity="0.45" filter="url(#bBlur1)"/>
+        
+        <!-- Delicate translucent growth stretch lines & faint vein -->
+        <g fill="none" stroke="#e6b998" stroke-width="1.05" opacity="0.46" stroke-linecap="round" filter="url(#bBlur1)">
+          <path d="M 658.0 164.0 Q 662.0 178.0 660.0 190.0"/>
+          <path d="M 666.0 162.0 Q 668.0 174.0 666.0 184.0"/>
+          <path d="M 754.0 164.0 Q 750.0 178.0 752.0 190.0"/>
+          <path d="M 746.0 162.0 Q 744.0 174.0 746.0 184.0"/>
+        </g>
+        <path d="M 690.0 150.0 Q 684.0 166.0 688.0 178.0" fill="none" stroke="#608491" stroke-width="1.1" opacity="0.22" filter="url(#bBlur1)"/>
+        <path d="M 724.0 152.0 Q 730.0 168.0 726.0 179.0" fill="none" stroke="#608491" stroke-width="1.1" opacity="0.22" filter="url(#bBlur1)"/>
+      </g>
+      <text x="706.0" y="280" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Stretch marks &amp; veins</text>
+      <text x="706.0" y="299" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Normal puberty growth lines &amp; faint</text>
+      <text x="706.0" y="315" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">veins show on almost everyone</text>
+    </g>
+    <!-- Breast Portrait 4: Soft &amp; natural gravity -->
+    <g>
+      <rect x="26" y="354" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#bMask3)">
+        <!-- Soft Indian torso & shoulders backdrop -->
+        <rect x="26" y="354" width="256" height="184" fill="#bf7f5b"/>
+        <!-- Subtle collarbone shadows & warm upper-chest light -->
+        <path d="M 88.0 404.0 Q 122.0 412.0 148.0 408.0" fill="none" stroke="#7e442f" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <path d="M 220.0 404.0 Q 186.0 412.0 160.0 408.0" fill="none" stroke="#7e442f" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <ellipse cx="154.0" cy="424.0" rx="54" ry="18" fill="#dba584" opacity="0.34" filter="url(#bBlur8)"/>
+        <!-- Soft side ribcage shading -->
+        <ellipse cx="68.0" cy="466.0" rx="20" ry="62" fill="#7e442f" opacity="0.30" filter="url(#bBlur12)"/>
+        <ellipse cx="240.0" cy="466.0" rx="20" ry="62" fill="#7e442f" opacity="0.30" filter="url(#bBlur12)"/>
+
+        <!-- Under-breast ambient shadows (inframammary folds — pure soft airbrush!) -->
+        <path d="M 86.4 479.8 Q 119.0 521.0 150.1 484.1" fill="none" stroke="#7e442f" stroke-width="11" stroke-linecap="round" opacity="0.52" filter="url(#bBlur6)"/>
+        <path d="M 157.9 484.1 Q 189.0 521.0 221.6 479.8" fill="none" stroke="#7e442f" stroke-width="11" stroke-linecap="round" opacity="0.52" filter="url(#bBlur6)"/>
+        <!-- Soft cleavage / sternum gentle valley shadow -->
+        <ellipse cx="154.0" cy="458.0" rx="7" ry="28" fill="#7e442f" opacity="0.26" filter="url(#bBlur6)"/>
+
+        <!-- Left & Right soft volumetric breast mounds (lineless!) -->
+        <ellipse cx="119.0" cy="466.0" rx="37" ry="43" fill="#bf7f5b" filter="url(#bBlur2)"/>
+        <ellipse cx="189.0" cy="466.0" rx="37" ry="43" fill="#bf7f5b" filter="url(#bBlur2)"/>
+        <!-- Sunlit upper-outer fullness highlights -->
+        <ellipse cx="112.3" cy="454.0" rx="21.5" ry="18.1" fill="#dba584" opacity="0.42" filter="url(#bBlur8)"/>
+        <ellipse cx="195.7" cy="454.0" rx="21.5" ry="18.1" fill="#dba584" opacity="0.42" filter="url(#bBlur8)"/>
+        <!-- Soft lower-curve contour shade -->
+        <path d="M 92.4 490.1 Q 119.0 510.7 143.4 492.7" fill="none" stroke="#7e442f" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
+        <path d="M 164.6 492.7 Q 189.0 510.7 215.6 490.1" fill="none" stroke="#7e442f" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
+
+        <!-- Soft-edged natural brown areolas -->
+        <circle cx="116.0" cy="483.0" r="13.5" fill="url(#bAreola3)"/>
+        <circle cx="192.0" cy="483.0" r="13.5" fill="url(#bAreola3)"/>
+        
+        <circle cx="116.0" cy="484.5" r="4.6" fill="#2c120d" opacity="0.28" filter="url(#bBlur2)"/>
+        <circle cx="116.0" cy="483.0" r="4.2" fill="#48221b"/>
+        <circle cx="114.8" cy="481.8" r="1.4" fill="#dba584" opacity="0.45" filter="url(#bBlur1)"/>
+        <circle cx="192.0" cy="484.5" r="4.6" fill="#2c120d" opacity="0.28" filter="url(#bBlur2)"/>
+        <circle cx="192.0" cy="483.0" r="4.2" fill="#48221b"/>
+        <circle cx="190.8" cy="481.8" r="1.4" fill="#dba584" opacity="0.45" filter="url(#bBlur1)"/>
+        
+      </g>
+      <text x="154.0" y="550" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Soft &amp; natural gravity</text>
+      <text x="154.0" y="569" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Real heavy/soft breasts naturally slope</text>
+      <text x="154.0" y="585" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">downward—even in your teens &amp; 20s!</text>
+    </g>
+    <!-- Breast Portrait 5: Small &amp; flat/inverted -->
+    <g>
+      <rect x="302" y="354" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#bMask4)">
+        <!-- Soft Indian torso & shoulders backdrop -->
+        <rect x="302" y="354" width="256" height="184" fill="#cf936e"/>
+        <!-- Subtle collarbone shadows & warm upper-chest light -->
+        <path d="M 364.0 404.0 Q 398.0 412.0 424.0 408.0" fill="none" stroke="#8c5239" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <path d="M 496.0 404.0 Q 462.0 412.0 436.0 408.0" fill="none" stroke="#8c5239" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <ellipse cx="430.0" cy="424.0" rx="54" ry="18" fill="#e8ba9b" opacity="0.34" filter="url(#bBlur8)"/>
+        <!-- Soft side ribcage shading -->
+        <ellipse cx="344.0" cy="466.0" rx="20" ry="62" fill="#8c5239" opacity="0.30" filter="url(#bBlur12)"/>
+        <ellipse cx="516.0" cy="466.0" rx="20" ry="62" fill="#8c5239" opacity="0.30" filter="url(#bBlur12)"/>
+
+        <!-- Under-breast ambient shadows (inframammary folds — pure soft airbrush!) -->
+        <path d="M 376.9 461.4 Q 398.0 483.4 418.2 463.7" fill="none" stroke="#8c5239" stroke-width="6" stroke-linecap="round" opacity="0.3" filter="url(#bBlur6)"/>
+        <path d="M 441.8 463.7 Q 462.0 483.4 483.1 461.4" fill="none" stroke="#8c5239" stroke-width="6" stroke-linecap="round" opacity="0.3" filter="url(#bBlur6)"/>
+        <!-- Soft cleavage / sternum gentle valley shadow -->
+        <ellipse cx="430.0" cy="458.0" rx="7" ry="28" fill="#8c5239" opacity="0.14" filter="url(#bBlur6)"/>
+
+        <!-- Left & Right soft volumetric breast mounds (lineless!) -->
+        <ellipse cx="398.0" cy="454.0" rx="24" ry="23" fill="#cf936e" filter="url(#bBlur2)"/>
+        <ellipse cx="462.0" cy="454.0" rx="24" ry="23" fill="#cf936e" filter="url(#bBlur2)"/>
+        <!-- Sunlit upper-outer fullness highlights -->
+        <ellipse cx="393.7" cy="447.6" rx="13.9" ry="9.7" fill="#e8ba9b" opacity="0.42" filter="url(#bBlur8)"/>
+        <ellipse cx="466.3" cy="447.6" rx="13.9" ry="9.7" fill="#e8ba9b" opacity="0.42" filter="url(#bBlur8)"/>
+        <!-- Soft lower-curve contour shade -->
+        <path d="M 380.7 466.9 Q 398.0 477.9 413.8 468.3" fill="none" stroke="#8c5239" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
+        <path d="M 446.2 468.3 Q 462.0 477.9 479.3 466.9" fill="none" stroke="#8c5239" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
+
+        <!-- Soft-edged natural brown areolas -->
+        <circle cx="397.0" cy="457.0" r="10.5" fill="url(#bAreola4)"/>
+        <circle cx="463.0" cy="457.0" r="10.5" fill="url(#bAreola4)"/>
+        
+        <ellipse cx="397.0" cy="457.0" rx="3.4" ry="2.6" fill="#63352b" opacity="0.72" filter="url(#bBlur1)"/>
+        <path d="M 394.8 457.0 Q 397.0 458.5 399.2 457.0" fill="none" stroke="#3c1b15" stroke-width="0.9" opacity="0.5"/>
+        <ellipse cx="463.0" cy="457.0" rx="3.4" ry="2.6" fill="#63352b" opacity="0.72" filter="url(#bBlur1)"/>
+        <path d="M 460.8 457.0 Q 463.0 458.5 465.2 457.0" fill="none" stroke="#3c1b15" stroke-width="0.9" opacity="0.5"/>
+        
+      </g>
+      <text x="430.0" y="550" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Small &amp; flat/inverted</text>
+      <text x="430.0" y="569" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Petite chests &amp; flat or inverted nipples</text>
+      <text x="430.0" y="585" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">(if always that way) are 100% healthy</text>
+    </g>
+    <!-- Breast Portrait 6: Wide-set &amp; nipple hair -->
+    <g>
+      <rect x="578" y="354" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#bMask5)">
+        <!-- Soft Indian torso & shoulders backdrop -->
+        <rect x="578" y="354" width="256" height="184" fill="#b27351"/>
+        <!-- Subtle collarbone shadows & warm upper-chest light -->
+        <path d="M 640.0 404.0 Q 674.0 412.0 700.0 408.0" fill="none" stroke="#743e2b" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <path d="M 772.0 404.0 Q 738.0 412.0 712.0 408.0" fill="none" stroke="#743e2b" stroke-width="5" opacity="0.22" filter="url(#bBlur4)"/>
+        <ellipse cx="706.0" cy="424.0" rx="54" ry="18" fill="#cf9878" opacity="0.34" filter="url(#bBlur8)"/>
+        <!-- Soft side ribcage shading -->
+        <ellipse cx="620.0" cy="466.0" rx="20" ry="62" fill="#743e2b" opacity="0.30" filter="url(#bBlur12)"/>
+        <ellipse cx="792.0" cy="466.0" rx="20" ry="62" fill="#743e2b" opacity="0.30" filter="url(#bBlur12)"/>
+
+        <!-- Under-breast ambient shadows (inframammary folds — pure soft airbrush!) -->
+        <path d="M 634.8 467.9 Q 663.0 500.5 689.9 471.3" fill="none" stroke="#743e2b" stroke-width="11" stroke-linecap="round" opacity="0.52" filter="url(#bBlur6)"/>
+        <path d="M 722.1 471.3 Q 749.0 500.5 777.2 467.9" fill="none" stroke="#743e2b" stroke-width="11" stroke-linecap="round" opacity="0.52" filter="url(#bBlur6)"/>
+        <!-- Soft cleavage / sternum gentle valley shadow -->
+        <ellipse cx="706.0" cy="458.0" rx="14" ry="28" fill="#743e2b" opacity="0.14" filter="url(#bBlur6)"/>
+
+        <!-- Left & Right soft volumetric breast mounds (lineless!) -->
+        <ellipse cx="663.0" cy="457.0" rx="32" ry="34" fill="#b27351" filter="url(#bBlur2)"/>
+        <ellipse cx="749.0" cy="457.0" rx="32" ry="34" fill="#b27351" filter="url(#bBlur2)"/>
+        <!-- Sunlit upper-outer fullness highlights -->
+        <ellipse cx="657.2" cy="447.5" rx="18.6" ry="14.3" fill="#cf9878" opacity="0.42" filter="url(#bBlur8)"/>
+        <ellipse cx="754.8" cy="447.5" rx="18.6" ry="14.3" fill="#cf9878" opacity="0.42" filter="url(#bBlur8)"/>
+        <!-- Soft lower-curve contour shade -->
+        <path d="M 640.0 476.0 Q 663.0 492.4 684.1 478.1" fill="none" stroke="#743e2b" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
+        <path d="M 727.9 478.1 Q 749.0 492.4 772.0 476.0" fill="none" stroke="#743e2b" stroke-width="3.2" stroke-linecap="round" opacity="0.42" filter="url(#bBlur2)"/>
+
+        <!-- Soft-edged natural brown areolas -->
+        <circle cx="655.0" cy="463.0" r="12.5" fill="url(#bAreola5)"/>
+        <circle cx="757.0" cy="463.0" r="12.5" fill="url(#bAreola5)"/>
+        
+        <circle cx="655.0" cy="464.5" r="4.6" fill="#2c120d" opacity="0.28" filter="url(#bBlur2)"/>
+        <circle cx="655.0" cy="463.0" r="4.2" fill="#3f1d18"/>
+        <circle cx="653.8" cy="461.8" r="1.4" fill="#cf9878" opacity="0.45" filter="url(#bBlur1)"/>
+        <circle cx="757.0" cy="464.5" r="4.6" fill="#2c120d" opacity="0.28" filter="url(#bBlur2)"/>
+        <circle cx="757.0" cy="463.0" r="4.2" fill="#3f1d18"/>
+        <circle cx="755.8" cy="461.8" r="1.4" fill="#cf9878" opacity="0.45" filter="url(#bBlur1)"/>
+        
+        <!-- A few natural fine stray hairs around areolas -->
+        <g fill="none" stroke="#2c1914" stroke-width="0.65" opacity="0.58" stroke-linecap="round">
+          <path d="M 646.0 459.0 Q 640.0 456.0 638.0 460.0"/>
+          <path d="M 661.0 471.0 Q 665.0 476.0 662.0 480.0"/>
+          <path d="M 651.0 473.0 Q 649.0 478.0 653.0 481.0"/>
+          <path d="M 766.0 458.0 Q 772.0 455.0 774.0 460.0"/>
+          <path d="M 750.0 470.0 Q 746.0 476.0 749.0 479.0"/>
+        </g>
+      </g>
+      <text x="706.0" y="550" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Wide-set &amp; nipple hair</text>
+      <text x="706.0" y="569" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Breasts pointing slightly outward + stray</text>
+      <text x="706.0" y="585" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">dark hairs around areolas—super normal!</text>
+    </g>
+
+  <rect width="860" height="660" filter="url(#bGrain)" rx="18" pointer-events="none"/>
+  <text x="430" y="638" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-style="italic" font-size="13.2" fill="#766682">✦ Zero need to sleep in a bra or buy “firming” creams—real breasts are soft, varied, and move with you.</text>
 </svg>

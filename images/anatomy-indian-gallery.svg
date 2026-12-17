@@ -1,230 +1,616 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 660" width="860" height="660" role="img" aria-labelledby="gal-title gal-desc">
-  <title id="gal-title">The Indian Vulva Watercolour Gallery: Normalising Real Skin Tones, Darker Lips &amp; Shapes</title>
-  <desc id="gal-desc">Six dignified, lifelike hand-painted watercolour studies celebrating real diversity among Indian women: two-toned darker inner lips on wheat skin, rich deep cocoa and plum melanin, longer petal-like inner folds, natural asymmetry, full outer folds with natural pubic hair, and real textured skin with darker inner creases.</desc>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 660" width="860" height="660" role="img" aria-labelledby="igal-title igal-desc">
+  <title id="igal-title">Real Indian Skin, Real Shapes — A Soft Lifelike Gallery</title>
+  <desc id="igal-desc">Six soft lineless airbrush anatomical portraits celebrating authentic Indian vulva diversity: two-toned darker inner lips, rich cocoa and plum tones, longer inner petals, natural asymmetry, tucked outer lips with real pubic hair, and naturally darker inner-thigh creases with real skin texture.</desc>
   <defs>
-    <filter id="gEdge" x="-8%" y="-8%" width="116%" height="116%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.036" numOctaves="3" seed="14" result="n"/>
-      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/>
+    <filter id="gBlur12" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="gBlur9" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="8.5"/></filter>
+    <filter id="gBlur6" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="5.5"/></filter>
+    <filter id="gBlur2" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <filter id="gBlur1" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660"><feGaussianBlur stdDeviation="1.0"/></filter>
+    <filter id="gGrain" filterUnits="userSpaceOnUse" x="0" y="0" width="860" height="660">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="11" result="n"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.36  0 0 0 0 0.22  0 0 0 0 0.16  0 0 0 0.028 0"/>
     </filter>
-    <filter id="gSoft" x="-12%" y="-12%" width="124%" height="124%">
-      <feGaussianBlur stdDeviation="2.8"/>
-    </filter>
-    <filter id="gGrain" x="0" y="0" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.44  0 0 0 0 0.30  0 0 0 0 0.24  0 0 0 0.035 0"/>
-    </filter>
-
-    <!-- 6 Authentic Indian Skin & Melanin Watercolour Gradients -->
-    <!-- 1. Wheat outer -> noticeably darker warm umber-plum inner lips (classic two-toned Indian skin!) -->
-    <linearGradient id="s1Outer" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f0ccb0"/>
-      <stop offset="70%" stop-color="#dfb18f"/>
-      <stop offset="100%" stop-color="#c38e6d"/>
+    <radialGradient id="gSkin0" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#d89e79"/>
+      <stop offset="68%" stop-color="#c3825f"/>
+      <stop offset="100%" stop-color="#d89e79"/>
+    </radialGradient>
+    <linearGradient id="gMinL0" x1="5%" y1="50%" x2="95%" y2="50%">
+      <stop offset="0%" stop-color="#5e2f34"/>
+      <stop offset="48%" stop-color="#c57a7c"/>
+      <stop offset="100%" stop-color="#ad5e65"/>
     </linearGradient>
-    <linearGradient id="s1Inner" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6b3b3d"/>
-      <stop offset="55%" stop-color="#874c51"/>
-      <stop offset="100%" stop-color="#a8676d"/>
+    <linearGradient id="gMinR0" x1="95%" y1="50%" x2="5%" y2="50%">
+      <stop offset="0%" stop-color="#5e2f34"/>
+      <stop offset="48%" stop-color="#c57a7c"/>
+      <stop offset="100%" stop-color="#ad5e65"/>
     </linearGradient>
-
-    <!-- 2. Rich deep cocoa-bronze -> velvety mahogany-plum -->
-    <linearGradient id="s2Outer" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#9e6449"/>
-      <stop offset="60%" stop-color="#7f4a36"/>
-      <stop offset="100%" stop-color="#623628"/>
+    <mask id="gMask0" maskUnits="userSpaceOnUse" x="26" y="84" width="256" height="186">
+      <rect x="26" y="84" width="256" height="186" fill="black"/>
+      <ellipse cx="154.0" cy="178.0" rx="86" ry="74" fill="white" filter="url(#gBlur12)"/>
+    </mask>
+    <radialGradient id="gSkin1" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#8f563f"/>
+      <stop offset="68%" stop-color="#7b4431"/>
+      <stop offset="100%" stop-color="#8f563f"/>
+    </radialGradient>
+    <linearGradient id="gMinL1" x1="5%" y1="50%" x2="95%" y2="50%">
+      <stop offset="0%" stop-color="#441f25"/>
+      <stop offset="48%" stop-color="#8a4a50"/>
+      <stop offset="100%" stop-color="#763941"/>
     </linearGradient>
-    <linearGradient id="s2Inner" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#472329"/>
-      <stop offset="55%" stop-color="#68363e"/>
-      <stop offset="100%" stop-color="#8c4f57"/>
+    <linearGradient id="gMinR1" x1="95%" y1="50%" x2="5%" y2="50%">
+      <stop offset="0%" stop-color="#441f25"/>
+      <stop offset="48%" stop-color="#8a4a50"/>
+      <stop offset="100%" stop-color="#763941"/>
     </linearGradient>
-
-    <!-- 3. Warm honey-olive -> longer ruffled dusty-umber petals -->
-    <linearGradient id="s3Outer" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#dfb08a"/>
-      <stop offset="65%" stop-color="#c7916a"/>
-      <stop offset="100%" stop-color="#a77250"/>
+    <mask id="gMask1" maskUnits="userSpaceOnUse" x="302" y="84" width="256" height="186">
+      <rect x="302" y="84" width="256" height="186" fill="black"/>
+      <ellipse cx="430.0" cy="178.0" rx="86" ry="74" fill="white" filter="url(#gBlur12)"/>
+    </mask>
+    <radialGradient id="gSkin2" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#ce916a"/>
+      <stop offset="68%" stop-color="#b97957"/>
+      <stop offset="100%" stop-color="#ce916a"/>
+    </radialGradient>
+    <linearGradient id="gMinL2" x1="5%" y1="50%" x2="95%" y2="50%">
+      <stop offset="0%" stop-color="#69353a"/>
+      <stop offset="48%" stop-color="#c47578"/>
+      <stop offset="100%" stop-color="#a95a62"/>
     </linearGradient>
-    <linearGradient id="s3Inner" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7a4248"/>
-      <stop offset="55%" stop-color="#9c5c62"/>
-      <stop offset="100%" stop-color="#bd787e"/>
+    <linearGradient id="gMinR2" x1="95%" y1="50%" x2="5%" y2="50%">
+      <stop offset="0%" stop-color="#69353a"/>
+      <stop offset="48%" stop-color="#c47578"/>
+      <stop offset="100%" stop-color="#a95a62"/>
     </linearGradient>
-
-    <!-- 4. Caramel-cinnamon -> asymmetric natural folds -->
-    <linearGradient id="s4Outer" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#cc926d"/>
-      <stop offset="65%" stop-color="#b27754"/>
-      <stop offset="100%" stop-color="#925b40"/>
+    <mask id="gMask2" maskUnits="userSpaceOnUse" x="578" y="84" width="256" height="186">
+      <rect x="578" y="84" width="256" height="186" fill="black"/>
+      <ellipse cx="706.0" cy="178.0" rx="86" ry="74" fill="white" filter="url(#gBlur12)"/>
+    </mask>
+    <radialGradient id="gSkin3" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#c68661"/>
+      <stop offset="68%" stop-color="#b27251"/>
+      <stop offset="100%" stop-color="#c68661"/>
+    </radialGradient>
+    <linearGradient id="gMinL3" x1="5%" y1="50%" x2="95%" y2="50%">
+      <stop offset="0%" stop-color="#653338"/>
+      <stop offset="48%" stop-color="#bc7174"/>
+      <stop offset="100%" stop-color="#a3575f"/>
     </linearGradient>
-    <linearGradient id="s4Inner" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#68383c"/>
-      <stop offset="55%" stop-color="#8e5157"/>
-      <stop offset="100%" stop-color="#b46f75"/>
+    <linearGradient id="gMinR3" x1="95%" y1="50%" x2="5%" y2="50%">
+      <stop offset="0%" stop-color="#653338"/>
+      <stop offset="48%" stop-color="#bc7174"/>
+      <stop offset="100%" stop-color="#a3575f"/>
     </linearGradient>
-
-    <!-- 5. Warm dusky-rose beige -> tucked full outer cushions + natural hair -->
-    <linearGradient id="s5Outer" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#e5b899"/>
-      <stop offset="60%" stop-color="#cc9878"/>
-      <stop offset="100%" stop-color="#aa7559"/>
+    <mask id="gMask3" maskUnits="userSpaceOnUse" x="26" y="354" width="256" height="186">
+      <rect x="26" y="354" width="256" height="186" fill="black"/>
+      <ellipse cx="154.0" cy="448.0" rx="86" ry="74" fill="white" filter="url(#gBlur12)"/>
+    </mask>
+    <radialGradient id="gSkin4" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#be7d59"/>
+      <stop offset="68%" stop-color="#ac6c4c"/>
+      <stop offset="100%" stop-color="#be7d59"/>
+    </radialGradient>
+    <linearGradient id="gMinL4" x1="5%" y1="50%" x2="95%" y2="50%">
+      <stop offset="0%" stop-color="#6c3a3e"/>
+      <stop offset="48%" stop-color="#b56c70"/>
+      <stop offset="100%" stop-color="#9c535b"/>
     </linearGradient>
-    <linearGradient id="s5Inner" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8d5256"/>
-      <stop offset="100%" stop-color="#be7c81"/>
+    <linearGradient id="gMinR4" x1="95%" y1="50%" x2="5%" y2="50%">
+      <stop offset="0%" stop-color="#6c3a3e"/>
+      <stop offset="48%" stop-color="#b56c70"/>
+      <stop offset="100%" stop-color="#9c535b"/>
     </linearGradient>
-
-    <!-- 6. Deep toasted almond -> darker inner-thigh crease & natural textured folds -->
-    <linearGradient id="s6Outer" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#b77b5c"/>
-      <stop offset="58%" stop-color="#955c43"/>
-      <stop offset="100%" stop-color="#703f2f"/>
+    <mask id="gMask4" maskUnits="userSpaceOnUse" x="302" y="354" width="256" height="186">
+      <rect x="302" y="354" width="256" height="186" fill="black"/>
+      <ellipse cx="430.0" cy="448.0" rx="86" ry="74" fill="white" filter="url(#gBlur12)"/>
+    </mask>
+    <radialGradient id="gSkin5" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#d09671"/>
+      <stop offset="68%" stop-color="#ba7a59"/>
+      <stop offset="100%" stop-color="#d09671"/>
+    </radialGradient>
+    <linearGradient id="gMinL5" x1="5%" y1="50%" x2="95%" y2="50%">
+      <stop offset="0%" stop-color="#643337"/>
+      <stop offset="48%" stop-color="#bd7377"/>
+      <stop offset="100%" stop-color="#a65961"/>
     </linearGradient>
-    <linearGradient id="s6Inner" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#582c32"/>
-      <stop offset="55%" stop-color="#7e454c"/>
-      <stop offset="100%" stop-color="#a56269"/>
+    <linearGradient id="gMinR5" x1="95%" y1="50%" x2="5%" y2="50%">
+      <stop offset="0%" stop-color="#643337"/>
+      <stop offset="48%" stop-color="#bd7377"/>
+      <stop offset="100%" stop-color="#a65961"/>
     </linearGradient>
+    <mask id="gMask5" maskUnits="userSpaceOnUse" x="578" y="354" width="256" height="186">
+      <rect x="578" y="354" width="256" height="186" fill="black"/>
+      <ellipse cx="706.0" cy="448.0" rx="86" ry="74" fill="white" filter="url(#gBlur12)"/>
+    </mask>
   </defs>
 
   <rect width="860" height="660" fill="#fffcf6" rx="18"/>
 
   <!-- Header -->
-  <text x="430" y="38" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19.5" font-weight="600" fill="#18121f">Real Indian Skin, Real Shapes — A Watercolour Gallery</text>
-  <text x="430" y="60" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.5" fill="#5c4e68">Brown skin naturally carries richer melanin in folded areas. Darker lips &amp; inner thighs aren’t “dirty”—they’re literally normal biology.</text>
+  <text x="430" y="38" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="19.5" font-weight="600" fill="#18121f">Real Indian Skin, Real Shapes — Soft Lifelike Gallery</text>
+  <text x="430" y="59" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12.2" fill="#5c4e68">Brown skin naturally carries richer melanin in folded areas. Darker lips &amp; inner thighs aren’t “dirty”—they’re literally normal biology.</text>
 
-  <!-- ══ PORTRAIT 1: Two-Toned Darker Lips on Wheat Skin ══ -->
-  <g transform="translate(28, 82)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="100" rx="68" ry="74" fill="#f3dccd" opacity="0.55" filter="url(#gSoft)"/>
-    <g transform="translate(127, 98)">
-      <!-- Soft outer folds -->
-      <path d="M -38 -52 C -58 -14, -56 38, -28 70 C -14 84, -3 88, 0 88 C 3 88, 14 84, 28 70 C 56 38, 58 -14, 38 -52 C 22 -68, -22 -68, -38 -52 Z" fill="url(#s1Outer)" stroke="#6c4539" stroke-width="1.6" filter="url(#gEdge)"/>
-      <!-- Noticeably darker two-toned inner lips (SUPER common on Indian skin!) -->
-      <path d="M 0 -44 C -18 -34, -27 -2, -22 36 C -17 58, -8 70, 0 72 C -6 50, -10 22, -8 -6 C -6 -24, -3 -35, 0 -44 Z" fill="url(#s1Inner)" stroke="#4c262a" stroke-width="1.4" filter="url(#gEdge)"/>
-      <path d="M 0 -44 C 18 -34, 27 -2, 22 36 C 17 58, 8 70, 0 72 C 6 50, 10 22, 8 -6 C 6 -24, 3 -35, 0 -44 Z" fill="url(#s1Inner)" stroke="#4c262a" stroke-width="1.4" filter="url(#gEdge)"/>
-      <!-- Soft inner vestibule -->
-      <ellipse cx="0" cy="24" rx="7" ry="28" fill="#b46a73" opacity="0.65"/>
-      <!-- Hood & tip -->
-      <path d="M -13 -32 C -10 -46, -5 -50, 0 -50 C 5 -50, 10 -46, 13 -32 C 8 -38, 4 -40, 0 -40 C -4 -40, -8 -38, -13 -32 Z" fill="#82494a" stroke="#4c262a" stroke-width="1.3"/>
-      <ellipse cx="0" cy="-29" rx="5.2" ry="6" fill="#be6b79"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Two-toned &amp; darker lips</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Lighter outer skin + deeper brown/plum</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">inner folds—extremely common in India</text>
-  </g>
-
-  <!-- ══ PORTRAIT 2: Rich Cocoa & Deep Plum Melanin ══ -->
-  <g transform="translate(303, 82)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="100" rx="68" ry="74" fill="#e8cbbd" opacity="0.52" filter="url(#gSoft)"/>
-    <g transform="translate(127, 98)">
-      <path d="M -40 -52 C -60 -12, -58 40, -28 72 C -14 85, -3 88, 0 88 C 3 88, 14 85, 28 72 C 58 40, 60 -12, 40 -52 C 24 -68, -24 -68, -40 -52 Z" fill="url(#s2Outer)" stroke="#3e201b" stroke-width="1.6" filter="url(#gEdge)"/>
-      <!-- Soft warm skin sheen -->
-      <path d="M -32 -16 C -38 14, -36 40, -22 60" fill="none" stroke="#c78d6e" stroke-width="5" opacity="0.28" stroke-linecap="round" filter="url(#gSoft)"/>
-      <path d="M 32 -16 C 38 14, 36 40, 22 60" fill="none" stroke="#c78d6e" stroke-width="5" opacity="0.28" stroke-linecap="round" filter="url(#gSoft)"/>
-      <!-- Velvety mahogany-plum inner folds -->
-      <path d="M 0 -44 C -16 -34, -22 -2, -18 34 C -14 56, -6 68, 0 70 C 6 68, 14 56, 18 34 C 22 -2, 16 -34, 0 -44 Z" fill="url(#s2Inner)" stroke="#36191e" stroke-width="1.4" filter="url(#gEdge)"/>
-      <ellipse cx="0" cy="24" rx="6.5" ry="26" fill="#8b4852" opacity="0.72"/>
-      <path d="M -12 -32 C -9 -45, -4 -49, 0 -49 C 4 -49, 9 -45, 12 -32 C 7 -37, 4 -39, 0 -39 C -4 -39, -7 -37, -12 -32 Z" fill="#5c2d32" stroke="#36191e" stroke-width="1.3"/>
-      <ellipse cx="0" cy="-29" rx="5" ry="5.8" fill="#a85566"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Rich cocoa &amp; plum tones</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Deep velvety melanin all over—healthy,</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">gorgeous, never needs “lightening”</text>
-  </g>
-
-  <!-- ══ PORTRAIT 3: Longer, Flowing Inner Petals ══ -->
-  <g transform="translate(578, 82)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="100" rx="68" ry="74" fill="#f5dfd1" opacity="0.55" filter="url(#gSoft)"/>
-    <g transform="translate(127, 98)">
-      <path d="M -38 -52 C -56 -14, -54 38, -26 70 C -13 84, -3 88, 0 88 C 3 88, 13 84, 26 70 C 54 38, 56 -14, 38 -52 C 22 -68, -22 -68, -38 -52 Z" fill="url(#s3Outer)" stroke="#684336" stroke-width="1.6" filter="url(#gEdge)"/>
-      <!-- Longer, gently ruffled petal-like inner lips extending softly outward -->
-      <path d="M 0 -44 C -24 -36, -42 -4, -36 32 C -30 58, -12 72, 0 74 C -10 50, -16 20, -12 -6 C -9 -24, -4 -36, 0 -44 Z" fill="url(#s3Inner)" stroke="#582c32" stroke-width="1.45" filter="url(#gEdge)"/>
-      <path d="M 0 -44 C 24 -36, 42 -4, 36 32 C 30 58, 12 72, 0 74 C 10 50, 16 20, 12 -6 C 9 -24, 4 -36, 0 -44 Z" fill="url(#s3Inner)" stroke="#582c32" stroke-width="1.45" filter="url(#gEdge)"/>
-      <!-- Organic ruffle creases -->
-      <path d="M -26 4 Q -30 22 -22 40 M 26 4 Q 30 22 22 40" fill="none" stroke="#5e2f36" stroke-width="1" opacity="0.55" stroke-linecap="round"/>
-      <ellipse cx="0" cy="24" rx="8" ry="28" fill="#c27880" opacity="0.65"/>
-      <path d="M -14 -32 C -11 -46, -5 -50, 0 -50 C 5 -50, 11 -46, 14 -32 C 8 -38, 4 -40, 0 -40 C -4 -40, -8 -38, -14 -32 Z" fill="#925458" stroke="#582c32" stroke-width="1.3"/>
-      <ellipse cx="0" cy="-29" rx="5.2" ry="6" fill="#cf7282"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Longer inner petals</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Inner folds peeking out past outer lips—</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">literally over half of all women!</text>
-  </g>
-
-  <!-- ══ PORTRAIT 4: Natural Asymmetry ══ -->
-  <g transform="translate(28, 358)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="100" rx="68" ry="74" fill="#f0d7c7" opacity="0.52" filter="url(#gSoft)"/>
-    <g transform="translate(127, 98)">
-      <path d="M -38 -52 C -56 -12, -55 38, -26 70 C -13 84, -3 88, 0 88 C 3 88, 15 84, 29 70 C 56 38, 57 -12, 39 -52 C 22 -68, -22 -68, -38 -52 Z" fill="url(#s4Outer)" stroke="#5c382c" stroke-width="1.6" filter="url(#gEdge)"/>
-      <!-- Left inner lip noticeably fuller/longer than right -->
-      <path d="M 0 -44 C -22 -34, -36 -2, -30 36 C -24 58, -10 70, 0 72 C -8 50, -13 20, -10 -6 C -8 -24, -4 -35, 0 -44 Z" fill="url(#s4Inner)" stroke="#4c262b" stroke-width="1.45" filter="url(#gEdge)"/>
-      <path d="M 0 -44 C 12 -32, 16 -2, 13 30 C 10 52, 5 64, 0 72 C 5 50, 7 22, 6 -6 C 5 -22, 2 -34, 0 -44 Z" fill="url(#s4Inner)" stroke="#4c262b" stroke-width="1.45" filter="url(#gEdge)"/>
-      <ellipse cx="-2" cy="24" rx="6.5" ry="26" fill="#ad656d" opacity="0.62"/>
-      <path d="M -13 -32 C -10 -46, -5 -50, 0 -50 C 5 -50, 10 -46, 13 -32 C 8 -38, 4 -40, 0 -40 C -4 -40, -8 -38, -13 -32 Z" fill="#82484c" stroke="#4c262b" stroke-width="1.3"/>
-      <ellipse cx="0" cy="-29" rx="5" ry="5.8" fill="#c26677"/>
-    </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Natural asymmetry</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">One side longer or folded differently—</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">just like your eyebrows or breasts</text>
-  </g>
-
-  <!-- ══ PORTRAIT 5: Full Outer Cushions + Natural Hair ══ -->
-  <g transform="translate(303, 358)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <ellipse cx="127" cy="100" rx="68" ry="74" fill="#f3dcd0" opacity="0.52" filter="url(#gSoft)"/>
-    <g transform="translate(127, 98)">
-      <!-- Fuller cushioned outer lips with inner folds neatly tucked -->
-      <path d="M -42 -50 C -62 -10, -60 40, -30 72 C -15 86, -3 88, 0 88 C 3 88, 15 86, 30 72 C 60 40, 62 -10, 42 -50 C 24 -68, -24 -68, -42 -50 Z" fill="url(#s5Outer)" stroke="#623e32" stroke-width="1.6" filter="url(#gEdge)"/>
-      <path d="M 0 -42 C -11 -22, -12 24, 0 68 C 12 24, 11 -22, 0 -42 Z" fill="url(#s5Inner)" stroke="#5c3035" stroke-width="1.4" filter="url(#gEdge)"/>
-      <path d="M -11 -33 Q 0 -45 11 -33" fill="none" stroke="#5c3035" stroke-width="1.4" stroke-linecap="round"/>
-      <ellipse cx="0" cy="-27" rx="4.5" ry="5.2" fill="#bf6879"/>
-      <!-- Natural soft wavy hair wisps along mons & outer cushions -->
-      <g stroke="#3d241d" stroke-width="1.15" fill="none" opacity="0.48" stroke-linecap="round">
-        <path d="M -22 -52 Q -18 -44 -24 -38"/><path d="M -8 -56 Q -4 -48 -10 -41"/>
-        <path d="M 8 -56 Q 12 -48 6 -41"/><path d="M 22 -52 Q 26 -44 20 -38"/>
-        <path d="M -38 -34 Q -32 -26 -39 -18"/><path d="M 38 -34 Q 44 -26 37 -18"/>
-        <path d="M -44 -6 Q -38 3 -45 11"/><path d="M 44 -6 Q 50 3 43 11"/>
-        <path d="M -40 24 Q -35 33 -41 41"/><path d="M 40 24 Q 45 33 39 41"/>
+    <!-- Portrait 1: Two-toned &amp; darker lips -->
+    <g>
+      <rect x="26" y="84" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#gMask0)">
+        <rect x="26" y="84" width="256" height="186" fill="url(#gSkin0)"/>
+        <!-- Soft thigh sunlit volume -->
+        <ellipse cx="98.0" cy="184.0" rx="30" ry="52" fill="#ecc0a0" opacity="0.38" filter="url(#gBlur12)"/>
+        <ellipse cx="210.0" cy="184.0" rx="30" ry="52" fill="#ecc0a0" opacity="0.38" filter="url(#gBlur12)"/>
+        <!-- Natural melanin groin creases -->
+        <path d="M 110.0 130.0 C 92.0 166.0, 94.0 210.0, 122.0 244.0" fill="none" stroke="#844b37" stroke-width="12" stroke-linecap="round" opacity="0.34" filter="url(#gBlur9)"/>
+        <path d="M 198.0 130.0 C 216.0 166.0, 214.0 210.0, 186.0 244.0" fill="none" stroke="#844b37" stroke-width="12" stroke-linecap="round" opacity="0.34" filter="url(#gBlur9)"/>
+        <!-- Outer lips cushion (pure lineless airbrush) -->
+        <path d="M 126.0 130.0 C 106.0 156.0, 106.0 206.0, 128.0 234.0 C 138.0 244.0, 148.0 246.0, 154.0 246.0 C 144.0 230.0, 132.0 202.0, 132.0 168.0 C 136.0 146.0, 142.0 132.0, 126.0 130.0 Z" fill="#c3825f" filter="url(#gBlur2)"/>
+        <path d="M 182.0 130.0 C 202.0 156.0, 202.0 206.0, 180.0 234.0 C 170.0 244.0, 160.0 246.0, 154.0 246.0 C 164.0 230.0, 176.0 202.0, 176.0 168.0 C 172.0 146.0, 166.0 132.0, 182.0 130.0 Z" fill="#c3825f" filter="url(#gBlur2)"/>
+        <!-- Soft outer-lip light catch -->
+        <path d="M 120.0 156.0 C 112.0 180.0, 116.0 206.0, 130.0 226.0" fill="none" stroke="#ecc0a0" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <path d="M 188.0 156.0 C 196.0 180.0, 192.0 206.0, 178.0 226.0" fill="none" stroke="#ecc0a0" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <!-- Soft recessed shadow & inner vestibule -->
+        <ellipse cx="154.0" cy="184.0" rx="24" ry="52" fill="#ad5e65" filter="url(#gBlur2)"/>
+        <!-- Inner lips (Labia minora) -->
+        <path d="M 154.0 134.0 C 140.0 140.0, 129.0 162.0, 129.0 184.0 C 129.0 206.0, 140.0 224.0, 154.0 232.0 C 146.0 218.0, 142.0 192.0, 144.0 162.0 Z" fill="url(#gMinL0)" filter="url(#gBlur1)"/>
+        <path d="M 154.0 134.0 C 168.0 140.0, 178.0 164.0, 178.0 186.0 C 178.0 206.0, 168.0 224.0, 154.0 232.0 C 162.0 218.0, 166.0 192.0, 164.0 162.0 Z" fill="url(#gMinR0)" filter="url(#gBlur1)"/>
+        
+        <!-- Soft hood & pearlescent clitoral glans -->
+        <path d="M 143.0 152.0 C 145.0 134.0, 150.0 128.0, 154.0 128.0 C 158.0 128.0, 163.0 134.0, 165.0 152.0 C 160.0 146.0, 148.0 146.0, 143.0 152.0 Z" fill="#5e2f34" opacity="0.82" filter="url(#gBlur1)"/>
+        <ellipse cx="154.0" cy="151.0" rx="4.6" ry="5.5" fill="#d27986"/>
+        <ellipse cx="152.7" cy="149.2" rx="1.5" ry="2.0" fill="#fae0e3" opacity="0.62" filter="url(#gBlur1)"/>
+        <!-- Soft recessed vaginal opening shadow -->
+        <ellipse cx="154.0" cy="200.0" rx="9" ry="18" fill="#461620" opacity="0.62" filter="url(#gBlur2)"/>
+        <!-- Delicate pubic hair cloud -->
+        <ellipse cx="154.0" cy="120.0" rx="28" ry="13" fill="#4a2b20" opacity="0.14" filter="url(#gBlur6)"/>
+        <g fill="none" stroke-linecap="round">
+      <path d="M 156.9 117.8 C 159.6 120.9, 154.1 124.0, 155.8 126.3" stroke="#4a2c23" stroke-width="0.70" opacity="0.58"/>
+      <path d="M 134.5 127.8 C 129.8 132.3, 129.5 133.7, 130.6 136.2" stroke="#4a2c23" stroke-width="0.52" opacity="0.41"/>
+      <path d="M 179.5 124.1 C 179.7 126.6, 182.2 126.0, 183.8 128.3" stroke="#1f110d" stroke-width="0.69" opacity="0.33"/>
+      <path d="M 182.0 129.4 C 181.6 132.4, 188.8 135.8, 187.3 136.8" stroke="#4a2c23" stroke-width="0.50" opacity="0.49"/>
+      <path d="M 136.8 121.7 C 134.9 125.2, 138.9 126.1, 138.9 127.9" stroke="#4a2c23" stroke-width="0.65" opacity="0.56"/>
+      <path d="M 171.2 123.1 C 170.6 126.2, 174.4 129.6, 174.1 130.5" stroke="#2b1813" stroke-width="0.49" opacity="0.24"/>
+      <path d="M 175.3 121.5 C 172.1 125.1, 175.6 126.9, 172.3 126.4" stroke="#1f110d" stroke-width="0.53" opacity="0.26"/>
+      <path d="M 133.2 124.9 C 135.1 125.0, 131.4 130.1, 135.0 129.5" stroke="#4a2c23" stroke-width="0.56" opacity="0.41"/>
+      <path d="M 160.2 119.6 C 158.4 123.4, 160.3 123.3, 158.9 126.7" stroke="#4a2c23" stroke-width="0.47" opacity="0.60"/>
+      <path d="M 135.5 125.6 C 139.8 126.6, 135.9 132.9, 140.2 133.6" stroke="#3b221b" stroke-width="0.52" opacity="0.48"/>
+      <path d="M 135.4 122.7 C 137.4 125.6, 138.4 128.1, 138.9 131.6" stroke="#4a2c23" stroke-width="0.39" opacity="0.46"/>
+      <path d="M 180.1 124.0 C 180.3 126.0, 182.6 130.1, 183.5 130.9" stroke="#4a2c23" stroke-width="0.69" opacity="0.46"/>
+      <path d="M 133.8 117.9 C 136.9 120.9, 135.5 122.8, 132.9 126.5" stroke="#1f110d" stroke-width="0.59" opacity="0.26"/>
+      <path d="M 159.6 115.1 C 160.4 118.4, 161.8 121.4, 161.2 124.6" stroke="#3b221b" stroke-width="0.57" opacity="0.54"/>
+      <path d="M 178.7 110.4 C 174.5 113.8, 179.2 113.3, 177.4 116.3" stroke="#4a2c23" stroke-width="0.65" opacity="0.57"/>
+      <path d="M 124.7 141.7 C 125.3 144.8, 128.4 144.5, 127.0 146.2" stroke="#4a2c23" stroke-width="0.55" opacity="0.58"/>
+      <path d="M 177.5 119.7 C 179.6 121.0, 184.7 123.0, 180.8 126.7" stroke="#4a2c23" stroke-width="0.68" opacity="0.28"/>
+      <path d="M 148.0 113.9 C 149.2 116.5, 145.8 121.2, 149.3 123.2" stroke="#1f110d" stroke-width="0.43" opacity="0.31"/>
+      <path d="M 157.4 114.2 C 159.7 115.1, 161.1 119.0, 159.0 122.3" stroke="#1f110d" stroke-width="0.67" opacity="0.26"/>
+      <path d="M 127.2 131.9 C 125.5 133.1, 126.8 135.7, 131.2 138.1" stroke="#2b1813" stroke-width="0.70" opacity="0.33"/>
+      <path d="M 131.8 132.5 C 128.1 135.9, 130.2 136.2, 130.6 139.0" stroke="#1f110d" stroke-width="0.46" opacity="0.58"/>
+      <path d="M 119.9 132.0 C 123.9 134.1, 121.7 138.8, 122.3 140.7" stroke="#4a2c23" stroke-width="0.48" opacity="0.38"/>
+      <path d="M 166.2 109.3 C 165.4 110.8, 168.3 114.4, 166.4 114.8" stroke="#2b1813" stroke-width="0.44" opacity="0.33"/>
+      <path d="M 122.6 136.5 C 125.2 139.7, 121.5 143.1, 122.0 143.4" stroke="#1f110d" stroke-width="0.51" opacity="0.59"/>
+      <path d="M 143.9 106.1 C 146.6 109.9, 149.0 111.3, 145.9 111.3" stroke="#4a2c23" stroke-width="0.52" opacity="0.57"/>
+      <path d="M 189.0 136.3 C 187.1 137.2, 190.3 142.1, 189.4 143.5" stroke="#3b221b" stroke-width="0.45" opacity="0.27"/>
+      <path d="M 186.6 129.6 C 189.1 132.6, 188.2 134.4, 186.0 135.0" stroke="#1f110d" stroke-width="0.71" opacity="0.24"/>
+      <path d="M 135.3 127.3 C 137.1 131.8, 132.4 132.5, 136.7 136.2" stroke="#1f110d" stroke-width="0.48" opacity="0.24"/>
+      <path d="M 191.4 143.1 C 195.8 147.3, 195.2 149.9, 195.1 150.4" stroke="#1f110d" stroke-width="0.52" opacity="0.35"/>
+      <path d="M 139.1 121.0 C 139.7 126.0, 136.4 127.6, 137.6 129.7" stroke="#3b221b" stroke-width="0.55" opacity="0.38"/>
+      <path d="M 147.8 107.9 C 149.7 112.0, 152.0 112.5, 152.6 114.7" stroke="#1f110d" stroke-width="0.50" opacity="0.34"/>
+      <path d="M 145.3 127.4 C 140.7 128.2, 146.1 130.9, 142.7 131.2" stroke="#1f110d" stroke-width="0.47" opacity="0.29"/>
+      <path d="M 152.6 121.5 C 155.0 123.8, 149.4 123.2, 149.1 126.3" stroke="#1f110d" stroke-width="0.66" opacity="0.49"/>
+      <path d="M 191.1 141.7 C 195.7 146.5, 194.9 150.0, 193.8 151.0" stroke="#4a2c23" stroke-width="0.58" opacity="0.43"/>
+      <path d="M 159.8 114.3 C 162.2 118.1, 165.8 119.0, 161.7 119.8" stroke="#1f110d" stroke-width="0.49" opacity="0.38"/>
+      <path d="M 163.9 115.2 C 168.8 116.9, 169.1 120.0, 166.8 122.7" stroke="#4a2c23" stroke-width="0.58" opacity="0.45"/>
+      <path d="M 172.6 115.9 C 175.5 118.3, 174.8 119.0, 173.3 122.5" stroke="#4a2c23" stroke-width="0.52" opacity="0.29"/>
+        </g>
       </g>
+      <!-- Clean editorial label -->
+      <text x="154.0" y="280" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Two-toned &amp; darker lips</text>
+      <text x="154.0" y="299" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Lighter outer skin + deeper brown/plum</text>
+      <text x="154.0" y="315" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">inner folds—extremely common in India</text>
     </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Tucked &amp; natural hair</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Full cushioned outer lips, tucked centre,</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">real adult pubic hair—zero airbrushing</text>
-  </g>
-
-  <!-- ══ PORTRAIT 6: Darker Groin Creases & Real Skin Texture ══ -->
-  <g transform="translate(578, 358)">
-    <rect width="254" height="256" rx="18" fill="#fff6ec" stroke="#18121f" stroke-width="1.6"/>
-    <!-- Realistic deeper warm shading around inner thighs / groin crease -->
-    <ellipse cx="127" cy="100" rx="74" ry="78" fill="#b4785b" opacity="0.28" filter="url(#gSoft)"/>
-    <g transform="translate(127, 98)">
-      <!-- Subtle deeper groin fold shading -->
-      <path d="M -46 -32 C -64 4, -62 46, -34 74" fill="none" stroke="#6c3a2b" stroke-width="7" opacity="0.28" stroke-linecap="round" filter="url(#gSoft)"/>
-      <path d="M 46 -32 C 64 4, 62 46, 34 74" fill="none" stroke="#6c3a2b" stroke-width="7" opacity="0.28" stroke-linecap="round" filter="url(#gSoft)"/>
-      <path d="M -38 -52 C -56 -12, -54 38, -26 70 C -13 84, -3 88, 0 88 C 3 88, 13 84, 26 70 C 54 38, 56 -12, 38 -52 C 22 -68, -22 -68, -38 -52 Z" fill="url(#s6Outer)" stroke="#4c2a21" stroke-width="1.6" filter="url(#gEdge)"/>
-      <path d="M 0 -44 C -17 -34, -24 -2, -20 34 C -15 56, -7 68, 0 70 C 7 68, 15 56, 20 34 C 24 -2, 17 -34, 0 -44 Z" fill="url(#s6Inner)" stroke="#3e1d22" stroke-width="1.4" filter="url(#gEdge)"/>
-      <ellipse cx="0" cy="24" rx="7" ry="26" fill="#9c5560" opacity="0.68"/>
-      <path d="M -12 -32 C -9 -46, -4 -50, 0 -50 C 4 -50, 9 -46, 12 -32 C 7 -38, 4 -40, 0 -40 C -4 -40, -7 -38, -12 -32 Z" fill="#6b353a" stroke="#3e1d22" stroke-width="1.3"/>
-      <ellipse cx="0" cy="-29" rx="5" ry="5.8" fill="#b35e6e"/>
-      <!-- Tiny soft natural skin pores / harmless texture dots -->
-      <g fill="#5a3228" opacity="0.28">
-        <circle cx="-26" cy="-16" r="1.2"/><circle cx="-30" cy="8" r="1.1"/><circle cx="-24" cy="30" r="1.2"/>
-        <circle cx="26" cy="-12" r="1.1"/><circle cx="30" cy="12" r="1.2"/><circle cx="24" cy="34" r="1.1"/>
+    <!-- Portrait 2: Rich cocoa &amp; plum tones -->
+    <g>
+      <rect x="302" y="84" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#gMask1)">
+        <rect x="302" y="84" width="256" height="186" fill="url(#gSkin1)"/>
+        <!-- Soft thigh sunlit volume -->
+        <ellipse cx="374.0" cy="184.0" rx="30" ry="52" fill="#b2765b" opacity="0.38" filter="url(#gBlur12)"/>
+        <ellipse cx="486.0" cy="184.0" rx="30" ry="52" fill="#b2765b" opacity="0.38" filter="url(#gBlur12)"/>
+        <!-- Natural melanin groin creases -->
+        <path d="M 386.0 130.0 C 368.0 166.0, 370.0 210.0, 398.0 244.0" fill="none" stroke="#4e281d" stroke-width="12" stroke-linecap="round" opacity="0.34" filter="url(#gBlur9)"/>
+        <path d="M 474.0 130.0 C 492.0 166.0, 490.0 210.0, 462.0 244.0" fill="none" stroke="#4e281d" stroke-width="12" stroke-linecap="round" opacity="0.34" filter="url(#gBlur9)"/>
+        <!-- Outer lips cushion (pure lineless airbrush) -->
+        <path d="M 402.0 130.0 C 382.0 156.0, 382.0 206.0, 404.0 234.0 C 414.0 244.0, 424.0 246.0, 430.0 246.0 C 420.0 230.0, 408.0 202.0, 408.0 168.0 C 412.0 146.0, 418.0 132.0, 402.0 130.0 Z" fill="#7b4431" filter="url(#gBlur2)"/>
+        <path d="M 458.0 130.0 C 478.0 156.0, 478.0 206.0, 456.0 234.0 C 446.0 244.0, 436.0 246.0, 430.0 246.0 C 440.0 230.0, 452.0 202.0, 452.0 168.0 C 448.0 146.0, 442.0 132.0, 458.0 130.0 Z" fill="#7b4431" filter="url(#gBlur2)"/>
+        <!-- Soft outer-lip light catch -->
+        <path d="M 396.0 156.0 C 388.0 180.0, 392.0 206.0, 406.0 226.0" fill="none" stroke="#b2765b" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <path d="M 464.0 156.0 C 472.0 180.0, 468.0 206.0, 454.0 226.0" fill="none" stroke="#b2765b" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <!-- Soft recessed shadow & inner vestibule -->
+        <ellipse cx="430.0" cy="184.0" rx="24" ry="52" fill="#763941" filter="url(#gBlur2)"/>
+        <!-- Inner lips (Labia minora) -->
+        <path d="M 430.0 134.0 C 416.0 140.0, 405.0 162.0, 405.0 184.0 C 405.0 206.0, 416.0 224.0, 430.0 232.0 C 422.0 218.0, 418.0 192.0, 420.0 162.0 Z" fill="url(#gMinL1)" filter="url(#gBlur1)"/>
+        <path d="M 430.0 134.0 C 444.0 140.0, 454.0 164.0, 454.0 186.0 C 454.0 206.0, 444.0 224.0, 430.0 232.0 C 438.0 218.0, 442.0 192.0, 440.0 162.0 Z" fill="url(#gMinR1)" filter="url(#gBlur1)"/>
+        
+        <!-- Soft hood & pearlescent clitoral glans -->
+        <path d="M 419.0 152.0 C 421.0 134.0, 426.0 128.0, 430.0 128.0 C 434.0 128.0, 439.0 134.0, 441.0 152.0 C 436.0 146.0, 424.0 146.0, 419.0 152.0 Z" fill="#441f25" opacity="0.82" filter="url(#gBlur1)"/>
+        <ellipse cx="430.0" cy="151.0" rx="4.6" ry="5.5" fill="#a95c68"/>
+        <ellipse cx="428.7" cy="149.2" rx="1.5" ry="2.0" fill="#fae0e3" opacity="0.62" filter="url(#gBlur1)"/>
+        <!-- Soft recessed vaginal opening shadow -->
+        <ellipse cx="430.0" cy="200.0" rx="9" ry="18" fill="#461620" opacity="0.62" filter="url(#gBlur2)"/>
+        <!-- Delicate pubic hair cloud -->
+        <ellipse cx="430.0" cy="120.0" rx="28" ry="13" fill="#4a2b20" opacity="0.14" filter="url(#gBlur6)"/>
+        <g fill="none" stroke-linecap="round">
+      <path d="M 422.4 110.3 C 423.7 112.6, 423.5 116.0, 423.6 116.3" stroke="#3b221b" stroke-width="0.71" opacity="0.40"/>
+      <path d="M 434.7 122.7 C 435.0 123.6, 438.7 129.0, 436.0 128.9" stroke="#1f110d" stroke-width="0.63" opacity="0.40"/>
+      <path d="M 401.8 122.9 C 401.0 124.6, 404.3 126.9, 405.4 129.5" stroke="#3b221b" stroke-width="0.57" opacity="0.57"/>
+      <path d="M 399.8 127.0 C 398.4 131.0, 405.0 133.3, 402.4 134.6" stroke="#1f110d" stroke-width="0.63" opacity="0.51"/>
+      <path d="M 447.8 117.6 C 446.5 118.1, 447.7 121.7, 443.7 124.6" stroke="#4a2c23" stroke-width="0.48" opacity="0.54"/>
+      <path d="M 403.8 134.9 C 406.4 140.0, 405.9 142.2, 405.2 144.8" stroke="#4a2c23" stroke-width="0.57" opacity="0.49"/>
+      <path d="M 422.4 106.9 C 422.9 108.6, 420.0 113.2, 422.1 114.8" stroke="#2b1813" stroke-width="0.47" opacity="0.50"/>
+      <path d="M 409.7 113.2 C 410.7 114.6, 405.5 116.0, 405.6 119.0" stroke="#3b221b" stroke-width="0.61" opacity="0.40"/>
+      <path d="M 400.5 137.0 C 400.2 139.2, 393.9 141.6, 395.9 143.2" stroke="#4a2c23" stroke-width="0.46" opacity="0.32"/>
+      <path d="M 418.5 129.9 C 420.1 131.9, 418.7 135.3, 417.7 136.0" stroke="#2b1813" stroke-width="0.41" opacity="0.46"/>
+      <path d="M 424.9 118.3 C 427.9 118.1, 426.6 121.5, 422.0 122.9" stroke="#2b1813" stroke-width="0.39" opacity="0.53"/>
+      <path d="M 450.2 129.0 C 450.8 128.8, 450.3 134.2, 448.3 133.8" stroke="#3b221b" stroke-width="0.65" opacity="0.53"/>
+      <path d="M 427.6 115.3 C 425.1 116.3, 422.9 123.1, 424.3 123.7" stroke="#3b221b" stroke-width="0.55" opacity="0.45"/>
+      <path d="M 444.5 114.1 C 440.6 116.4, 442.1 116.1, 442.0 119.0" stroke="#4a2c23" stroke-width="0.42" opacity="0.46"/>
+      <path d="M 432.3 114.0 C 435.3 114.5, 434.7 117.1, 435.6 118.2" stroke="#4a2c23" stroke-width="0.49" opacity="0.34"/>
+      <path d="M 450.5 113.7 C 449.8 115.5, 450.7 115.9, 449.0 119.1" stroke="#3b221b" stroke-width="0.51" opacity="0.27"/>
+      <path d="M 410.7 111.8 C 407.8 111.5, 413.0 114.3, 409.8 115.7" stroke="#2b1813" stroke-width="0.38" opacity="0.53"/>
+      <path d="M 413.5 122.1 C 412.6 124.1, 416.3 127.8, 417.7 128.8" stroke="#2b1813" stroke-width="0.43" opacity="0.52"/>
+      <path d="M 442.8 114.7 C 441.3 119.1, 446.0 119.9, 441.5 121.8" stroke="#2b1813" stroke-width="0.70" opacity="0.35"/>
+      <path d="M 412.9 109.1 C 409.8 112.9, 413.2 117.7, 413.5 118.1" stroke="#2b1813" stroke-width="0.43" opacity="0.50"/>
+      <path d="M 421.3 129.1 C 423.4 132.4, 422.8 133.8, 422.5 135.0" stroke="#2b1813" stroke-width="0.60" opacity="0.48"/>
+      <path d="M 399.3 134.6 C 402.1 137.7, 397.9 143.1, 401.9 144.3" stroke="#2b1813" stroke-width="0.59" opacity="0.59"/>
+      <path d="M 450.4 111.9 C 450.7 111.7, 452.1 114.2, 449.7 116.7" stroke="#1f110d" stroke-width="0.52" opacity="0.39"/>
+      <path d="M 460.5 138.9 C 463.2 140.3, 465.1 142.8, 460.2 143.7" stroke="#3b221b" stroke-width="0.47" opacity="0.37"/>
+      <path d="M 433.3 107.5 C 428.8 111.5, 428.4 114.9, 427.9 116.0" stroke="#2b1813" stroke-width="0.65" opacity="0.48"/>
+      <path d="M 453.0 135.0 C 452.0 138.5, 454.1 137.5, 454.2 139.3" stroke="#1f110d" stroke-width="0.40" opacity="0.52"/>
+      <path d="M 419.6 128.4 C 421.1 129.1, 421.9 134.7, 419.5 135.7" stroke="#3b221b" stroke-width="0.63" opacity="0.37"/>
+      <path d="M 411.6 111.7 C 414.0 113.1, 409.6 115.5, 410.5 117.8" stroke="#3b221b" stroke-width="0.64" opacity="0.47"/>
+        </g>
       </g>
+      <!-- Clean editorial label -->
+      <text x="430.0" y="280" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Rich cocoa &amp; plum tones</text>
+      <text x="430.0" y="299" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Deep velvety melanin all over—healthy,</text>
+      <text x="430.0" y="315" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">gorgeous, never needs “lightening”</text>
     </g>
-    <text x="127" y="206" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Darker creases &amp; texture</text>
-    <text x="127" y="224" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Shaded inner thighs, fine creases &amp; tiny</text>
-    <text x="127" y="239" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">oil-gland bumps—just real human skin</text>
-  </g>
+    <!-- Portrait 3: Longer inner petals -->
+    <g>
+      <rect x="578" y="84" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#gMask2)">
+        <rect x="578" y="84" width="256" height="186" fill="url(#gSkin2)"/>
+        <!-- Soft thigh sunlit volume -->
+        <ellipse cx="650.0" cy="184.0" rx="30" ry="52" fill="#e6b593" opacity="0.38" filter="url(#gBlur12)"/>
+        <ellipse cx="762.0" cy="184.0" rx="30" ry="52" fill="#e6b593" opacity="0.38" filter="url(#gBlur12)"/>
+        <!-- Natural melanin groin creases -->
+        <path d="M 662.0 130.0 C 644.0 166.0, 646.0 210.0, 674.0 244.0" fill="none" stroke="#7d4533" stroke-width="12" stroke-linecap="round" opacity="0.34" filter="url(#gBlur9)"/>
+        <path d="M 750.0 130.0 C 768.0 166.0, 766.0 210.0, 738.0 244.0" fill="none" stroke="#7d4533" stroke-width="12" stroke-linecap="round" opacity="0.34" filter="url(#gBlur9)"/>
+        <!-- Outer lips cushion (pure lineless airbrush) -->
+        <path d="M 678.0 130.0 C 658.0 156.0, 658.0 206.0, 680.0 234.0 C 690.0 244.0, 700.0 246.0, 706.0 246.0 C 696.0 230.0, 684.0 202.0, 684.0 168.0 C 688.0 146.0, 694.0 132.0, 678.0 130.0 Z" fill="#b97957" filter="url(#gBlur2)"/>
+        <path d="M 734.0 130.0 C 754.0 156.0, 754.0 206.0, 732.0 234.0 C 722.0 244.0, 712.0 246.0, 706.0 246.0 C 716.0 230.0, 728.0 202.0, 728.0 168.0 C 724.0 146.0, 718.0 132.0, 734.0 130.0 Z" fill="#b97957" filter="url(#gBlur2)"/>
+        <!-- Soft outer-lip light catch -->
+        <path d="M 672.0 156.0 C 664.0 180.0, 668.0 206.0, 682.0 226.0" fill="none" stroke="#e6b593" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <path d="M 740.0 156.0 C 748.0 180.0, 744.0 206.0, 730.0 226.0" fill="none" stroke="#e6b593" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <!-- Soft recessed shadow & inner vestibule -->
+        <ellipse cx="706.0" cy="184.0" rx="24" ry="52" fill="#a95a62" filter="url(#gBlur2)"/>
+        <!-- Inner lips (Labia minora) -->
+        <path d="M 706.0 134.0 C 690.0 138.0, 672.0 160.0, 671.0 184.0 C 670.0 206.0, 684.0 226.0, 706.0 234.0 C 697.0 220.0, 691.0 194.0, 694.0 164.0 Z" fill="url(#gMinL2)" filter="url(#gBlur1)"/>
+        <path d="M 706.0 134.0 C 722.0 138.0, 740.0 162.0, 739.0 186.0 C 738.0 208.0, 726.0 226.0, 706.0 234.0 C 715.0 220.0, 721.0 194.0, 718.0 164.0 Z" fill="url(#gMinR2)" filter="url(#gBlur1)"/>
+        
+        <path d="M 676.0 168.0 C 670.0 184.0, 676.0 202.0, 688.0 218.0" fill="none" stroke="#e6b593" stroke-width="3.2" opacity="0.32" filter="url(#gBlur2)"/>
+        <path d="M 735.0 170.0 C 740.0 186.0, 734.0 204.0, 723.0 218.0" fill="none" stroke="#e6b593" stroke-width="3.2" opacity="0.32" filter="url(#gBlur2)"/>
+        <!-- Soft hood & pearlescent clitoral glans -->
+        <path d="M 695.0 152.0 C 697.0 134.0, 702.0 128.0, 706.0 128.0 C 710.0 128.0, 715.0 134.0, 717.0 152.0 C 712.0 146.0, 700.0 146.0, 695.0 152.0 Z" fill="#69353a" opacity="0.82" filter="url(#gBlur1)"/>
+        <ellipse cx="706.0" cy="151.0" rx="4.6" ry="5.5" fill="#ce7481"/>
+        <ellipse cx="704.7" cy="149.2" rx="1.5" ry="2.0" fill="#fae0e3" opacity="0.62" filter="url(#gBlur1)"/>
+        <!-- Soft recessed vaginal opening shadow -->
+        <ellipse cx="706.0" cy="200.0" rx="9" ry="18" fill="#461620" opacity="0.62" filter="url(#gBlur2)"/>
+        <!-- Delicate pubic hair cloud -->
+        <ellipse cx="706.0" cy="120.0" rx="28" ry="13" fill="#4a2b20" opacity="0.14" filter="url(#gBlur6)"/>
+        <g fill="none" stroke-linecap="round">
+      <path d="M 731.3 120.9 C 731.5 121.7, 732.2 124.5, 730.2 126.0" stroke="#4a2c23" stroke-width="0.48" opacity="0.43"/>
+      <path d="M 702.3 107.7 C 703.0 111.1, 703.1 114.2, 700.5 115.3" stroke="#4a2c23" stroke-width="0.70" opacity="0.55"/>
+      <path d="M 719.2 109.7 C 720.7 113.8, 718.8 114.7, 716.4 116.3" stroke="#3b221b" stroke-width="0.40" opacity="0.38"/>
+      <path d="M 687.7 124.3 C 692.3 126.4, 688.7 130.8, 690.3 133.4" stroke="#2b1813" stroke-width="0.63" opacity="0.30"/>
+      <path d="M 686.6 110.7 C 687.9 113.5, 682.0 114.8, 682.5 115.0" stroke="#3b221b" stroke-width="0.46" opacity="0.31"/>
+      <path d="M 735.5 132.3 C 735.1 137.0, 734.5 136.7, 738.4 140.8" stroke="#2b1813" stroke-width="0.70" opacity="0.40"/>
+      <path d="M 675.0 141.8 C 671.9 144.7, 674.2 144.4, 673.2 146.5" stroke="#1f110d" stroke-width="0.40" opacity="0.60"/>
+      <path d="M 722.8 125.1 C 725.4 126.7, 722.6 127.6, 723.7 129.6" stroke="#4a2c23" stroke-width="0.64" opacity="0.54"/>
+      <path d="M 675.6 131.0 C 674.4 133.4, 676.8 134.7, 671.3 138.2" stroke="#2b1813" stroke-width="0.52" opacity="0.52"/>
+      <path d="M 738.5 140.6 C 738.2 143.2, 741.0 148.2, 737.7 149.1" stroke="#4a2c23" stroke-width="0.55" opacity="0.32"/>
+      <path d="M 720.3 124.4 C 722.7 127.9, 718.0 128.6, 720.6 128.8" stroke="#1f110d" stroke-width="0.58" opacity="0.48"/>
+      <path d="M 736.3 132.9 C 736.0 134.1, 739.8 135.1, 740.0 137.9" stroke="#3b221b" stroke-width="0.62" opacity="0.41"/>
+      <path d="M 720.5 124.3 C 723.0 127.8, 724.6 129.0, 724.9 130.8" stroke="#4a2c23" stroke-width="0.46" opacity="0.39"/>
+      <path d="M 704.7 113.9 C 704.6 116.9, 705.6 121.9, 705.4 122.6" stroke="#2b1813" stroke-width="0.71" opacity="0.28"/>
+      <path d="M 707.5 117.2 C 710.9 119.6, 703.7 123.4, 708.8 125.6" stroke="#3b221b" stroke-width="0.59" opacity="0.37"/>
+      <path d="M 711.2 122.4 C 710.1 125.0, 712.4 125.3, 710.4 128.7" stroke="#4a2c23" stroke-width="0.48" opacity="0.58"/>
+      <path d="M 705.2 122.1 C 705.4 123.7, 703.6 127.3, 704.0 127.6" stroke="#3b221b" stroke-width="0.61" opacity="0.34"/>
+      <path d="M 714.3 111.6 C 717.1 111.8, 713.5 115.8, 714.0 117.3" stroke="#2b1813" stroke-width="0.44" opacity="0.32"/>
+      <path d="M 725.1 117.3 C 727.3 120.9, 720.3 123.1, 722.5 122.6" stroke="#4a2c23" stroke-width="0.61" opacity="0.41"/>
+      <path d="M 682.4 136.2 C 680.0 139.3, 681.9 141.2, 684.3 143.1" stroke="#2b1813" stroke-width="0.53" opacity="0.54"/>
+      <path d="M 687.2 126.9 C 687.3 130.4, 683.6 131.0, 688.9 134.7" stroke="#1f110d" stroke-width="0.45" opacity="0.57"/>
+      <path d="M 721.9 120.1 C 719.3 120.2, 722.8 122.7, 723.5 125.1" stroke="#3b221b" stroke-width="0.56" opacity="0.53"/>
+      <path d="M 723.6 124.8 C 728.1 125.9, 727.6 128.7, 726.5 130.7" stroke="#1f110d" stroke-width="0.64" opacity="0.26"/>
+      <path d="M 734.0 124.4 C 732.8 125.0, 740.0 130.4, 737.4 130.2" stroke="#1f110d" stroke-width="0.53" opacity="0.53"/>
+      <path d="M 719.9 125.7 C 722.2 128.1, 719.8 131.6, 720.6 132.7" stroke="#1f110d" stroke-width="0.42" opacity="0.25"/>
+      <path d="M 691.0 119.4 C 692.5 121.7, 690.1 122.3, 694.4 124.0" stroke="#1f110d" stroke-width="0.41" opacity="0.55"/>
+      <path d="M 707.9 117.0 C 710.5 119.3, 711.1 122.4, 711.5 123.3" stroke="#4a2c23" stroke-width="0.57" opacity="0.56"/>
+      <path d="M 674.3 130.3 C 673.1 133.1, 675.1 136.7, 677.6 137.1" stroke="#2b1813" stroke-width="0.45" opacity="0.44"/>
+      <path d="M 696.3 131.9 C 693.3 133.2, 691.3 140.6, 691.7 141.0" stroke="#4a2c23" stroke-width="0.64" opacity="0.35"/>
+      <path d="M 712.7 107.2 C 713.7 109.4, 717.5 111.8, 716.6 111.5" stroke="#3b221b" stroke-width="0.42" opacity="0.54"/>
+      <path d="M 707.6 117.4 C 709.1 120.2, 712.0 122.2, 710.1 121.7" stroke="#3b221b" stroke-width="0.44" opacity="0.57"/>
+      <path d="M 682.2 132.2 C 680.8 135.7, 680.5 137.1, 682.5 140.7" stroke="#4a2c23" stroke-width="0.53" opacity="0.58"/>
+      <path d="M 707.8 114.3 C 707.5 117.8, 706.5 118.5, 707.3 121.0" stroke="#4a2c23" stroke-width="0.51" opacity="0.44"/>
+      <path d="M 696.3 131.7 C 698.5 135.5, 693.1 137.4, 692.7 140.2" stroke="#4a2c23" stroke-width="0.69" opacity="0.51"/>
+      <path d="M 710.2 121.5 C 709.3 123.8, 710.1 129.0, 709.8 129.6" stroke="#4a2c23" stroke-width="0.55" opacity="0.49"/>
+      <path d="M 683.2 123.0 C 682.5 128.0, 679.0 131.3, 682.6 132.5" stroke="#3b221b" stroke-width="0.65" opacity="0.33"/>
+        </g>
+      </g>
+      <!-- Clean editorial label -->
+      <text x="706.0" y="280" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Longer inner petals</text>
+      <text x="706.0" y="299" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Inner folds peeking out past outer lips—</text>
+      <text x="706.0" y="315" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">literally over half of all women!</text>
+    </g>
+    <!-- Portrait 4: Natural asymmetry -->
+    <g>
+      <rect x="26" y="354" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#gMask3)">
+        <rect x="26" y="354" width="256" height="186" fill="url(#gSkin3)"/>
+        <!-- Soft thigh sunlit volume -->
+        <ellipse cx="98.0" cy="454.0" rx="30" ry="52" fill="#e0ae8b" opacity="0.38" filter="url(#gBlur12)"/>
+        <ellipse cx="210.0" cy="454.0" rx="30" ry="52" fill="#e0ae8b" opacity="0.38" filter="url(#gBlur12)"/>
+        <!-- Natural melanin groin creases -->
+        <path d="M 110.0 400.0 C 92.0 436.0, 94.0 480.0, 122.0 514.0" fill="none" stroke="#774130" stroke-width="12" stroke-linecap="round" opacity="0.34" filter="url(#gBlur9)"/>
+        <path d="M 198.0 400.0 C 216.0 436.0, 214.0 480.0, 186.0 514.0" fill="none" stroke="#774130" stroke-width="12" stroke-linecap="round" opacity="0.34" filter="url(#gBlur9)"/>
+        <!-- Outer lips cushion (pure lineless airbrush) -->
+        <path d="M 126.0 400.0 C 106.0 426.0, 106.0 476.0, 128.0 504.0 C 138.0 514.0, 148.0 516.0, 154.0 516.0 C 144.0 500.0, 132.0 472.0, 132.0 438.0 C 136.0 416.0, 142.0 402.0, 126.0 400.0 Z" fill="#b27251" filter="url(#gBlur2)"/>
+        <path d="M 182.0 400.0 C 202.0 426.0, 202.0 476.0, 180.0 504.0 C 170.0 514.0, 160.0 516.0, 154.0 516.0 C 164.0 500.0, 176.0 472.0, 176.0 438.0 C 172.0 416.0, 166.0 402.0, 182.0 400.0 Z" fill="#b27251" filter="url(#gBlur2)"/>
+        <!-- Soft outer-lip light catch -->
+        <path d="M 120.0 426.0 C 112.0 450.0, 116.0 476.0, 130.0 496.0" fill="none" stroke="#e0ae8b" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <path d="M 188.0 426.0 C 196.0 450.0, 192.0 476.0, 178.0 496.0" fill="none" stroke="#e0ae8b" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <!-- Soft recessed shadow & inner vestibule -->
+        <ellipse cx="154.0" cy="454.0" rx="24" ry="52" fill="#a3575f" filter="url(#gBlur2)"/>
+        <!-- Inner lips (Labia minora) -->
+        <path d="M 154.0 404.0 C 138.0 410.0, 119.0 434.0, 120.0 458.0 C 122.0 482.0, 136.0 498.0, 154.0 503.0 C 145.0 488.0, 140.0 464.0, 143.0 432.0 Z" fill="url(#gMinL3)" filter="url(#gBlur1)"/>
+        <path d="M 154.0 404.0 C 166.0 410.0, 174.0 432.0, 174.0 452.0 C 174.0 472.0, 166.0 492.0, 154.0 503.0 C 160.0 488.0, 163.0 464.0, 162.0 432.0 Z" fill="url(#gMinR3)" filter="url(#gBlur1)"/>
+        
+        <!-- Soft hood & pearlescent clitoral glans -->
+        <path d="M 143.0 422.0 C 145.0 404.0, 150.0 398.0, 154.0 398.0 C 158.0 398.0, 163.0 404.0, 165.0 422.0 C 160.0 416.0, 148.0 416.0, 143.0 422.0 Z" fill="#653338" opacity="0.82" filter="url(#gBlur1)"/>
+        <ellipse cx="154.0" cy="421.0" rx="4.6" ry="5.5" fill="#c9707d"/>
+        <ellipse cx="152.7" cy="419.2" rx="1.5" ry="2.0" fill="#fae0e3" opacity="0.62" filter="url(#gBlur1)"/>
+        <!-- Soft recessed vaginal opening shadow -->
+        <ellipse cx="154.0" cy="470.0" rx="9" ry="18" fill="#461620" opacity="0.62" filter="url(#gBlur2)"/>
+        <!-- Delicate pubic hair cloud -->
+        <ellipse cx="154.0" cy="390.0" rx="28" ry="13" fill="#4a2b20" opacity="0.14" filter="url(#gBlur6)"/>
+        <g fill="none" stroke-linecap="round">
+      <path d="M 170.9 398.0 C 173.1 399.9, 168.3 401.8, 167.6 402.7" stroke="#3b221b" stroke-width="0.65" opacity="0.50"/>
+      <path d="M 148.0 390.5 C 145.8 393.8, 146.4 394.0, 148.6 395.6" stroke="#4a2c23" stroke-width="0.53" opacity="0.34"/>
+      <path d="M 173.5 394.6 C 176.7 396.4, 175.7 398.0, 176.9 399.7" stroke="#3b221b" stroke-width="0.64" opacity="0.42"/>
+      <path d="M 175.2 400.6 C 171.7 402.1, 175.4 407.1, 170.0 408.3" stroke="#1f110d" stroke-width="0.51" opacity="0.49"/>
+      <path d="M 133.1 387.4 C 130.6 390.2, 135.3 393.4, 135.4 394.9" stroke="#1f110d" stroke-width="0.42" opacity="0.58"/>
+      <path d="M 175.8 396.6 C 177.5 397.6, 181.3 402.7, 181.4 405.1" stroke="#3b221b" stroke-width="0.48" opacity="0.44"/>
+      <path d="M 189.9 411.2 C 191.4 413.3, 189.5 416.4, 193.1 417.4" stroke="#2b1813" stroke-width="0.45" opacity="0.27"/>
+      <path d="M 123.4 376.3 C 123.4 378.0, 125.9 382.9, 124.8 384.1" stroke="#2b1813" stroke-width="0.60" opacity="0.53"/>
+      <path d="M 165.6 382.5 C 168.5 384.1, 161.9 385.7, 165.9 388.7" stroke="#3b221b" stroke-width="0.46" opacity="0.52"/>
+      <path d="M 177.9 400.6 C 175.9 404.8, 170.6 407.9, 171.2 408.1" stroke="#4a2c23" stroke-width="0.46" opacity="0.39"/>
+      <path d="M 173.9 395.8 C 173.9 396.7, 170.1 399.5, 169.0 401.3" stroke="#3b221b" stroke-width="0.56" opacity="0.46"/>
+      <path d="M 132.3 397.6 C 130.0 402.2, 132.2 404.0, 129.6 405.3" stroke="#4a2c23" stroke-width="0.46" opacity="0.46"/>
+      <path d="M 173.9 383.2 C 170.7 386.6, 172.0 390.4, 171.2 391.6" stroke="#1f110d" stroke-width="0.49" opacity="0.44"/>
+      <path d="M 128.8 381.5 C 128.1 381.9, 132.0 386.3, 129.9 387.2" stroke="#2b1813" stroke-width="0.66" opacity="0.33"/>
+      <path d="M 123.4 405.4 C 121.5 405.9, 124.4 409.2, 121.1 410.3" stroke="#2b1813" stroke-width="0.40" opacity="0.36"/>
+      <path d="M 161.8 377.2 C 158.8 378.8, 159.2 380.1, 156.8 383.4" stroke="#1f110d" stroke-width="0.70" opacity="0.56"/>
+      <path d="M 173.2 395.6 C 169.9 396.8, 173.5 402.3, 174.2 404.7" stroke="#1f110d" stroke-width="0.46" opacity="0.42"/>
+      <path d="M 147.7 380.4 C 148.1 381.9, 148.4 385.5, 143.6 386.2" stroke="#1f110d" stroke-width="0.55" opacity="0.55"/>
+      <path d="M 126.5 392.7 C 127.2 393.9, 129.5 395.7, 128.2 399.0" stroke="#4a2c23" stroke-width="0.49" opacity="0.52"/>
+      <path d="M 118.5 407.7 C 116.0 410.4, 116.5 413.1, 118.7 412.8" stroke="#3b221b" stroke-width="0.53" opacity="0.30"/>
+      <path d="M 126.8 397.1 C 127.8 397.7, 128.6 401.0, 127.8 404.5" stroke="#3b221b" stroke-width="0.57" opacity="0.44"/>
+      <path d="M 166.2 396.4 C 166.3 396.3, 170.4 401.1, 165.9 401.5" stroke="#4a2c23" stroke-width="0.49" opacity="0.60"/>
+      <path d="M 120.4 412.5 C 119.4 415.6, 119.5 418.8, 124.1 419.1" stroke="#4a2c23" stroke-width="0.43" opacity="0.29"/>
+      <path d="M 166.7 394.0 C 164.9 397.4, 167.6 399.1, 162.7 399.9" stroke="#1f110d" stroke-width="0.65" opacity="0.47"/>
+      <path d="M 141.0 381.4 C 136.1 385.7, 140.2 388.7, 138.3 389.7" stroke="#4a2c23" stroke-width="0.48" opacity="0.31"/>
+      <path d="M 149.7 381.5 C 151.2 384.5, 144.3 387.3, 145.5 388.8" stroke="#4a2c23" stroke-width="0.48" opacity="0.29"/>
+      <path d="M 131.1 396.9 C 133.0 400.2, 125.1 404.7, 125.3 404.9" stroke="#4a2c23" stroke-width="0.60" opacity="0.47"/>
+      <path d="M 121.3 402.6 C 121.0 403.5, 119.3 408.9, 119.0 409.7" stroke="#1f110d" stroke-width="0.67" opacity="0.32"/>
+      <path d="M 174.2 383.4 C 171.3 384.3, 174.6 385.5, 175.0 388.0" stroke="#2b1813" stroke-width="0.46" opacity="0.50"/>
+      <path d="M 176.7 397.0 C 172.8 399.0, 174.7 400.6, 174.1 402.3" stroke="#1f110d" stroke-width="0.47" opacity="0.26"/>
+      <path d="M 156.8 391.2 C 154.1 393.1, 151.5 392.9, 156.2 396.0" stroke="#4a2c23" stroke-width="0.65" opacity="0.25"/>
+      <path d="M 187.7 407.4 C 185.8 411.3, 187.8 411.8, 187.6 414.1" stroke="#3b221b" stroke-width="0.61" opacity="0.45"/>
+      <path d="M 179.2 395.8 C 179.6 399.2, 179.9 400.6, 175.8 403.5" stroke="#1f110d" stroke-width="0.49" opacity="0.52"/>
+      <path d="M 124.6 406.5 C 120.1 409.5, 120.8 412.1, 122.7 412.2" stroke="#3b221b" stroke-width="0.57" opacity="0.42"/>
+      <path d="M 191.7 413.3 C 192.5 417.7, 197.9 420.0, 197.3 421.1" stroke="#2b1813" stroke-width="0.68" opacity="0.47"/>
+      <path d="M 128.8 401.5 C 127.9 404.8, 133.5 408.8, 130.9 409.3" stroke="#2b1813" stroke-width="0.58" opacity="0.36"/>
+      <path d="M 138.1 397.2 C 136.3 399.2, 139.0 405.1, 137.4 405.8" stroke="#2b1813" stroke-width="0.41" opacity="0.46"/>
+      <path d="M 117.3 412.2 C 120.4 413.8, 116.6 418.0, 119.9 418.1" stroke="#2b1813" stroke-width="0.43" opacity="0.52"/>
+      <path d="M 172.1 384.6 C 173.2 385.9, 171.3 391.7, 169.8 393.9" stroke="#1f110d" stroke-width="0.55" opacity="0.50"/>
+        </g>
+      </g>
+      <!-- Clean editorial label -->
+      <text x="154.0" y="550" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Natural asymmetry</text>
+      <text x="154.0" y="569" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">One side longer or folded differently—</text>
+      <text x="154.0" y="585" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">just like your eyebrows or breasts</text>
+    </g>
+    <!-- Portrait 5: Tucked &amp; natural hair -->
+    <g>
+      <rect x="302" y="354" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#gMask4)">
+        <rect x="302" y="354" width="256" height="186" fill="url(#gSkin4)"/>
+        <!-- Soft thigh sunlit volume -->
+        <ellipse cx="374.0" cy="454.0" rx="30" ry="52" fill="#d9a482" opacity="0.38" filter="url(#gBlur12)"/>
+        <ellipse cx="486.0" cy="454.0" rx="30" ry="52" fill="#d9a482" opacity="0.38" filter="url(#gBlur12)"/>
+        <!-- Natural melanin groin creases -->
+        <path d="M 386.0 400.0 C 368.0 436.0, 370.0 480.0, 398.0 514.0" fill="none" stroke="#703c2c" stroke-width="12" stroke-linecap="round" opacity="0.34" filter="url(#gBlur9)"/>
+        <path d="M 474.0 400.0 C 492.0 436.0, 490.0 480.0, 462.0 514.0" fill="none" stroke="#703c2c" stroke-width="12" stroke-linecap="round" opacity="0.34" filter="url(#gBlur9)"/>
+        <!-- Outer lips cushion (pure lineless airbrush) -->
+        <path d="M 402.0 400.0 C 376.0 426.0, 376.0 476.0, 404.0 504.0 C 414.0 514.0, 424.0 516.0, 430.0 516.0 C 420.0 500.0, 417.0 472.0, 417.0 438.0 C 421.0 416.0, 418.0 402.0, 402.0 400.0 Z" fill="#ac6c4c" filter="url(#gBlur2)"/>
+        <path d="M 458.0 400.0 C 484.0 426.0, 484.0 476.0, 456.0 504.0 C 446.0 514.0, 436.0 516.0, 430.0 516.0 C 440.0 500.0, 443.0 472.0, 443.0 438.0 C 439.0 416.0, 442.0 402.0, 458.0 400.0 Z" fill="#ac6c4c" filter="url(#gBlur2)"/>
+        <!-- Soft outer-lip light catch -->
+        <path d="M 396.0 426.0 C 388.0 450.0, 392.0 476.0, 406.0 496.0" fill="none" stroke="#d9a482" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <path d="M 464.0 426.0 C 472.0 450.0, 468.0 476.0, 454.0 496.0" fill="none" stroke="#d9a482" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <!-- Soft recessed shadow & inner vestibule -->
+        <ellipse cx="430.0" cy="454.0" rx="16" ry="52" fill="#9c535b" filter="url(#gBlur2)"/>
+        <!-- Inner lips (Labia minora) -->
+        <path d="M 430.0 406.0 C 421.0 414.0, 417.0 436.0, 418.0 456.0 C 419.0 476.0, 424.0 492.0, 430.0 498.0 Z" fill="url(#gMinL4)" filter="url(#gBlur1)"/>
+        <path d="M 430.0 406.0 C 439.0 414.0, 443.0 436.0, 442.0 456.0 C 441.0 476.0, 436.0 492.0, 430.0 498.0 Z" fill="url(#gMinR4)" filter="url(#gBlur1)"/>
+        
+        <!-- Soft hood & pearlescent clitoral glans -->
+        <path d="M 419.0 422.0 C 421.0 404.0, 426.0 398.0, 430.0 398.0 C 434.0 398.0, 439.0 404.0, 441.0 422.0 C 436.0 416.0, 424.0 416.0, 419.0 422.0 Z" fill="#6c3a3e" opacity="0.82" filter="url(#gBlur1)"/>
+        <ellipse cx="430.0" cy="421.0" rx="4.6" ry="5.5" fill="#c26c79"/>
+        <ellipse cx="428.7" cy="419.2" rx="1.5" ry="2.0" fill="#fae0e3" opacity="0.62" filter="url(#gBlur1)"/>
+        <!-- Soft recessed vaginal opening shadow -->
+        <ellipse cx="430.0" cy="470.0" rx="5.5" ry="18" fill="#461620" opacity="0.52" filter="url(#gBlur2)"/>
+        <!-- Delicate pubic hair cloud -->
+        <ellipse cx="430.0" cy="390.0" rx="28" ry="13" fill="#4a2b20" opacity="0.14" filter="url(#gBlur6)"/>
+        <g fill="none" stroke-linecap="round">
+      <path d="M 460.2 408.1 C 459.4 410.9, 459.2 413.4, 458.4 413.1" stroke="#1f110d" stroke-width="0.42" opacity="0.56"/>
+      <path d="M 420.0 388.5 C 422.4 391.5, 415.6 394.7, 418.2 397.7" stroke="#2b1813" stroke-width="0.64" opacity="0.40"/>
+      <path d="M 393.2 410.0 C 390.8 411.4, 392.5 413.3, 397.0 417.1" stroke="#3b221b" stroke-width="0.67" opacity="0.58"/>
+      <path d="M 396.9 416.8 C 400.1 419.7, 398.8 418.6, 393.6 421.6" stroke="#3b221b" stroke-width="0.38" opacity="0.31"/>
+      <path d="M 465.7 403.6 C 470.0 408.2, 470.4 411.9, 468.2 412.1" stroke="#1f110d" stroke-width="0.58" opacity="0.51"/>
+      <path d="M 423.6 386.2 C 421.5 389.9, 417.4 393.4, 418.2 393.7" stroke="#2b1813" stroke-width="0.47" opacity="0.52"/>
+      <path d="M 387.6 424.8 C 387.3 428.2, 385.9 427.6, 386.0 429.4" stroke="#4a2c23" stroke-width="0.46" opacity="0.34"/>
+      <path d="M 464.7 397.6 C 468.1 398.2, 468.1 403.5, 465.2 403.4" stroke="#1f110d" stroke-width="0.42" opacity="0.46"/>
+      <path d="M 471.4 423.0 C 470.4 426.2, 464.4 429.3, 468.0 430.7" stroke="#2b1813" stroke-width="0.40" opacity="0.36"/>
+      <path d="M 416.1 390.9 C 418.4 395.1, 417.9 399.1, 416.5 399.8" stroke="#2b1813" stroke-width="0.63" opacity="0.38"/>
+      <path d="M 463.8 420.6 C 463.2 422.8, 460.7 426.3, 460.6 427.8" stroke="#3b221b" stroke-width="0.51" opacity="0.32"/>
+      <path d="M 462.5 411.3 C 460.7 411.6, 461.5 413.5, 464.4 416.1" stroke="#3b221b" stroke-width="0.65" opacity="0.39"/>
+      <path d="M 468.3 414.7 C 468.4 414.9, 466.8 418.7, 465.8 419.3" stroke="#2b1813" stroke-width="0.44" opacity="0.28"/>
+      <path d="M 392.2 426.1 C 387.8 428.8, 392.4 431.0, 389.9 433.9" stroke="#4a2c23" stroke-width="0.65" opacity="0.58"/>
+      <path d="M 450.8 403.0 C 451.8 402.8, 447.2 405.0, 449.0 407.6" stroke="#2b1813" stroke-width="0.42" opacity="0.31"/>
+      <path d="M 408.0 385.0 C 404.3 388.3, 407.4 388.5, 404.6 390.5" stroke="#3b221b" stroke-width="0.49" opacity="0.53"/>
+      <path d="M 458.7 379.8 C 461.8 381.9, 459.9 383.5, 458.1 387.0" stroke="#2b1813" stroke-width="0.68" opacity="0.24"/>
+      <path d="M 455.9 403.4 C 452.0 404.8, 448.4 410.1, 450.9 411.4" stroke="#4a2c23" stroke-width="0.41" opacity="0.41"/>
+      <path d="M 389.0 416.5 C 389.4 419.7, 387.7 423.0, 390.7 425.3" stroke="#1f110d" stroke-width="0.59" opacity="0.53"/>
+      <path d="M 422.6 377.1 C 421.9 377.3, 421.0 380.4, 422.2 381.7" stroke="#3b221b" stroke-width="0.57" opacity="0.32"/>
+      <path d="M 427.3 389.8 C 423.0 393.6, 428.2 395.1, 425.3 396.3" stroke="#1f110d" stroke-width="0.42" opacity="0.25"/>
+      <path d="M 457.7 400.9 C 460.1 404.0, 461.6 404.2, 459.0 407.0" stroke="#3b221b" stroke-width="0.72" opacity="0.35"/>
+      <path d="M 473.1 423.1 C 475.7 425.1, 468.4 429.4, 473.3 430.9" stroke="#2b1813" stroke-width="0.46" opacity="0.52"/>
+      <path d="M 465.1 409.5 C 461.9 413.0, 464.3 415.4, 467.6 415.8" stroke="#3b221b" stroke-width="0.53" opacity="0.48"/>
+      <path d="M 466.1 377.6 C 469.5 379.0, 465.1 384.6, 471.8 384.4" stroke="#4a2c23" stroke-width="0.40" opacity="0.35"/>
+      <path d="M 465.0 378.2 C 463.8 381.7, 469.0 383.0, 467.3 384.5" stroke="#4a2c23" stroke-width="0.39" opacity="0.26"/>
+      <path d="M 392.9 408.5 C 393.3 413.1, 394.5 417.0, 390.0 417.9" stroke="#4a2c23" stroke-width="0.39" opacity="0.25"/>
+      <path d="M 474.7 427.4 C 472.8 430.0, 474.8 432.6, 476.0 434.2" stroke="#3b221b" stroke-width="0.67" opacity="0.60"/>
+      <path d="M 462.4 385.5 C 464.5 385.6, 463.2 389.6, 458.6 390.5" stroke="#3b221b" stroke-width="0.50" opacity="0.30"/>
+      <path d="M 430.3 388.9 C 432.2 389.4, 431.0 394.0, 430.5 394.6" stroke="#3b221b" stroke-width="0.51" opacity="0.58"/>
+      <path d="M 435.7 378.1 C 437.1 379.1, 435.8 382.8, 437.5 384.3" stroke="#3b221b" stroke-width="0.56" opacity="0.37"/>
+      <path d="M 438.8 387.7 C 437.5 390.2, 436.9 391.6, 441.1 393.7" stroke="#2b1813" stroke-width="0.61" opacity="0.54"/>
+      <path d="M 447.2 407.4 C 446.2 408.9, 444.0 412.9, 446.0 415.9" stroke="#3b221b" stroke-width="0.44" opacity="0.47"/>
+      <path d="M 410.7 391.0 C 408.6 394.7, 408.8 393.2, 408.7 396.4" stroke="#4a2c23" stroke-width="0.54" opacity="0.51"/>
+      <path d="M 398.0 415.8 C 397.1 418.0, 393.2 422.2, 396.4 422.1" stroke="#1f110d" stroke-width="0.64" opacity="0.32"/>
+      <path d="M 430.8 393.1 C 432.4 394.8, 433.5 397.6, 428.7 397.7" stroke="#3b221b" stroke-width="0.53" opacity="0.38"/>
+      <path d="M 417.8 403.9 C 418.7 407.5, 418.7 409.6, 416.4 410.7" stroke="#1f110d" stroke-width="0.51" opacity="0.55"/>
+      <path d="M 393.8 400.5 C 393.8 401.6, 392.9 405.7, 393.3 405.6" stroke="#3b221b" stroke-width="0.62" opacity="0.50"/>
+      <path d="M 415.7 378.6 C 420.4 382.5, 419.4 382.7, 416.8 386.5" stroke="#4a2c23" stroke-width="0.65" opacity="0.35"/>
+      <path d="M 400.8 396.9 C 399.6 397.4, 401.4 401.1, 398.5 401.3" stroke="#2b1813" stroke-width="0.67" opacity="0.53"/>
+      <path d="M 387.8 426.0 C 388.7 427.7, 390.0 429.9, 387.6 431.3" stroke="#3b221b" stroke-width="0.56" opacity="0.54"/>
+      <path d="M 442.7 406.3 C 444.2 409.4, 438.5 408.9, 438.6 412.0" stroke="#2b1813" stroke-width="0.52" opacity="0.39"/>
+      <path d="M 474.9 417.5 C 476.6 417.9, 476.1 424.0, 475.4 424.0" stroke="#3b221b" stroke-width="0.57" opacity="0.59"/>
+      <path d="M 456.7 388.4 C 454.6 388.3, 452.8 391.4, 456.2 393.3" stroke="#4a2c23" stroke-width="0.43" opacity="0.56"/>
+      <path d="M 467.6 422.6 C 463.1 423.8, 465.8 429.9, 464.8 429.9" stroke="#2b1813" stroke-width="0.51" opacity="0.50"/>
+      <path d="M 443.8 384.6 C 442.2 387.0, 440.5 390.4, 441.4 391.4" stroke="#3b221b" stroke-width="0.68" opacity="0.46"/>
+      <path d="M 452.0 407.1 C 450.2 408.3, 453.4 410.9, 449.7 413.6" stroke="#1f110d" stroke-width="0.46" opacity="0.25"/>
+      <path d="M 450.3 391.6 C 445.8 394.2, 449.4 399.7, 448.6 400.3" stroke="#4a2c23" stroke-width="0.40" opacity="0.39"/>
+      <path d="M 422.6 384.2 C 427.1 386.4, 426.1 387.6, 423.7 389.8" stroke="#2b1813" stroke-width="0.66" opacity="0.45"/>
+      <path d="M 428.8 377.5 C 430.3 381.2, 433.6 381.3, 430.0 383.0" stroke="#1f110d" stroke-width="0.39" opacity="0.31"/>
+      <path d="M 416.6 409.1 C 415.7 411.1, 414.5 415.5, 420.5 415.2" stroke="#2b1813" stroke-width="0.57" opacity="0.48"/>
+      <path d="M 443.9 397.5 C 444.0 400.8, 449.2 402.0, 446.2 405.8" stroke="#4a2c23" stroke-width="0.60" opacity="0.40"/>
+      <path d="M 381.8 425.6 C 380.0 427.5, 377.1 430.8, 381.8 431.7" stroke="#1f110d" stroke-width="0.38" opacity="0.43"/>
+      <path d="M 424.4 389.4 C 426.7 391.6, 430.9 394.4, 426.8 396.9" stroke="#2b1813" stroke-width="0.68" opacity="0.43"/>
+      <path d="M 401.2 405.3 C 401.2 407.4, 401.4 407.3, 403.2 410.1" stroke="#4a2c23" stroke-width="0.45" opacity="0.42"/>
+      <path d="M 420.1 378.9 C 418.9 380.9, 426.4 384.1, 425.1 385.6" stroke="#1f110d" stroke-width="0.46" opacity="0.35"/>
+      <path d="M 409.2 387.2 C 407.1 390.6, 408.9 392.4, 406.6 396.3" stroke="#2b1813" stroke-width="0.54" opacity="0.40"/>
+        </g>
+      </g>
+      <!-- Clean editorial label -->
+      <text x="430.0" y="550" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Tucked &amp; natural hair</text>
+      <text x="430.0" y="569" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Full cushioned outer lips, tucked centre,</text>
+      <text x="430.0" y="585" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">real adult pubic hair—zero airbrushing</text>
+    </g>
+    <!-- Portrait 6: Darker creases &amp; texture -->
+    <g>
+      <rect x="578" y="354" width="256" height="250" rx="18" fill="#fffcf6" stroke="#e6d6c8" stroke-width="1.4"/>
+      <g mask="url(#gMask5)">
+        <rect x="578" y="354" width="256" height="186" fill="url(#gSkin5)"/>
+        <!-- Soft thigh sunlit volume -->
+        <ellipse cx="650.0" cy="454.0" rx="30" ry="52" fill="#e7ba99" opacity="0.38" filter="url(#gBlur12)"/>
+        <ellipse cx="762.0" cy="454.0" rx="30" ry="52" fill="#e7ba99" opacity="0.38" filter="url(#gBlur12)"/>
+        <!-- Natural melanin groin creases -->
+        <path d="M 662.0 400.0 C 644.0 436.0, 646.0 480.0, 674.0 514.0" fill="none" stroke="#693626" stroke-width="16" stroke-linecap="round" opacity="0.52" filter="url(#gBlur9)"/>
+        <path d="M 750.0 400.0 C 768.0 436.0, 766.0 480.0, 738.0 514.0" fill="none" stroke="#693626" stroke-width="16" stroke-linecap="round" opacity="0.52" filter="url(#gBlur9)"/>
+        <!-- Outer lips cushion (pure lineless airbrush) -->
+        <path d="M 678.0 400.0 C 658.0 426.0, 658.0 476.0, 680.0 504.0 C 690.0 514.0, 700.0 516.0, 706.0 516.0 C 696.0 500.0, 684.0 472.0, 684.0 438.0 C 688.0 416.0, 694.0 402.0, 678.0 400.0 Z" fill="#ba7a59" filter="url(#gBlur2)"/>
+        <path d="M 734.0 400.0 C 754.0 426.0, 754.0 476.0, 732.0 504.0 C 722.0 514.0, 712.0 516.0, 706.0 516.0 C 716.0 500.0, 728.0 472.0, 728.0 438.0 C 724.0 416.0, 718.0 402.0, 734.0 400.0 Z" fill="#ba7a59" filter="url(#gBlur2)"/>
+        <!-- Soft outer-lip light catch -->
+        <path d="M 672.0 426.0 C 664.0 450.0, 668.0 476.0, 682.0 496.0" fill="none" stroke="#e7ba99" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <path d="M 740.0 426.0 C 748.0 450.0, 744.0 476.0, 730.0 496.0" fill="none" stroke="#e7ba99" stroke-width="8" stroke-linecap="round" opacity="0.34" filter="url(#gBlur6)"/>
+        <!-- Soft recessed shadow & inner vestibule -->
+        <ellipse cx="706.0" cy="454.0" rx="24" ry="52" fill="#a65961" filter="url(#gBlur2)"/>
+        <!-- Inner lips (Labia minora) -->
+        <path d="M 706.0 404.0 C 692.0 410.0, 681.0 432.0, 681.0 454.0 C 681.0 476.0, 692.0 494.0, 706.0 502.0 C 698.0 488.0, 694.0 462.0, 696.0 432.0 Z" fill="url(#gMinL5)" filter="url(#gBlur1)"/>
+        <path d="M 706.0 404.0 C 720.0 410.0, 730.0 434.0, 730.0 456.0 C 730.0 476.0, 720.0 494.0, 706.0 502.0 C 714.0 488.0, 718.0 462.0, 716.0 432.0 Z" fill="url(#gMinR5)" filter="url(#gBlur1)"/>
+        
+        <g fill="#e7ba99" opacity="0.48">
+          <circle cx="690.0" cy="442.0" r="1.1"/><circle cx="688.0" cy="450.0" r="1.0"/>
+          <circle cx="691.0" cy="458.0" r="0.9"/><circle cx="722.0" cy="444.0" r="1.0"/>
+          <circle cx="724.0" cy="454.0" r="1.1"/><circle cx="721.0" cy="462.0" r="0.9"/>
+        </g>
+        <!-- Soft hood & pearlescent clitoral glans -->
+        <path d="M 695.0 422.0 C 697.0 404.0, 702.0 398.0, 706.0 398.0 C 710.0 398.0, 715.0 404.0, 717.0 422.0 C 712.0 416.0, 700.0 416.0, 695.0 422.0 Z" fill="#643337" opacity="0.82" filter="url(#gBlur1)"/>
+        <ellipse cx="706.0" cy="421.0" rx="4.6" ry="5.5" fill="#cc7480"/>
+        <ellipse cx="704.7" cy="419.2" rx="1.5" ry="2.0" fill="#fae0e3" opacity="0.62" filter="url(#gBlur1)"/>
+        <!-- Soft recessed vaginal opening shadow -->
+        <ellipse cx="706.0" cy="470.0" rx="9" ry="18" fill="#461620" opacity="0.62" filter="url(#gBlur2)"/>
+        <!-- Delicate pubic hair cloud -->
+        <ellipse cx="706.0" cy="390.0" rx="28" ry="13" fill="#4a2b20" opacity="0.14" filter="url(#gBlur6)"/>
+        <g fill="none" stroke-linecap="round">
+      <path d="M 726.8 393.8 C 726.1 394.6, 727.7 401.3, 728.5 401.6" stroke="#2b1813" stroke-width="0.47" opacity="0.57"/>
+      <path d="M 735.4 407.9 C 737.7 411.3, 736.0 414.5, 736.0 415.0" stroke="#2b1813" stroke-width="0.68" opacity="0.31"/>
+      <path d="M 678.1 398.6 C 681.6 400.1, 678.3 401.4, 680.7 403.5" stroke="#4a2c23" stroke-width="0.44" opacity="0.50"/>
+      <path d="M 692.1 394.0 C 696.3 394.4, 689.3 397.4, 692.2 399.7" stroke="#4a2c23" stroke-width="0.62" opacity="0.50"/>
+      <path d="M 704.9 382.3 C 702.3 382.2, 704.8 385.0, 703.2 387.8" stroke="#3b221b" stroke-width="0.54" opacity="0.34"/>
+      <path d="M 734.4 385.5 C 732.4 387.5, 731.4 393.2, 732.2 394.5" stroke="#1f110d" stroke-width="0.67" opacity="0.46"/>
+      <path d="M 727.9 400.3 C 729.7 402.6, 729.0 403.9, 731.3 405.9" stroke="#4a2c23" stroke-width="0.61" opacity="0.44"/>
+      <path d="M 704.9 383.2 C 704.8 387.4, 706.8 388.9, 708.8 391.4" stroke="#4a2c23" stroke-width="0.59" opacity="0.51"/>
+      <path d="M 671.0 408.7 C 673.9 411.3, 668.1 413.7, 670.9 414.0" stroke="#4a2c23" stroke-width="0.54" opacity="0.46"/>
+      <path d="M 729.6 392.9 C 728.2 394.5, 730.5 400.6, 727.0 402.8" stroke="#2b1813" stroke-width="0.41" opacity="0.45"/>
+      <path d="M 670.7 406.3 C 672.4 408.5, 667.0 410.9, 669.8 410.7" stroke="#2b1813" stroke-width="0.67" opacity="0.31"/>
+      <path d="M 704.8 388.6 C 706.7 389.0, 705.7 393.4, 702.8 393.3" stroke="#2b1813" stroke-width="0.69" opacity="0.53"/>
+      <path d="M 694.4 386.4 C 694.3 391.2, 694.7 393.2, 697.6 395.7" stroke="#1f110d" stroke-width="0.46" opacity="0.31"/>
+      <path d="M 717.6 386.4 C 718.9 389.8, 720.4 390.8, 720.5 394.9" stroke="#3b221b" stroke-width="0.66" opacity="0.55"/>
+      <path d="M 739.8 405.1 C 741.5 406.1, 745.4 411.4, 742.4 411.0" stroke="#3b221b" stroke-width="0.69" opacity="0.52"/>
+      <path d="M 715.5 390.1 C 712.9 391.7, 714.8 395.3, 714.1 398.1" stroke="#3b221b" stroke-width="0.54" opacity="0.31"/>
+      <path d="M 686.3 384.6 C 683.8 386.8, 682.3 388.0, 685.9 391.6" stroke="#4a2c23" stroke-width="0.54" opacity="0.54"/>
+      <path d="M 680.5 402.7 C 679.3 403.3, 683.9 407.7, 683.8 408.6" stroke="#3b221b" stroke-width="0.65" opacity="0.50"/>
+      <path d="M 728.3 394.4 C 727.5 395.5, 725.5 397.0, 729.1 400.2" stroke="#1f110d" stroke-width="0.65" opacity="0.42"/>
+      <path d="M 709.7 380.9 C 709.8 384.8, 706.7 385.0, 706.0 386.5" stroke="#3b221b" stroke-width="0.56" opacity="0.39"/>
+      <path d="M 675.6 410.9 C 673.6 415.5, 673.3 419.7, 675.2 420.6" stroke="#1f110d" stroke-width="0.65" opacity="0.40"/>
+      <path d="M 680.4 391.7 C 678.8 392.9, 683.1 397.3, 682.5 396.7" stroke="#2b1813" stroke-width="0.60" opacity="0.40"/>
+      <path d="M 672.1 412.8 C 668.5 416.7, 668.6 420.7, 670.6 420.9" stroke="#2b1813" stroke-width="0.39" opacity="0.36"/>
+      <path d="M 705.9 376.2 C 704.3 376.9, 710.0 382.6, 708.5 383.5" stroke="#2b1813" stroke-width="0.65" opacity="0.49"/>
+      <path d="M 719.6 394.0 C 720.1 395.8, 717.6 397.2, 718.5 400.6" stroke="#3b221b" stroke-width="0.52" opacity="0.27"/>
+      <path d="M 683.4 396.0 C 684.5 399.2, 683.6 402.4, 684.9 404.0" stroke="#2b1813" stroke-width="0.43" opacity="0.49"/>
+      <path d="M 702.2 379.4 C 701.5 382.8, 698.0 383.7, 699.6 386.9" stroke="#3b221b" stroke-width="0.55" opacity="0.47"/>
+      <path d="M 674.5 399.8 C 678.4 403.0, 673.5 403.5, 675.7 405.3" stroke="#3b221b" stroke-width="0.42" opacity="0.48"/>
+      <path d="M 717.1 380.2 C 720.3 384.0, 719.9 386.2, 722.0 385.6" stroke="#1f110d" stroke-width="0.61" opacity="0.26"/>
+      <path d="M 733.2 400.8 C 733.2 401.1, 733.4 404.2, 737.1 407.2" stroke="#3b221b" stroke-width="0.52" opacity="0.42"/>
+      <path d="M 720.1 384.2 C 717.0 387.2, 717.7 390.4, 714.1 391.2" stroke="#3b221b" stroke-width="0.68" opacity="0.35"/>
+      <path d="M 733.9 401.9 C 732.4 404.7, 731.1 405.1, 735.9 407.7" stroke="#2b1813" stroke-width="0.47" opacity="0.26"/>
+      <path d="M 676.9 413.4 C 678.7 414.6, 675.3 419.0, 675.7 420.7" stroke="#3b221b" stroke-width="0.65" opacity="0.51"/>
+      <path d="M 719.7 385.6 C 718.6 389.1, 719.6 387.2, 714.4 390.4" stroke="#1f110d" stroke-width="0.72" opacity="0.35"/>
+      <path d="M 687.7 393.1 C 687.0 396.0, 685.3 399.2, 685.7 400.4" stroke="#4a2c23" stroke-width="0.58" opacity="0.42"/>
+      <path d="M 671.9 403.8 C 675.2 404.2, 669.4 409.6, 674.0 410.4" stroke="#2b1813" stroke-width="0.47" opacity="0.46"/>
+      <path d="M 705.7 384.4 C 709.9 386.9, 704.3 386.8, 708.3 389.5" stroke="#2b1813" stroke-width="0.66" opacity="0.51"/>
+      <path d="M 721.9 386.1 C 721.5 387.1, 719.4 391.9, 718.9 393.7" stroke="#4a2c23" stroke-width="0.60" opacity="0.34"/>
+      <path d="M 721.7 388.1 C 724.1 392.1, 716.1 393.7, 716.6 394.8" stroke="#3b221b" stroke-width="0.66" opacity="0.38"/>
+        </g>
+      </g>
+      <!-- Clean editorial label -->
+      <text x="706.0" y="550" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-size="14.5" font-weight="600" fill="#18121f">Darker creases &amp; texture</text>
+      <text x="706.0" y="569" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">Shaded inner thighs, fine creases &amp; tiny</text>
+      <text x="706.0" y="585" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.2" fill="#5c4e68">oil-gland bumps—just real human skin</text>
+    </g>
 
-  <!-- Subtle overall watercolour paper grain -->
   <rect width="860" height="660" filter="url(#gGrain)" rx="18" pointer-events="none"/>
-
-  <!-- Bottom warm banner -->
-  <text x="430" y="642" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-style="italic" font-size="13.5" fill="#766682">✦ If yours looks like any of these—or a mix of all six—you are 100% healthy and normal.</text>
+  <text x="430" y="638" text-anchor="middle" font-family="'Fraunces', Georgia, serif" font-style="italic" font-size="13.2" fill="#766682">✦ If yours looks like any of these—or a mix of all six—you are 100% healthy and normal.</text>
 </svg>
