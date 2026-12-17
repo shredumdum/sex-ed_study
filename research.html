@@ -421,7 +421,7 @@
         <div class="didi-note">
           <span class="didi-note-label">Are you an Indian OB-GYN or Pelvic-Floor Physio?</span>
           <p>
-            Every medical section on this site is grounded in published Indian &amp; global public-health guidance (ICMR 2022, NFHS-5, WHO, FOGSI, and India’s MTP Act), written in plain language by a lay community educator. <strong>We actively welcome Indian OB-GYNs, endocrinologists, and pelvic-floor physiotherapists</strong> to fact-check any clinical chapter in exchange for a public reviewer credit (<em>“Clinical accuracy reviewed by Dr. …”</em>). Reach out via Reddit (<a href="https://reddit.com/u/Formerly_Shredacc" target="_blank" rel="noopener noreferrer" style="color:var(--sky-mid);font-weight:700;">u/Formerly_Shredacc</a>) if you’d like to help make this even stronger!
+            Every medical section on this site is grounded in published Indian &amp; global public-health guidance (ICMR 2022, NFHS-5, WHO, FOGSI, and India’s MTP Act), written in plain language by a lay community educator. <strong>We actively welcome Indian OB-GYNs, endocrinologists, and pelvic-floor physiotherapists</strong> to fact-check any clinical chapter in exchange for a public reviewer credit (<em>“Clinical accuracy reviewed by Dr. …”</em>). Drop a note in the <a href="#feedback" style="color:var(--sky-mid);font-weight:700;">anonymous form below</a> or email <a href="mailto:hello@yourbodyhonestly.org" style="color:var(--sky-mid);font-weight:700;">hello@yourbodyhonestly.org</a> if you’d like to help make this even stronger!
           </p>
         </div>
       </div>
@@ -495,7 +495,7 @@
 
           <div class="ack-card">
             <h3>Stories, Corrections &amp; Care Boundary</h3>
-            <p><strong>Have a story or correction?</strong> <em>If something in here is wrong, we want to know. Genuinely.</em> Share suggestions or lived tips anonymously via Reddit (<a href="https://reddit.com/u/Formerly_Shredacc" target="_blank" rel="noopener noreferrer">u/Formerly_Shredacc</a>)—or an anonymous feedback box when enabled.</p>
+            <p><strong>Have a story or correction?</strong> <em>If something in here is wrong, we want to know. Genuinely.</em> Drop a note anytime in the <a href="#feedback">100% anonymous form above</a> or write to <a href="mailto:hello@yourbodyhonestly.org">hello@yourbodyhonestly.org</a>.</p>
             <p><strong>Kind boundary:</strong> I read suggestions to improve the handbook, though I can’t provide 1-on-1 medical diagnoses or crisis counselling. If you need personal medical or urgent safety support, please use our <a href="body-health.html#care-directory">Verified Indian Care &amp; Helpline Directory →</a></p>
           </div>
         </div>
@@ -511,7 +511,7 @@
   </main>
 
   <footer class="site-footer">
-    Your Body, Honestly · Indian Research &amp; Receipts · Press <strong>/</strong> to search or <strong>Esc</strong> to hide screen.
+    Your Body, Honestly · <a href="research.html#feedback" style="color:inherit;font-weight:700;">Suggestions &amp; Anonymous Form</a> · <a href="mailto:hello@yourbodyhonestly.org" style="color:inherit;font-weight:700;">hello@yourbodyhonestly.org</a> · Press <strong>/</strong> to search or <strong>Esc</strong> to hide screen.
   </footer>
 
   <div class="search-backdrop" id="searchBackdrop" role="dialog" aria-modal="true" aria-label="Search topics">
@@ -545,7 +545,7 @@
         statusEl.className = "form-status";
 
         if (!keyEl.value || keyEl.value === "YOUR_WEB3FORMS_ACCESS_KEY") {
-          statusEl.textContent = "This anonymous form is almost live—the site maintainer just needs to paste their Web3Forms key. Meanwhile you can message u/Formerly_Shredacc on Reddit!";
+          statusEl.textContent = "This anonymous form isn’t active yet—you can write directly to hello@yourbodyhonestly.org instead.";
           statusEl.className = "form-status show err";
           return;
         }
@@ -567,7 +567,7 @@
             throw new Error(data.message || "Could not send right now.");
           }
         } catch (err) {
-          statusEl.textContent = "Oops—network hiccup sending that note. Please try again in a moment, or reach out via u/Formerly_Shredacc on Reddit.";
+          statusEl.textContent = "Oops—network hiccup sending that note. Please try again in a moment, or email hello@yourbodyhonestly.org.";
           statusEl.className = "form-status show err";
         } finally {
           btn.disabled = false;
