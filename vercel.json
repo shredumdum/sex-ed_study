@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://yourbodyhonestly.org/$1",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/images/(.*)",
