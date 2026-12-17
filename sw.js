@@ -1,4 +1,4 @@
-const CACHE_NAME = "ybh-offline-v24";
+const CACHE_NAME = "ybh-offline-v25";
 const CORE_ASSETS = [
   "./styles.css?v=21",
   "./app.js?v=21",
