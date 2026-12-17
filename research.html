@@ -13,11 +13,13 @@
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#fff6ec">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yourbodyhonestly.org/research.html">
   <meta property="og:title" content="The Indian Data &amp; Receipts — Your Body, Honestly">
   <meta property="og:description" content="India-disaggregated sex education data: curriculum gaps, boys vs girls sources, self-exploration shame gap, NFHS-5 debut, Dhat syndrome, history, and 8 policy blueprints.">
-  <meta property="og:image" content="images/chapter-research-india.jpg">
+  <meta property="og:image" content="https://yourbodyhonestly.org/images/chapter-research-india.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://yourbodyhonestly.org/research.html">
+  <link rel="stylesheet" href="styles.css?v=21">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -79,7 +81,8 @@
           <a href="#history">History Reality Check</a>
           <a href="#policy">8 Policy Blueprints</a>
           <a href="#sources">Sources</a>
-          <a href="#acknowledgements">Credits &amp; Contribute</a>
+          <a href="#feedback">Anonymous Contact</a>
+          <a href="#acknowledgements">Credits</a>
         </nav>
 
         <figure class="art-figure">
@@ -413,6 +416,64 @@
           <li><strong>O’Connell et al. (<em>Journal of Urology</em> / <em>BJU International</em>):</strong> Landmark MRI studies mapping the internal wishbone structure of the clitoris (crura &amp; vestibular bulbs).</li>
           <li><strong>WHO, MoHFW India &amp; FOGSI Guidelines:</strong> Ban on unscientific “two-finger” virginity testing, MTP Amendment Act (2021) adult rights, and Indian PCOS, endometriosis, and vaginismus care.</li>
         </ul>
+
+        <h3 id="review-standards">Editorial Standards &amp; Open Clinical Review</h3>
+        <div class="didi-note">
+          <span class="didi-note-label">Are you an Indian OB-GYN or Pelvic-Floor Physio?</span>
+          <p>
+            Every medical section on this site is grounded in published Indian &amp; global public-health guidance (ICMR 2022, NFHS-5, WHO, FOGSI, and India’s MTP Act), written in plain language by a lay community educator. <strong>We actively welcome Indian OB-GYNs, endocrinologists, and pelvic-floor physiotherapists</strong> to fact-check any clinical chapter in exchange for a public reviewer credit (<em>“Clinical accuracy reviewed by Dr. …”</em>). Reach out via Reddit (<a href="https://reddit.com/u/Formerly_Shredacc" target="_blank" rel="noopener noreferrer" style="color:var(--sky-mid);font-weight:700;">u/Formerly_Shredacc</a>) if you’d like to help make this even stronger!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══ ANONYMOUS FEEDBACK / STORY / CORRECTION FORM (WEB3FORMS) ══ -->
+    <section id="feedback">
+      <div class="section-inner practical-section theme-rose">
+        <span class="section-label">100% Anonymous · Zero Login</span>
+        <h2 class="section-title">Share a Story, Question or Correction</h2>
+        <div class="divider"></div>
+
+        <p>
+          Want to suggest a topic we missed, share a “wish I knew this earlier” Indian experience, flag a medical correction, or volunteer as an Indian OB-GYN reviewer? Drop a note below—<strong>no email, no login, and no tracking required.</strong>
+        </p>
+
+        <form class="feedback-form" id="anonymousFeedbackForm" action="https://api.web3forms.com/submit" method="POST">
+          <!-- Replace ONLY this key with your free Web3Forms UUID access key (your email stays 100% hidden!) -->
+          <input type="hidden" name="access_key" id="web3formsKey" value="YOUR_WEB3FORMS_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New Anonymous Note — Your Body, Honestly">
+          <input type="hidden" name="from_name" value="Your Body, Honestly Reader">
+          <!-- Silent anti-spam honeypot (bots fill it; real humans never see it) -->
+          <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="fbType">What is this about?</label>
+              <select class="form-select" id="fbType" name="category">
+                <option value="Topic suggestion / Question">Topic suggestion or question</option>
+                <option value="Reader story / Tip">Anonymous Indian story or “wish I knew” tip</option>
+                <option value="Correction / Source">Correction or medical source</option>
+                <option value="OB-GYN / Clinical Reviewer">I’m a doctor / OB-GYN willing to review</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="fbReply">Reply handle or alias <span class="field-opt">(optional — leave blank to stay 100% anonymous)</span></label>
+              <input class="form-input" id="fbReply" name="optional_contact" type="text" placeholder="Leave blank, or add a Reddit handle / burner email">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="fbMessage">Your note</label>
+            <textarea class="form-textarea" id="fbMessage" name="message" required placeholder="Tell us what helped, what felt confusing, or what topic we should add next..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="form-submit" id="fbSubmitBtn">Send Anonymously →</button>
+            <p class="form-privacy-note">No cookies · No IP logs saved here · Not for medical emergencies (for urgent help, see our <a href="body-health.html#care-directory" style="color:var(--pink-mid);font-weight:700;">Indian Helplines</a>).</p>
+          </div>
+
+          <div class="form-status" id="fbStatus" role="status" aria-live="polite"></div>
+        </form>
       </div>
     </section>
 
@@ -433,17 +494,17 @@
           </div>
 
           <div class="ack-card">
-            <h3>Stories &amp; Corrections Welcome</h3>
-            <p><strong>Have a story or “wish I knew this earlier” tip?</strong> Real Indian experiences make this site human. Share yours anonymously via Reddit (<a href="https://reddit.com/u/Formerly_Shredacc" target="_blank" rel="noopener noreferrer">u/Formerly_Shredacc</a>).</p>
-            <p><strong>Spot a mistake?</strong> <em>If something in here is wrong, we want to know. Genuinely.</em> Drop a note with a source or lived correction—accuracy beats ego every single day.</p>
+            <h3>Stories, Corrections &amp; Care Boundary</h3>
+            <p><strong>Have a story or correction?</strong> <em>If something in here is wrong, we want to know. Genuinely.</em> Share suggestions or lived tips anonymously via Reddit (<a href="https://reddit.com/u/Formerly_Shredacc" target="_blank" rel="noopener noreferrer">u/Formerly_Shredacc</a>)—or an anonymous feedback box when enabled.</p>
+            <p><strong>Kind boundary:</strong> I read suggestions to improve the handbook, though I can’t provide 1-on-1 medical diagnoses or crisis counselling. If you need personal medical or urgent safety support, please use our <a href="body-health.html#care-directory">Verified Indian Care &amp; Helpline Directory →</a></p>
           </div>
         </div>
 
         <p class="sign">Your Body, Honestly · Free to read, bookmark, and forward to any friend or sister who needs it</p>
         <div class="closing-links">
           <a class="closing-pill" href="index.html">← Back to Home</a>
-          <a class="closing-pill" href="body-health.html#puberty">See Indian Puberty Timeline →</a>
-          <a class="closing-pill" href="self-discovery.html">Open Self-Discovery Playbook →</a>
+          <a class="closing-pill" href="hindi-guide.html">हिंदी / Hinglish Pocket Guide →</a>
+          <a class="closing-pill" href="body-health.html#care-directory">Indian Care Directory →</a>
         </div>
       </div>
     </section>
@@ -470,6 +531,50 @@
       <button type="button" class="privacy-return" id="returnBtn">Return to previous page</button>
     </div>
   </div>
-  <script src="app.js"></script>
+  <script src="app.js?v=21"></script>
+  <script>
+    (function () {
+      const form = document.getElementById("anonymousFeedbackForm");
+      const statusEl = document.getElementById("fbStatus");
+      const btn = document.getElementById("fbSubmitBtn");
+      const keyEl = document.getElementById("web3formsKey");
+      if (!form || !statusEl || !btn || !keyEl) return;
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        statusEl.className = "form-status";
+
+        if (!keyEl.value || keyEl.value === "YOUR_WEB3FORMS_ACCESS_KEY") {
+          statusEl.textContent = "This anonymous form is almost live—the site maintainer just needs to paste their Web3Forms key. Meanwhile you can message u/Formerly_Shredacc on Reddit!";
+          statusEl.className = "form-status show err";
+          return;
+        }
+
+        btn.disabled = true;
+        btn.textContent = "Sending quietly...";
+        try {
+          const res = await fetch("https://api.web3forms.com/submit", {
+            method: "POST",
+            body: new FormData(form),
+            headers: { Accept: "application/json" }
+          });
+          const data = await res.json();
+          if (res.ok && data.success) {
+            form.reset();
+            statusEl.textContent = "Sent privately! Thank you for helping make this handbook warmer and sharper for everyone.";
+            statusEl.className = "form-status show ok";
+          } else {
+            throw new Error(data.message || "Could not send right now.");
+          }
+        } catch (err) {
+          statusEl.textContent = "Oops—network hiccup sending that note. Please try again in a moment, or reach out via u/Formerly_Shredacc on Reddit.";
+          statusEl.className = "form-status show err";
+        } finally {
+          btn.disabled = false;
+          btn.textContent = "Send Anonymously →";
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

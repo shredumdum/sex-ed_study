@@ -54,6 +54,7 @@
 
   /* ── FULL-SITE TOPIC SEARCH INDEX ── */
   const TOPICS = [
+    { title: "हिंदी / Hinglish 1-Page Pocket Guide", desc: "Shareable Hindi & Hinglish summary: normal skin, periods, PCOS, consent, i-Pill, MTP Act & helplines", url: "hindi-guide.html", tag: "हिंदी / Hinglish" },
     { title: "Wait… Did Everyone Google This at 2am? (Myths & Smiles)", desc: "Bleached underwear pH, pickle/achaar Bluetooth, Class 8 Chapter 9, asymmetrical breasts & toilet seat myth", url: "index.html#late-night-google", tag: "Quick Truths" },
     { title: "How to Masturbate (7-Step Elder-Sister Guide)", desc: "Lock door, mood, map, gentle motions, alternatives & cool-down", url: "self-discovery.html#intro", tag: "Self-Discovery" },
     { title: "Indian Vulva Watercolour Gallery (Dark Lips & Skin Tones)", desc: "Two-toned brown/plum inner lips, deeper melanin, longer petals, asymmetry & hair", url: "body-health.html#variation", tag: "Body" },
@@ -73,6 +74,7 @@
     { title: "PCOS, Endometriosis & Fertility Pressure", desc: "1 in 5 Indian women, tests to ask for, red flags", url: "body-health.html#pcos", tag: "Health" },
     { title: "Your First Gynaecologist Visit (Exact Scripts)", desc: "Word-for-word replies if asked “Are you married?”", url: "body-health.html#gynaec", tag: "Health" },
     { title: "Pain, Vaginismus & Pelvic Floor Tension", desc: "Why pain isn’t normal & how to relax pelvic muscles", url: "body-health.html#vaginismus", tag: "Health" },
+    { title: "Verified Indian Doctors, Labs & Helplines Directory", desc: "Proactive For Her, Gytree, pelvic-floor physio, iCall 9152987821, 181, 1930 & home STI labs", url: "body-health.html#care-directory", tag: "Care Directory" },
     { title: "Your First Time — Real Expectations & 4 Mistakes to Skip", desc: "5-min prep checklist, stopping halfway is okay, lube & common first-time traps", url: "sex-guide.html#first-time", tag: "First Time" },
     { title: "How His Body Works (Male Anatomy & Variation Gallery)", desc: "Uncircumcised vs circumcised, curves, darker skin, erections & going soft", url: "sex-guide.html#male-anatomy", tag: "Sex Guide" },
     { title: "Foreplay, Lube & How Real Sex Flows", desc: "15-30 min warm-up, external pleasure first, slow entry, orgasm gap & aftercare", url: "sex-guide.html#foreplay", tag: "Sex Guide" },
@@ -97,6 +99,8 @@
     { title: "Dhat Syndrome & Psychological Costs of Silence", desc: "77.6% female body dissatisfaction, shame gap, male performance anxiety & Dhat myth busted", url: "research.html#costs", tag: "Research" },
     { title: "Was India Always Prudish? (Kama Sutra to Colonialism)", desc: "Khajuraho, Sangam poetry, Charaka Samhita & 19th-century Victorian norms", url: "research.html#history", tag: "History" },
     { title: "8-Point Policy Blueprint for Indian Schools (NEP 2020)", desc: "Class 1–2 safe touch, Class 5 puberty, co-ed classes, teacher protection & porn literacy", url: "research.html#policy", tag: "Policy" },
+    { title: "Editorial Standards & Open Indian OB-GYN Clinical Review", desc: "Evidence sources (ICMR, NFHS-5, WHO, FOGSI) & inviting Indian doctors to fact-check for credit", url: "research.html#review-standards", tag: "Editorial" },
+    { title: "Anonymous Contact Form (Stories, Questions & Corrections)", desc: "100% anonymous zero-login form for suggestions, Indian stories, or OB-GYN review offers", url: "research.html#feedback", tag: "Contact" },
     { title: "Credits, u/Formerly_Shredacc & Open Call for Stories", desc: "r/AskIndianWomen credits, u/Defiant_Weakness_241 & submitting stories or corrections", url: "research.html#acknowledgements", tag: "Credits" }
   ];
 

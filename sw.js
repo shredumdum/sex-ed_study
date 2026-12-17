@@ -1,8 +1,9 @@
-const CACHE_NAME = "ybh-offline-v19";
+const CACHE_NAME = "ybh-offline-v22";
 const CORE_ASSETS = [
-  "./styles.css",
-  "./app.js",
+  "./styles.css?v=21",
+  "./app.js?v=21",
   "./manifest.json",
+  "./hindi-guide.html",
   "./images/favicon.png",
   "./images/icon-bloom.jpg",
   "./images/hero-home-sisters.jpg",
